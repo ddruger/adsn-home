@@ -167,11 +167,13 @@ a.show:hover{border-color:var(--ink)}
 @media (max-width:480px){.guests{gap:0 16px}.guests strong{font-size:15px}.guests span{font-size:13px;line-height:1.35;display:block}}
 .partners{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
 .partners p{margin:0 0 18px}
-.plogos{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:clamp(18px,2.6vw,36px)}
+.plogos{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px clamp(14px,1.7vw,22px)}
 .plogos img{flex:none;height:clamp(15px,2vw,24px);width:auto;filter:var(--logo-filter);opacity:.78;transition:opacity .15s}
 .plogos img:hover{opacity:1}
 .plogos img.tall{height:clamp(20px,2.7vw,32px)}
-@media (max-width:640px){.plogos{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;mask-image:linear-gradient(90deg,#000 85%,transparent)}.plogos::-webkit-scrollbar{display:none}.plogos img{height:22px}.plogos img.tall{height:28px}}
+/* Two-line wordmarks need more height to stay readable. */
+.plogos img.stack{height:clamp(24px,3vw,36px)}
+@media (max-width:640px){.plogos{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;mask-image:linear-gradient(90deg,#000 85%,transparent)}.plogos::-webkit-scrollbar{display:none}.plogos img{height:22px}.plogos img.tall{height:28px}.plogos img.stack{height:34px}}
 
 /* Newsletter + listen */
 .cta-band{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
@@ -392,6 +394,7 @@ footer a{color:var(--soft)}
         <img src="/assets/partners/beehiiv.svg" alt="beehiiv">
         <img src="/assets/partners/measured.svg" alt="Measured">
         <img src="/assets/partners/dashfi.svg" alt="Dash.fi">
+        <img src="/assets/partners/sharppenmedia.png" alt="Sharp Pen Media" class="stack">
       </div>
       </div>
     </div>

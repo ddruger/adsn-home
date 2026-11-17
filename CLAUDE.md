@@ -15,7 +15,7 @@ The page started as `home.html` in the private `adsn-auction-site` project (Verc
 | `scripts/update-latest.mjs` | Rebuilds `latest.json` from YouTube's public RSS feed for @theadsn (channel `UCzjdJt8Z0W657e_afeyxAxQ`). Shows are matched by title (`SHOWS` regexes); the feed only holds the last 15 uploads, so a show keeps its previous episode until a newer one appears. To add a show, add it to `SHOWS` here and `SHOW_ORDER` in `index.html`. The feed often answers 404, so it retries 12 times and otherwise exits quietly, keeping the old file. |
 | `.github/workflows/latest.yml` | Runs the script every hour and commits `latest.json` when it changes. Can be run by hand from the Actions tab. |
 | `CNAME` | `theadsn.com`, for GitHub Pages. |
-| `assets/` | ADSN logo, icons, `watchers/` (20 company wordmarks, one color) and `partners/` logos. |
+| `assets/` | ADSN logo, icons, `watchers/` (20 company wordmarks, one color) and `partners/` logos (Sharp Pen Media's PNG came from Daniel, added Nov 16; it is a two-line wordmark, so it gets the taller `stack` size). |
 
 ## Facts and choices
 
