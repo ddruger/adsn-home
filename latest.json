@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "o293nmBSd3A",
+      "title": "30 Minutes: Google's Dan Taylor on AI Search, Brand Discovery, and Measuring What Matters",
+      "published": "2026-12-01T14:00:28+00:00"
+    },
+    {
       "id": "QgG0NxHk19I",
       "title": "TV Classics Get New Life, APIs Become Apps, and Adtech's Value Test | ADSN Rundown",
       "published": "2026-11-18T15:14:51+00:00"
@@ -14,11 +19,6 @@
       "id": "LO40HxVIx7Y",
       "title": "X's New Product Chapter, YouTube's Moat, and Creator Pay | ADSN Rundown",
       "published": "2026-11-06T14:30:03+00:00"
-    },
-    {
-      "id": "_Vpc4k1oJXw",
-      "title": "SPECIAL: ADSN + Unharnessed | Muse, AI Shopping, and the Future of Ads",
-      "published": "2026-11-04T13:30:10+00:00"
     }
   ],
   "shows": {
@@ -33,9 +33,9 @@
       "published": "2026-10-20T13:00:15+00:00"
     },
     "thirty": {
-      "id": "VzaQ-Erl2Qo",
-      "title": "Knowledge Creators, New Media, and Going Beyond Brand Deals With Jenny Rothenberg | 30 Minutes",
-      "published": "2026-11-10T11:00:13+00:00"
+      "id": "o293nmBSd3A",
+      "title": "30 Minutes: Google's Dan Taylor on AI Search, Brand Discovery, and Measuring What Matters",
+      "published": "2026-12-01T14:00:28+00:00"
     }
   }
 }
