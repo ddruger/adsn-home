@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "xGXLG3WE2HQ",
+      "title": "30 Minutes | Yahoo's Comeback and the Power of Daily Habits",
+      "published": "2026-12-08T13:30:38+00:00"
+    },
+    {
       "id": "knskHaCsY1E",
       "title": "ADSN Rundown | Meta's Play for The Hardware Crown and New Media: Small TAM, Big Influence",
       "published": "2026-12-07T13:30:38+00:00"
@@ -14,11 +19,6 @@
       "id": "QgG0NxHk19I",
       "title": "TV Classics Get New Life, APIs Become Apps, and Adtech's Value Test | ADSN Rundown",
       "published": "2026-11-18T15:14:51+00:00"
-    },
-    {
-      "id": "VzaQ-Erl2Qo",
-      "title": "Knowledge Creators, New Media, and Going Beyond Brand Deals With Jenny Rothenberg | 30 Minutes",
-      "published": "2026-11-10T11:00:13+00:00"
     }
   ],
   "shows": {
@@ -33,9 +33,9 @@
       "published": "2026-10-20T13:00:15+00:00"
     },
     "thirty": {
-      "id": "o293nmBSd3A",
-      "title": "30 Minutes: Google's Dan Taylor on AI Search, Brand Discovery, and Measuring What Matters",
-      "published": "2026-12-01T14:00:28+00:00"
+      "id": "xGXLG3WE2HQ",
+      "title": "30 Minutes | Yahoo's Comeback and the Power of Daily Habits",
+      "published": "2026-12-08T13:30:38+00:00"
     }
   }
 }
