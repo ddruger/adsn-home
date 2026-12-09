@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>ADSN</title>
+<rect width="64" height="64" rx="10" fill="#07111c"/>
+<g fill="#fff" fill-rule="evenodd">
+<path d="M8 29 15 7H25L32 29H24L23 25H17L16 29ZM19 13 18 20H22L21 13Z"/>
+<path d="M36 7H46Q56 7 56 17V19Q56 29 46 29H36ZM43 14V22H46Q49 22 49 18Q49 14 46 14Z"/>
+<path d="M30 35H17Q8 35 8 42Q8 48 15 49L23 50V52H8V58H23Q31 58 31 51Q31 45 24 44L16 43V41H30Z"/>
+<path d="M36 58V35H43L49 46V35H56V58H49L43 47V58Z"/>
+</g></svg>
