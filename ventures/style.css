@@ -10,3 +10,9 @@ html{background:#050b12}.wall{grid-template-columns:repeat(6,minmax(0,1fr));gap:
 .venture-mark .inlaid-logo{opacity:1;overflow:visible;filter:drop-shadow(0 2px 1px #000b) drop-shadow(0 7px 12px #0008)}.venture-mark span{margin-top:14px}#scroll-sentinel{height:1px}.tile{content-visibility:auto;contain-intrinsic-size:auto 250px}
 
 .contact-link{position:fixed;top:max(20px,env(safe-area-inset-top));right:max(24px,env(safe-area-inset-right));z-index:5;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:12px 18px;border:1px solid #ffffff70;border-radius:999px;background:#07111ce8;color:#fff;font-size:14px;font-weight:700;line-height:20px;box-shadow:0 3px 16px #0005;backdrop-filter:blur(12px)}.contact-link:hover{background:#fff;color:#07111c}.contact-link span{font-size:18px}@media(max-width:600px){.contact-link{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));padding:10px 15px;font-size:13px;gap:9px}}
+
+/* Quiet at rest; clear feedback on hover, focus and touch. */
+.contact-link{background:transparent;border-color:transparent;box-shadow:none;backdrop-filter:none;color:rgba(255,255,255,.58);font-weight:500;text-shadow:0 1px 5px #0009;transition:color .18s,background .18s,border-color .18s,box-shadow .18s}
+@media(hover:hover){.contact-link:hover{color:#fff;background:#07111cdd;border-color:#ffffff50;box-shadow:0 3px 16px #0003}}
+.contact-link:focus-visible,.contact-link:active{color:#fff;background:#07111cdd;border-color:#ffffff70;text-shadow:none}
+@media(prefers-reduced-motion:reduce){.contact-link{transition:none}}
