@@ -1,7 +1,7 @@
 const viewer=document.querySelector('#viewer');
 const wall=document.querySelector('#wall');
 let lastTile;
-const data=fetch('./artworks.json?v=5').then(r=>{if(!r.ok)throw Error('Unavailable');return r.json()}).catch(()=>null);
+const data=fetch('./artworks.json?v=6').then(r=>{if(!r.ok)throw Error('Unavailable');return r.json()}).catch(()=>null);
 wall.addEventListener('click',async e=>{
  const tile=e.target.closest('.tile');if(!tile)return;
  lastTile=tile;const img=tile.querySelector('img');document.querySelector('#full-art').src=img.src;document.querySelector('#full-art').alt=img.alt;document.querySelector('#art-title').textContent=img.alt;
