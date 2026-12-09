@@ -11,4 +11,3 @@ function close(){viewer.close();document.body.style.overflow='';lastTile?.focus(
 viewer.querySelector('.close').addEventListener('click',close);
 viewer.addEventListener('click',e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close()}});
 viewer.addEventListener('cancel',e=>{e.preventDefault();close()});
-document.querySelector('#explore').addEventListener('click',e=>{const on=document.body.classList.toggle('exploring');e.currentTarget.textContent=on?'Back to Ventures':'Explore the wall';e.currentTarget.setAttribute('aria-pressed',String(on))});
