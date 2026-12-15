@@ -58,14 +58,14 @@ a{color:inherit}
 .topnav>a:hover{color:#fff}
 .topnav>a.pill{color:#fff;background:var(--red);padding:9px 14px;border-radius:999px;font-weight:600}
 .topnav>a.pill:hover{filter:brightness(1.1)}
-@media (max-width:620px){.topnav>a:not(.pill){display:none}}
+@media (max-width:620px){.topnav>a:not(.pill):not(.irl){display:none}}
 
 /* Hero */
 .hero{background:var(--hero-bg),var(--bg);padding:56px 0 60px;border-bottom:1px solid var(--line)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
 @media (max-width:920px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:36px}}
 .hero h1{font-size:clamp(30px,calc(11vw - 4px),64px);line-height:1;letter-spacing:-.03em;max-width:none;margin:0 0 20px}
-/* Three fixed lines; the size tracks the column width so the longest line ("and AI, every week.") always fits. */
+/* Three fixed lines; the size tracks the column width. */
 @media (min-width:921px){.hero h1{font-size:clamp(36px,calc(5.3vw - 5px),58px)}}
 .hero h1 .l{display:block;white-space:nowrap}
 .lede{color:var(--soft);max-width:50ch;margin:0 0 26px;font-size:17px;line-height:1.6}
@@ -215,15 +215,15 @@ footer a{color:var(--soft)}
 <body>
 <div class="topbar"><div class="wrap">
   <a class="logo" href="/" aria-label="ADSN home"><img src="/assets/adsn-logo.jpg" alt="ADSN" width="720" height="295"></a>
-  <nav class="topnav" aria-label="Main"><a href="#network">Network</a><a href="#newsletter">Newsletter</a><a href="#sponsor">Sponsor</a><a href="https://adsnventures.com" target="_blank" rel="noopener">Ventures</a><a class="pill" href="#newsletter">Subscribe</a></nav>
+  <nav class="topnav" aria-label="Main"><a href="#network">Network</a><a href="#newsletter">Newsletter</a><a href="#sponsor">Sponsor</a><a class="irl" href="/IRL">IRL</a><a href="https://adsnventures.com" target="_blank" rel="noopener">Ventures</a><a class="pill" href="#newsletter">Subscribe</a></nav>
 </div></div>
 
 <header class="hero"><div class="wrap">
   <div class="hero-grid">
     <div>
       <p class="eyebrow red">The ESPN of big tech</p>
-      <h1><span class="l">Big tech,</span> <span class="l">advertising,</span> <span class="l">and AI, every week.</span></h1>
-      <p class="lede">ADSN is a media network that includes a weekly live show, original shows, newsletter, and social media following the biggest headlines and people on the move, that focuses on big tech, advertising, and AI.</p>
+      <h1><span class="l">Where</span> <span class="l">monetization</span> <span class="l">meets marketing.</span></h1>
+      <p class="lede">How platforms make money. How brands grow. And the people changing both.</p>
       <div class="nl-form"></div>
     </div>
     <div class="hero-right" id="latest">
