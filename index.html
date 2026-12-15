@@ -58,7 +58,10 @@ a{color:inherit}
 .topnav>a:hover{color:#fff}
 .topnav>a.pill{color:#fff;background:var(--red);padding:9px 14px;border-radius:999px;font-weight:600}
 .topnav>a.pill:hover{filter:brightness(1.1)}
-@media (max-width:620px){.topnav>a:not(.pill):not(.irl){display:none}}
+@media (max-width:620px){
+  .topbar .wrap{height:auto;flex-direction:column;gap:0;padding-bottom:14px}
+  .topnav{justify-content:center;flex-wrap:wrap;gap:14px 18px}
+}
 
 /* Hero */
 .hero{background:var(--hero-bg),var(--bg);padding:56px 0 60px;border-bottom:1px solid var(--line)}
@@ -221,7 +224,6 @@ footer a{color:var(--soft)}
 <header class="hero"><div class="wrap">
   <div class="hero-grid">
     <div>
-      <p class="eyebrow red">The ESPN of big tech</p>
       <h1><span class="l">Where</span> <span class="l">monetization</span> <span class="l">meets marketing.</span></h1>
       <p class="lede">How platforms make money. How brands grow. And the people changing both.</p>
       <div class="nl-form"></div>
