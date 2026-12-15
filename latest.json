@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "371zqhLL3DA",
+      "title": "30 Minutes: 95% of people don't pay for AI, Andrea Tortella put up $1.5M so you never have to",
+      "published": "2026-12-14T21:06:25+00:00"
+    },
+    {
       "id": "xGXLG3WE2HQ",
       "title": "30 Minutes | Yahoo's Comeback and the Power of Daily Habits",
       "published": "2026-12-08T13:30:38+00:00"
@@ -14,11 +19,6 @@
       "id": "o293nmBSd3A",
       "title": "30 Minutes: Google's Dan Taylor on AI Search, Brand Discovery, and Measuring What Matters",
       "published": "2026-12-01T14:00:28+00:00"
-    },
-    {
-      "id": "QgG0NxHk19I",
-      "title": "TV Classics Get New Life, APIs Become Apps, and Adtech's Value Test | ADSN Rundown",
-      "published": "2026-11-18T15:14:51+00:00"
     }
   ],
   "shows": {
@@ -33,9 +33,9 @@
       "published": "2026-10-20T13:00:15+00:00"
     },
     "thirty": {
-      "id": "xGXLG3WE2HQ",
-      "title": "30 Minutes | Yahoo's Comeback and the Power of Daily Habits",
-      "published": "2026-12-08T13:30:38+00:00"
+      "id": "371zqhLL3DA",
+      "title": "30 Minutes: 95% of people don't pay for AI, Andrea Tortella put up $1.5M so you never have to",
+      "published": "2026-12-14T21:06:25+00:00"
     }
   }
 }
