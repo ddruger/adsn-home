@@ -59,8 +59,12 @@ a{color:inherit}
 .topnav>a.pill{color:#fff;background:var(--red);padding:9px 14px;border-radius:999px;font-weight:600}
 .topnav>a.pill:hover{filter:brightness(1.1)}
 @media (max-width:620px){
-  .topbar .wrap{height:auto;flex-direction:column;gap:0;padding-bottom:14px}
-  .topnav{justify-content:center;flex-wrap:wrap;gap:14px 18px}
+  .topbar .wrap{height:64px;gap:8px;padding:0 12px}
+  .logo{flex:none}
+  .logo img{width:58px;height:auto}
+  .topnav{flex-wrap:nowrap;gap:10px}
+  .topnav>a{font-size:12px;white-space:nowrap;padding:15px 0}
+  .topnav>a.pill{padding:10px;border-radius:999px}
 }
 
 /* Hero */
