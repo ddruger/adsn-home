@@ -71,7 +71,7 @@ def build():
         item=ET.SubElement(channel,'item')
         for key,value in {'title':p['title'],'link':url,'guid':url,'description':p['text']}.items(): ET.SubElement(item,key).text=value
     links=''.join(f'<li><a href="/posts/{p["id"]}/">{escape(p["title"])}</a><br>{escape(p["platform"])}</li>' for p in posts)
-    body=f'<h1>The ADSN social archive</h1><p>Posts, announcements, and occasionally questionable artwork.</p><p class="note">This collection starts with {len(posts)} posts recovered from our published archive. It is not a complete LinkedIn or X history.</p><ul>{links}</ul>'
+    body=f'<h1>The ADSN social archive</h1><p>Posts, announcements, and occasionally questionable artwork.</p><p class="note">This collection contains {len(posts)} archived public posts. It is not a complete LinkedIn or X history.</p><ul>{links}</ul>'
     (OUT/'index.html').write_text(page('Social archive',body,BASE+'/posts/'))
     (OUT/'index.json').write_text(json.dumps({'version':1,'complete_history':False,'posts':catalog},ensure_ascii=False,indent=2)+'\n')
     (OUT/'feed.xml').write_bytes(ET.tostring(rss,encoding='utf-8',xml_declaration=True))

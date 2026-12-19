@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "max_requests": 60,
+  "max_pages_per_account": 2,
+  "reconcile_per_account": 5,
+  "accounts": [
+    {"key":"adsn-x","platform":"x","author":"ADSN","scope":"official","profile_url":"https://x.com/the_adsn","source_id":null,"token_env":"X_BEARER_TOKEN"},
+    {"key":"james-x","platform":"x","author":"James Borow","scope":"related","profile_url":null,"source_id":null,"token_env":"X_BEARER_TOKEN"},
+    {"key":"daniel-x","platform":"x","author":"Daniel Druger","scope":"related","profile_url":null,"source_id":null,"token_env":"X_BEARER_TOKEN"},
+    {"key":"adsn-linkedin","platform":"linkedin","author":"ADSN","scope":"official","profile_url":"https://www.linkedin.com/company/theadsn","source_id":null,"token_env":"LINKEDIN_ADSN_ACCESS_TOKEN"},
+    {"key":"james-linkedin","platform":"linkedin","author":"James Borow","scope":"related","profile_url":null,"source_id":null,"token_env":"LINKEDIN_JAMES_ACCESS_TOKEN"},
+    {"key":"daniel-linkedin","platform":"linkedin","author":"Daniel Druger","scope":"related","profile_url":null,"source_id":null,"token_env":"LINKEDIN_DANIEL_ACCESS_TOKEN"}
+  ]
+}
