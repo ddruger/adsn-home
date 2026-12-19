@@ -8,6 +8,8 @@ Build with `python3 scripts/build-social-archive.py`. The output has ordinary HT
 
 ## Completing the archive
 
+Confirmed account scope: ADSN's official LinkedIn and X accounts, plus ADSN-related public posts authored by James Borow and Daniel Druger. Personal-account eligibility requires an actual ADSN connection (shows, episodes, guests, clips, events, newsletter, Ventures, or ADSN announcements); general industry commentary or unrelated personal/employment posts are not included solely because the author is a founder. Keep original author attribution; do not relabel personal commentary as ADSN editorial. Resolve and verify the exact account identities before importing. Other people's quoted/reposted text is not owned ADSN content and is not automatically copied. Ambiguous items stay out of the public build pending review.
+
 Import authorized exports or API responses for the explicitly selected ADSN accounts. Validate actual author, source ID, full caption, publication date and owned media. Never publish a full account export: extract only the intended public posts. Preserve thread ordering for X and deduplicate by platform/source ID. Review image text extraction and video transcripts before labeling them as accurate; distinguish summaries from transcripts.
 
 For future posts, save the approved source text and owned media in the publishing workflow, then attach the actual platform URL after publication. Only release the public archive record once the social post is published. Sync edits, deletions, and withdrawn posts, with a reconciliation job once account access is connected. No social API sync is active in this change.
