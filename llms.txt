@@ -1,0 +1,17 @@
+# ADSN
+
+> Where monetization meets marketing. ADSN covers advertising, marketing, monetization, commerce, and technology.
+
+## Public content
+
+- [Social archive](https://theadsn.com/posts/): static text pages with original social links; a partial collection, not a complete history.
+- [Social posts JSON](https://theadsn.com/posts/index.json): archived captions, source links, media links, and provenance. Missing publication dates are null.
+- [Social RSS](https://theadsn.com/posts/feed.xml): archived public social posts.
+- [Daily](https://theadsn.com/daily/): publicly approved newsletter editions only.
+- [Unwrapped](https://theadsn.com/unwrapped/): ADSN's published year in review.
+- [Latest episodes](https://theadsn.com/latest.json): episode titles and YouTube IDs; metadata, not transcripts.
+- [IRL](https://theadsn.com/IRL/): events.
+- [Ventures](https://theadsn.com/ventures/): ADSN Ventures.
+- [Sitemap](https://theadsn.com/sitemap.xml): discoverable public pages.
+
+Each social post has an index.md text representation linked from its HTML page. Archived captions do not transcribe the images or videos unless explicitly labeled. Original posts may have changed since capture. This file is a discovery aid, not an access-control mechanism or a guarantee of indexing.

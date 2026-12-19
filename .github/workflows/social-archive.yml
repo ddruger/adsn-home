@@ -1,0 +1,52 @@
+name: Sync public social archive
+on:
+  schedule:
+    - cron: '43 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: adsn-social-archive
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: vars.SOCIAL_SYNC_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # A repository-scoped publishing token is required: GITHUB_TOKEN
+          # commits do not trigger the existing branch-based Pages build.
+          token: ${{ secrets.ADSN_ARCHIVE_COMMIT_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test archive and importer
+        run: |
+          python scripts/test-social-archive.py
+          python scripts/test-sync-social.py
+      - name: Pull public posts
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          LINKEDIN_ADSN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ADSN_ACCESS_TOKEN }}
+          LINKEDIN_JAMES_ACCESS_TOKEN: ${{ secrets.LINKEDIN_JAMES_ACCESS_TOKEN }}
+          LINKEDIN_DANIEL_ACCESS_TOKEN: ${{ secrets.LINKEDIN_DANIEL_ACCESS_TOKEN }}
+          LINKEDIN_API_VERSION: ${{ vars.LINKEDIN_API_VERSION }}
+        run: python scripts/sync-social.py
+      - name: Rebuild readable pages
+        run: python scripts/build-social-archive.py
+      - name: Publish changed archive
+        env:
+          GH_TOKEN: ${{ secrets.ADSN_ARCHIVE_COMMIT_TOKEN }}
+        run: |
+          git add content/social-posts.json posts sitemap.xml
+          if [ -f content/social-sync-state.json ]; then git add content/social-sync-state.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'ADSN archive automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync public ADSN social archive'
+          gh auth setup-git
+          git push origin HEAD:main
