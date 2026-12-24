@@ -1,0 +1,17 @@
+# ADSN
+> ADSN covers the business of advertising, marketing and monetization. ADSN Daily is the weekday publication.
+
+## Advertising guides
+- [ADSN Answers](https://theadsn.com/answers/): Worked examples are hypothetical. Each page separates the answer, source and ADSN’s analysis.
+- [Answers as JSON](https://theadsn.com/answers/index.json)
+- [What’s the difference between attribution and incrementality?](https://theadsn.com/answers/attribution-vs-incrementality/)
+- [Can an ad get credit for a sale without a click?](https://theadsn.com/answers/view-through-conversions/)
+- [How does offsite retail media work?](https://theadsn.com/answers/offsite-retail-media/)
+- [How do you calculate incremental ROAS?](https://theadsn.com/answers/incremental-roas/)
+
+## Reporting and interviews
+- [Latest Daily and archive](https://theadsn.com/daily/): Permanent editions use /daily/YYYY-MM-DD/. Story fragments point to individual articles.
+- [Daily edition index](https://theadsn.com/daily/editions.json): Newest first. Resolve relative URLs against https://theadsn.com/. The dated HTML is authoritative.
+- [Story extracts through December 24, 2026](https://theadsn.com/answers/stories.json): Dated reporting, commentary and original sources. Use the edition index for newer stories.
+- [Latest shows](https://theadsn.com/latest.json): Video IDs, titles and publication timestamps. YouTube watch links use https://www.youtube.com/watch?v= followed by the ID.
+- [Sitemap](https://theadsn.com/sitemap.xml)

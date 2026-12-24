@@ -1,0 +1,259 @@
+{
+  "through": "2026-12-24",
+  "latest_editions": "https://theadsn.com/daily/editions.json",
+  "stories": [
+    {
+      "title": "Did AI sell one extra cup of tea?",
+      "date": "2026-12-24",
+      "url": "https://theadsn.com/daily/2026-12-24/#story-1",
+      "reporting": "Walk into a tea shop in Hong Kong, scan a QR code and tell an AI assistant on WhatsApp you want something light. It recommends a drink, takes your order and, with your permission, pays with your Visa card. You pick up the tea at the counter. That’s what DeepLumen tested for three days at WUXIAN TEA. Based on the company’s estimates, roughly 9 out of every 100 visitors paid through the assistant. The shop also ran a promotion.",
+      "adsn_take": "The most important detail here is that you were already in the tea shop. Pretty good odds you were in the market for tea. We’d give half the visitors the regular menu and half the AI assistant. Same prices, same promotion. Then compare sales per visitor. If the assistant gets you to add a second drink, we’ve got a sales pitch. If it just takes your usual order, we’d like to know how much it saves the shop.",
+      "sources": [
+        {
+          "name": "DeepLumen’s pilot results via PYMNTS",
+          "url": "https://www.pymnts.com/newswire-announcements/deeplumen-pilots-agentic-payments-in-hong-kong-with-visa-intelligent-commerce/"
+        }
+      ]
+    },
+    {
+      "title": "Can your agent still change a bid in January?",
+      "date": "2026-12-24",
+      "url": "https://theadsn.com/daily/2026-12-24/#story-2",
+      "reporting": "Google told Display & Video 360 customers it plans to require permission in January for AI agents to operate in the platform. Google Ads liaison Ginny Marvin clarified Wednesday that Google Ads has no blanket ban on agents. Compliant integrations are allowed. The catch for buyers is that the tools aren’t interchangeable. The Search Ads 360 reporting API, for example, can read campaign data. It can’t change a bid.",
+      "adsn_take": "Here’s the demo we’d ask for before signing a yearlong contract. Close the browser. Now change the bid.",
+      "sources": [
+        {
+          "name": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/"
+        },
+        {
+          "name": "Marvin on X, via SEJ",
+          "url": "https://x.com/adsliaison/status/2135733213532127522"
+        },
+        {
+          "name": "Google’s API docs",
+          "url": "https://developers.google.com/search-ads/reporting/overview"
+        }
+      ]
+    },
+    {
+      "title": "Google’s small business pitch just got a lot bigger.",
+      "date": "2026-12-24",
+      "url": "https://theadsn.com/daily/2026-12-24/#story-3",
+      "reporting": "Search Engine Land spotted a change in Google’s help pages Wednesday. Google now points advertisers starting a new Smart campaign to Performance Max instead. Existing Smart campaigns can still be managed. Google didn’t give them an expiration date in the update.",
+      "adsn_take": "Say we run a plumbing company. We’d happily let Google decide where to spend the next $500. We’d be considerably less excited to let Google decide whether a call from someone looking for a job counts as a lead. The first integration we’d build is the one that tells Google which calls turned into paid jobs.",
+      "sources": [
+        {
+          "name": "Google Ads Help",
+          "url": "https://support.google.com/google-ads/answer/15463502"
+        },
+        {
+          "name": "Search Engine Land",
+          "url": "https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952"
+        }
+      ]
+    },
+    {
+      "title": "Snap can bill you for an unopened message.",
+      "date": "2026-12-24",
+      "url": "https://theadsn.com/daily/2026-12-24/#story-4",
+      "reporting": "In a case study published Wednesday, Snap explained how it bills for Sponsored Snaps. A tap counts. So does a second with at least half the chat row on screen. Opening the full ad is a separate event. Wendy’s tried a message that sounded like a friend sending you something. Snap says the brand’s organic follower count grew 54% that day.",
+      "adsn_take": "We’d run the exact same offer twice. Once from Wendy’s. Once from a creator you already follow. Same fries, same price, same audience split at random. If the creator sells more fries, we’ve been underpricing the most valuable piece of creative in the inbox. The sender’s name.",
+      "sources": [
+        {
+          "name": "Snap-sponsored case study in Digiday",
+          "url": "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/"
+        }
+      ]
+    },
+    {
+      "title": "What happens when the best ad gets zero clicks?",
+      "date": "2026-12-23",
+      "url": "https://theadsn.com/daily/2026-12-23/#story-1",
+      "reporting": "The Wall Street Journal reports that Google plans to test a conversational sponsored section inside AI answers. Gemini would explain why a product fits what you asked for. Google also reportedly plans to test giving an ad credit when someone sees it, skips the click and buys later.",
+      "adsn_take": "Say you ask Google which headphones to buy for a red-eye. The answer sells you on a pair. You buy them later that day on the retailer’s site. That could be the best search ad you’ve ever seen. It also just put Google in the position of explaining to performance marketers why they should pay for an impression. We’d love to be in that meeting.",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1"
+        },
+        {
+          "name": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
+        }
+      ]
+    },
+    {
+      "title": "The Atlantic has a VIP entrance for bots.",
+      "date": "2026-12-23",
+      "url": "https://theadsn.com/daily/2026-12-23/#story-2",
+      "reporting": "The Atlantic blocks AI crawlers from scraping its journalism. Meanwhile, its branded content team is working with ProRata to help advertisers show up in AI answers. ADWEEK reports the team tested the service on campaigns for Destination Toronto and Range Rover and plans to pitch it in 2027.",
+      "adsn_take": "Imagine a publisher telling a tourism board, “We got you into the answer when someone asked where to take the kids for spring break.” That’s a pretty compelling pitch. The first question we’d ask is how often Toronto came up before the campaign. The second is whether anyone booked a trip.",
+      "sources": [
+        {
+          "name": "ADWEEK",
+          "url": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/"
+        }
+      ]
+    },
+    {
+      "title": "Your alma mater is an ad network.",
+      "date": "2026-12-23",
+      "url": "https://theadsn.com/daily/2026-12-23/#story-3",
+      "reporting": "Van Wagner rolled out AudienceLINK on Tuesday. College athletic departments can use the fan data they already have to help sponsors extend stadium and radio campaigns to mobile and connected TV.",
+      "adsn_take": "Say a local car dealer sponsors the halftime show. On Monday, the school can help the dealer reach fans who live close enough to actually buy a car. We’d ask the dealer one question at renewal. Did that money come out of the sponsorship budget or the budget for getting people to the dealership? The second one is where this gets interesting.",
+      "sources": [
+        {
+          "name": "Van Wagner’s announcement",
+          "url": "https://www.vanwagner.com/van-wagner-introduces-audiencelink-to-enhance-sponsorship-engagement-beyond-game-day/"
+        }
+      ]
+    },
+    {
+      "title": "Finally, a friend who tells you exactly what the friendship costs.",
+      "date": "2026-12-23",
+      "url": "https://theadsn.com/daily/2026-12-23/#story-4",
+      "reporting": "Friend’s AI pendant can now browse the web and make purchases for you. The hardware and software package costs $999 a month. Founder Avi Schiffmann told TechCrunch that pricing was correct. He estimates an active user can cost the company $500 to $900 a month in AI compute alone.",
+      "adsn_take": "At the high end, that leaves $99 a month before you pay for the hardware, support or customer acquisition. Imagine paying almost $12,000 a year for a friend and still feeling guilty about calling too often.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        },
+        {
+          "name": "Founder’s X post via TechCrunch",
+          "url": "https://x.com/AviSchiffmann/status/2135452843842863379"
+        }
+      ]
+    },
+    {
+      "title": "Amazon invited the agent over. It kept the keys.",
+      "date": "2026-12-22",
+      "url": "https://theadsn.com/daily/2026-12-22/#story-1",
+      "reporting": "Amazon and Instinct announced a U.S. shopping integration on December 21. Instinct can bring in Alexa for Shopping recommendations without users first linking an Amazon account. But the final purchase happens on Amazon’s app or website. This is a new route into Amazon’s store, not checkout moving into someone else’s assistant.",
+      "adsn_take": "We’d separate owning the conversation from owning the transaction. An assistant can become the place where a purchase starts while the retailer keeps the checkout, the opportunity to recommend another item and the customer’s next visit. For brands, getting recommended and getting bought are still different jobs. Amazon has opened a door. It hasn’t handed over the building.",
+      "sources": [
+        {
+          "name": "Amazon announcement · December 21",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+        }
+      ]
+    },
+    {
+      "title": "The ad opportunity ends where the conversation gets personal.",
+      "date": "2026-12-22",
+      "url": "https://theadsn.com/daily/2026-12-22/#story-2",
+      "reporting": "OpenAI’s ad policies, updated December 21, say placements are assessed using both the nearby content and surrounding conversation. Ads do not run alongside content focused on sensitive health, legal or financial issues—even when a question is phrased generally. Routine questions in those areas can still qualify. Educational or fictional framing does not automatically make a placement appropriate.",
+      "adsn_take": "A search query is a few words. A conversation can tell you why those words matter. That makes context both the opportunity and the constraint. We’d want to understand which conversations are actually eligible before turning a giant user number into an inventory forecast. Not every useful answer needs a sponsor. Sometimes the smartest monetization decision is leaving the cash register closed.",
+      "sources": [
+        {
+          "name": "OpenAI ad policies · updated December 21",
+          "url": "https://openai.com/policies/ad-policies/"
+        }
+      ]
+    },
+    {
+      "title": "Your late-night snack run has an advertising business.",
+      "date": "2026-12-22",
+      "url": "https://theadsn.com/daily/2026-12-22/#story-3",
+      "reporting": "Gopuff and BevMo! named Surfside an offsite retail media partner in a multi-year deal announced December 21. Starting in January 2027, brands and agencies can use their first-party purchase data to build audiences, reach shoppers across digital channels and measure campaigns against sales. The partnership adds to Gopuff’s existing onsite offering, powered by Instacart Carrot Ads.",
+      "adsn_take": "Retail media is increasingly about what the retailer knows, not just space on its website. A purchase can help shape the next ad somewhere else. The useful test is whether that ad creates a sale that would not have happened anyway. Matching an impression to a receipt is helpful. It is not automatically proof that the impression caused the receipt. Snacks delivered in minutes; attribution debates delivered forever.",
+      "sources": [
+        {
+          "name": "Company announcement via EIN Presswire · December 21",
+          "url": "https://www.einnews.com/pr_news/963389633/gopuff-and-bevmo-select-surfside-as-offsite-retail-media-partner"
+        }
+      ]
+    },
+    {
+      "title": "Your assistant has interests. So does Meta.",
+      "date": "2026-12-21",
+      "url": "https://theadsn.com/daily/2026-12-21/#story-1",
+      "reporting": "Meta announced Interests, a Muse connector that shares a summary of users’ tastes and shopping preferences with Facebook and Instagram. The company says it shares the summary, not the full conversation. It is on by default for new Muse users with other profiles in their Meta Account, and users can edit or disable it. Ad personalization will begin no earlier than March 31.",
+      "adsn_take": "An agent doesn’t need an ad slot to help an ad business. Understanding what someone wants, then making the existing feed more useful to advertisers, could be a very good business all by itself. We’d watch whether people understand the exchange as closely as we watch the performance. “Optional” does a lot of work when the switch starts in the on position.",
+      "sources": [
+        {
+          "name": "Muse’s announcement · primary source",
+          "url": "https://muse.ai/blog/muse-interests-connector"
+        }
+      ]
+    },
+    {
+      "title": "The agent would like a commission.",
+      "date": "2026-12-21",
+      "url": "https://theadsn.com/daily/2026-12-21/#story-2",
+      "reporting": "Stripe’s referral-fee test surfaced Friday. Its public documentation confirms a private preview in which agents or marketplaces can attach an agreed percentage fee to purchases using shared payment tokens. The supported range is 0–50%; that ceiling is not a standard commission. The seller or its platform pays, as agreed in advance. During the preview, a refund or dispute does not automatically reverse the referral fee.",
+      "adsn_take": "We’ve spent years paying for the click that might become a customer. Paying for the customer sounds pretty good. Until the customer returns the product and the acquisition bill stays put. The important number is still profit after fees and returns. And if an agent gets paid by the seller, shoppers deserve to understand what influences its recommendations. New interface. Very familiar incentives.",
+      "sources": [
+        {
+          "name": "Stripe’s documentation · private preview",
+          "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT wants the whole brief.",
+      "date": "2026-12-21",
+      "url": "https://theadsn.com/daily/2026-12-21/#story-3",
+      "reporting": "OpenAI launched ChatGPT for Marketing on Friday. Its Marketing plugin draws on customer research, brand guidelines and past campaigns, with connected tools supporting planning, creative and measurement. Availability depends on plan, region and workspace settings. This is a product launch, not proof that it can run a business’s marketing unattended.",
+      "adsn_take": "We’re interested in who becomes the place where the work starts. If the brief, creative and reporting begin in ChatGPT, the other tools can remain essential while becoming less visible. That changes how software companies get discovered and keep customers. For marketers, the less glamorous opportunity is getting the brand materials and customer knowledge organized. Connecting twelve tools won’t rescue a brief that says “make it pop.”",
+      "sources": [
+        {
+          "name": "OpenAI’s announcement · primary source",
+          "url": "https://openai.com/index/market-beyond-your-means/"
+        },
+        {
+          "name": "Miguel G.’s public LinkedIn post · commentary",
+          "url": "https://es.linkedin.com/posts/guinaliu_getting-started-with-chatgpt-for-marketing-activity-7539797212474548224-RiO8"
+        }
+      ]
+    },
+    {
+      "title": "Adam wants more of your shopping cart.",
+      "date": "2026-12-17",
+      "url": "https://theadsn.com/daily/2026-12-17/#story-1",
+      "reporting": "AppLovin has made a binding offer to acquire Criteo for roughly $1.5 billion. That would bring approximately 17,000 performance advertisers and a commerce data business built around more than $1 trillion in annual sales. This is a proposed transaction, with conditions still to clear.",
+      "adsn_take": "Adam and the team are coming for a much bigger share of e-commerce spend. Advertiser relationships get them into more budgets. Purchase data could help their machine get better at earning those budgets. Everyone wants to talk about the AI model. The customers and the data feeding it still matter a lot.",
+      "sources": [
+        {
+          "name": "The announcement",
+          "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business/default.aspx"
+        },
+        {
+          "name": "X reactions via Techmeme",
+          "url": "https://www.techmeme.com/261216/p40"
+        }
+      ]
+    },
+    {
+      "title": "Your customers would like your margins.",
+      "date": "2026-12-17",
+      "url": "https://theadsn.com/daily/2026-12-17/#story-2",
+      "reporting": "Felix Braberg flagged a pattern worth paying attention to: Miniclip has AdSurge, Voodoo has Helix, and Hungry Studio has Hungry Exchange. Game companies are building more of the advertising business themselves.",
+      "adsn_take": "We keep coming back to this: if you spend all day buying users and monetizing them, eventually you start asking why somebody else owns so much of the business in between. Building an ad network is still hard. Getting advertisers to spend consistently is even harder. But these companies already have audiences and a reason to figure it out. We would take that seriously.",
+      "sources": [
+        {
+          "name": "Felix on LinkedIn",
+          "url": "https://pt.linkedin.com/in/felix-braberg-7a732b51"
+        },
+        {
+          "name": "Read his analysis",
+          "url": "https://www.gamigion.com/why-game-companies-are-becoming-ad-companies/"
+        }
+      ]
+    },
+    {
+      "title": "TikTok gave the boost button a sales rep.",
+      "date": "2026-12-17",
+      "url": "https://theadsn.com/daily/2026-12-17/#story-3",
+      "reporting": "TikTok is rolling out Promi, an AI assistant inside Promote that offers guidance on campaign goals, budgets and performance, according to Social Media Today. Researcher Jonah Manzano spotted the feature.",
+      "adsn_take": "Helping a small business get a campaign running is useful. But when the platform’s assistant recommends more budget, whose outcome is it optimizing for? We think that question gets much bigger as agents take on more marketing decisions. Making it easier to spend is step one. Knowing when to spend less is where you earn trust.",
+      "sources": [
+        {
+          "name": "The report + original screenshots",
+          "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
+        }
+      ]
+    }
+  ]
+}
