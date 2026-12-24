@@ -26,11 +26,7 @@ const carousel=$('#lineup');const arrows=$('.barlinks');
 function resize(){arrows.style.display=carousel.scrollWidth<=carousel.clientWidth+1?'none':'flex'}
 new ResizeObserver(resize).observe(carousel);
 [...arrows.children].forEach((el,i)=>el.onclick=()=>{const step=carousel.children[1].offsetLeft-carousel.children[0].offsetLeft;const max=carousel.scrollWidth-carousel.clientWidth;carousel.scrollTo({left:i?(carousel.scrollLeft>=max-2?0:carousel.scrollLeft+step):(carousel.scrollLeft<2?max:carousel.scrollLeft-step),behavior:'smooth'})});
-const menu=$('.menu'),nav=$('#guide'),tv=$('#tv'),screenBox=$('.screen'),poster=$('.poster'),audio=$('.audio');
-function toggle(open){nav.hidden=!open;menu.setAttribute('aria-expanded',String(open))}
-menu.onclick=()=>toggle(nav.hidden);
-document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!nav.hidden){toggle(false);menu.focus()}});
+const tv=$('#tv'),screenBox=$('.screen'),poster=$('.poster'),audio=$('.audio');
 let player,queue,current,ready=false,engaged=false,timer;
 function soundLabel(muted){
  audio.classList.toggle('audible',!muted);
