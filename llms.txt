@@ -8,6 +8,18 @@
 - [Can an ad get credit for a sale without a click?](https://theadsn.com/answers/view-through-conversions/)
 - [How does offsite retail media work?](https://theadsn.com/answers/offsite-retail-media/)
 - [How do you calculate incremental ROAS?](https://theadsn.com/answers/incremental-roas/)
+- [What ROAS do you need to break even?](https://theadsn.com/answers/break-even-roas/)
+- [Should you spend more if your average ROAS is strong?](https://theadsn.com/answers/marginal-roas/)
+- [Why is customer acquisition cost higher than CPA?](https://theadsn.com/answers/cpa-vs-cac/)
+- [How do refunds change reported ROAS?](https://theadsn.com/answers/roas-after-returns/)
+- [Is a 20% lift the same as 20 percentage points?](https://theadsn.com/answers/conversion-lift/)
+- [Why did sales go up when the attribution window changed?](https://theadsn.com/answers/conversion-window/)
+- [Can a conversion rate exceed 100%?](https://theadsn.com/answers/conversion-rate/)
+- [How do CPM and click-through rate determine CPC?](https://theadsn.com/answers/cpm-cpc-ctr/)
+- [What’s the difference between CPM and viewable CPM?](https://theadsn.com/answers/viewable-cpm/)
+- [Can average frequency hide wasted impressions?](https://theadsn.com/answers/reach-frequency/)
+- [How does real-time bidding work in advertising?](https://theadsn.com/answers/real-time-bidding/)
+- [What’s the difference between ads.txt and sellers.json?](https://theadsn.com/answers/ads-txt-sellers-json/)
 
 ## Reporting and interviews
 - [Latest Daily and archive](https://theadsn.com/daily/): Permanent editions use /daily/YYYY-MM-DD/. Story fragments point to individual articles.

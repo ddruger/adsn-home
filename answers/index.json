@@ -13,7 +13,9 @@
         "name": "Google Ads Help • About Conversion Lift",
         "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
       },
-      "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1"
+      "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1",
+      "topic": "Measurement and credit",
+      "example_type": "hypothetical"
     },
     {
       "question": "Can an ad get credit for a sale without a click?",
@@ -27,7 +29,9 @@
         "name": "Google Ads Help • View-through conversion window",
         "url": "https://support.google.com/google-ads/answer/7320922?hl=en"
       },
-      "related_reporting": "https://theadsn.com/daily/2026-12-23/#story-1"
+      "related_reporting": "https://theadsn.com/daily/2026-12-23/#story-1",
+      "topic": "Measurement and credit",
+      "example_type": "hypothetical"
     },
     {
       "question": "How does offsite retail media work?",
@@ -41,7 +45,9 @@
         "name": "IAB and MRC • Retail Media Measurement Guidelines",
         "url": "https://www.iab.com/wp-content/uploads/2024/01/IAB_Retail_Media_Measurement_Guidelines_January2024.pdf"
       },
-      "related_reporting": "https://theadsn.com/daily/2026-12-22/#story-3"
+      "related_reporting": "https://theadsn.com/daily/2026-12-22/#story-3",
+      "topic": "Media buying",
+      "example_type": "hypothetical"
     },
     {
       "question": "How do you calculate incremental ROAS?",
@@ -55,7 +61,329 @@
         "name": "Google Ads Help • About Conversion Lift",
         "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
       },
-      "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1"
+      "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1",
+      "topic": "Campaign economics",
+      "example_type": "hypothetical"
+    },
+    {
+      "question": "What ROAS do you need to break even?",
+      "answer": "Break-even return on ad spend equals 1 divided by your contribution margin before advertising, expressed as a decimal. Use incremental net sales if you want to know whether the ads paid for themselves.",
+      "url": "https://theadsn.com/answers/break-even-roas/",
+      "published": "2026-12-24",
+      "example": "A $100 order costs $50 in product, $12 in fulfillment and $8 in other variable costs. That leaves $30 for ads, a 30% margin. Spend $1,000 to generate $3,000 in extra sales and you earn $900 before ads. You’re $100 short. You need about $3,333 in extra sales, or 3.33x, to break even.",
+      "caveat": "Use the margin on the items the campaign sells. A discount changes both the revenue and the margin. If repeat orders are part of the case, name the payback period and include the costs of serving those orders.",
+      "adsn_take": "We’d put the break-even number next to the ROAS number in every dashboard. Watch how many green arrows change color.",
+      "source": {
+        "name": "Google Ads Help · Target ROAS bidding",
+        "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Target ROAS bidding",
+          "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+        },
+        {
+          "name": "Google Ads Help · Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        }
+      ],
+      "formula": "Break-even ROAS = 1 ÷ pre-ad contribution margin",
+      "example_title": "How 3x can lose money",
+      "topic": "Campaign economics",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/incremental-roas/"
+    },
+    {
+      "question": "Should you spend more if your average ROAS is strong?",
+      "answer": "Marginal ROAS estimates the revenue from the next dollar of advertising. Average ROAS divides total revenue credited to ads by total spend. The average can look great long after the next dollar stops paying for itself.",
+      "url": "https://theadsn.com/answers/marginal-roas/",
+      "published": "2026-12-24",
+      "example": "At $10,000 in spend, a campaign reports $50,000 in sales. At $12,000 it reports $53,000. Average ROAS is still 4.42x. The extra $2,000 bought a reported $3,000, or 1.5x. At a 40% contribution margin, even if all $3,000 were incremental, the increase would lose $800.",
+      "caveat": "A before-and-after comparison can pick up holiday demand, pricing or inventory changes. Test two spend levels in comparable randomized markets over the same dates. Measure total net revenue, normalize for market size and report uncertainty.",
+      "adsn_take": "When someone asks us to double a budget, we want to see the return on the second half.",
+      "source": {
+        "name": "Google Ads Help · Target ROAS bidding",
+        "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Target ROAS bidding",
+          "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+        },
+        {
+          "name": "Google Ads Help · Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        }
+      ],
+      "formula": "Marginal ROAS ≈ change in revenue ÷ change in spend",
+      "example_title": "The last $2,000",
+      "topic": "Campaign economics",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/break-even-roas/"
+    },
+    {
+      "question": "Why is customer acquisition cost higher than CPA?",
+      "answer": "Cost per action (CPA) divides campaign spend by counted actions. Customer acquisition cost (CAC) divides acquisition costs by new paying customers. A repeat order can count toward CPA. It cannot create a second new customer.",
+      "url": "https://theadsn.com/answers/cpa-vs-cac/",
+      "published": "2026-12-24",
+      "example": "A store spends $6,000 on ads and records 300 orders. That’s $20 per order. Only 120 buyers are new, so media spend per new customer is $50. Add $1,200 in acquisition creative and sales costs and CAC reaches $60 for that cohort.",
+      "caveat": "Match the customers to the cost base. For blended CAC, include all acquisition channels and all new customers. For a channel estimate, explain how you assigned shared costs and customers who touched multiple ads.",
+      "adsn_take": "We’d ask for a list of first orders before we asked for another screenshot of the ad account.",
+      "source": {
+        "name": "Google Ads Help · Average CPA",
+        "url": "https://support.google.com/google-ads/answer/6396841?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Average CPA",
+          "url": "https://support.google.com/google-ads/answer/6396841?hl=en"
+        },
+        {
+          "name": "Shopify · Customer acquisition",
+          "url": "https://www.shopify.com/blog/customer-acquisition"
+        }
+      ],
+      "formula": "CAC = acquisition costs ÷ new paying customers",
+      "example_title": "The $20 order and the $60 customer",
+      "topic": "Campaign economics",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/roas-after-returns/"
+    },
+    {
+      "question": "How do refunds change reported ROAS?",
+      "answer": "For revenue-based ROAS, subtract refunded sales from the original attributed revenue, then divide by the original ad spend. Use the same group of orders for both revenue figures.",
+      "url": "https://theadsn.com/answers/roas-after-returns/",
+      "published": "2026-12-24",
+      "example": "A retailer spends $5,000 in December and books $25,000 from the campaign. That’s 5x. Customers return $7,500 of those orders in January. The December campaign now has $17,500 in retained sales, or 3.5x. Subtracting those refunds from January’s new campaign would penalize the wrong ads.",
+      "caveat": "Match refunds by order ID. In Google Ads, a restatement changes the recorded value and a retraction removes the conversion from counts. Check whether your integration already sends adjustments. Return shipping still matters for profit.",
+      "adsn_take": "We’d give the holiday winner a trophy with a 30-day return policy.",
+      "source": {
+        "name": "Google Ads Help · Conversion adjustments",
+        "url": "https://support.google.com/google-ads/answer/7686447?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Conversion adjustments",
+          "url": "https://support.google.com/google-ads/answer/7686447?hl=en"
+        },
+        {
+          "name": "Google Ads Help · Target ROAS bidding",
+          "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+        }
+      ],
+      "formula": "Net revenue ROAS = (booked sales − refunds) ÷ spend",
+      "example_title": "A very good December and a very bad January",
+      "topic": "Campaign economics",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/break-even-roas/"
+    },
+    {
+      "question": "Is a 20% lift the same as 20 percentage points?",
+      "answer": "Relative conversion lift divides the difference between treatment and control conversion rates by the control rate. Absolute lift subtracts the control rate from the treatment rate. A move from 5% to 6% is a 20% relative lift and a one percentage point gain.",
+      "url": "https://theadsn.com/answers/conversion-lift/",
+      "published": "2026-12-24",
+      "example": "In a randomized test, 4,800 of 80,000 people assigned to the ad group buy. In the holdout, 1,000 of 20,000 buy. At the holdout rate, you’d expect 4,000 buyers in the larger group. The estimated gain is 800 buyers, well below the raw difference of 3,800.",
+      "caveat": "Count everyone assigned to each group, including people who never saw an impression. Check the confidence interval. If the control rate is zero, relative lift is undefined. Report the absolute difference.",
+      "adsn_take": "We like percentages. We like knowing what 800 customers are worth even more.",
+      "source": {
+        "name": "Google Ads Help · Conversion Lift",
+        "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        }
+      ],
+      "formula": "Relative lift = (test rate − control rate) ÷ control rate",
+      "example_title": "What happens with a smaller holdout?",
+      "topic": "Measurement and credit",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/attribution-vs-incrementality/"
+    },
+    {
+      "question": "Why did sales go up when the attribution window changed?",
+      "answer": "A conversion window sets how long after an eligible interaction a sale can receive ad credit. A longer window can include more purchases from the same order history without changing a single checkout.",
+      "url": "https://theadsn.com/answers/conversion-window/",
+      "published": "2026-12-24",
+      "example": "Take 100 purchases after eligible clicks. Sixty happened within seven days, 25 more by day 30 and 15 later. With one eligible click per order and no other attribution changes, a seven-day rule counts 60. A 30-day rule counts 85. That’s 42% more credited sales.",
+      "caveat": "Use a fully observed cohort. Yesterday’s clicks haven’t had 30 days to convert. Separate click and view rules, and check whether the report groups sales by interaction date or purchase date.",
+      "adsn_take": "We’d love a business where changing a dropdown sold 25 more pairs of shoes.",
+      "source": {
+        "name": "Google Ads Help · Conversion windows",
+        "url": "https://support.google.com/google-ads/answer/3123169?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Conversion windows",
+          "url": "https://support.google.com/google-ads/answer/3123169?hl=en"
+        },
+        {
+          "name": "Google Ads Help · Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        }
+      ],
+      "formula": "Compare the same clicks over the same observation period.",
+      "example_title": "Seven days versus thirty",
+      "topic": "Measurement and credit",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/view-through-conversions/"
+    },
+    {
+      "question": "Can a conversion rate exceed 100%?",
+      "answer": "Yes. Google Ads divides conversions by eligible ad interactions. When an interaction can receive credit for several actions, that ratio can exceed 100%. The share of distinct visitors who bought something cannot.",
+      "url": "https://theadsn.com/answers/conversion-rate/",
+      "published": "2026-12-24",
+      "example": "A campaign gets 100 clicks from 100 people. Eighty sign up and 35 of those same people buy. If both actions count toward conversions, the campaign records 115 conversions per 100 clicks. Its purchase rate per visitor is 35%.",
+      "caveat": "Break out the report by action. Counting one conversion per interaction for each action can still count both a signup and a purchase. Check duplicate tags separately before changing bidding goals.",
+      "adsn_take": "We’d be thrilled with a 115% purchase rate. We’d also call whoever installed the pixel.",
+      "source": {
+        "name": "Google Ads Help · Conversion rate",
+        "url": "https://support.google.com/google-ads/answer/2684489?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Conversion rate",
+          "url": "https://support.google.com/google-ads/answer/2684489?hl=en"
+        },
+        {
+          "name": "Google Ads Help · Counting conversions",
+          "url": "https://support.google.com/google-ads/answer/3438531?hl=en"
+        }
+      ],
+      "formula": "Conversion rate = counted conversions ÷ eligible interactions",
+      "example_title": "One click, two goals",
+      "topic": "Measurement and credit",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/cpa-vs-cac/"
+    },
+    {
+      "question": "How do CPM and click-through rate determine CPC?",
+      "answer": "CPM is the cost of 1,000 impressions. Click-through rate (CTR) is clicks divided by impressions. Average cost per click (CPC) is spend divided by clicks. With matching inputs, any two of these metrics determine the third when clicks and impressions are positive.",
+      "url": "https://theadsn.com/answers/cpm-cpc-ctr/",
+      "published": "2026-12-24",
+      "example": "One placement costs $12 per thousand impressions and earns a 0.6% CTR. That’s six clicks per thousand, or $2 each. A $20 placement with a 2% CTR delivers 20 clicks per thousand, or $1 each. The higher CPM bought cheaper clicks.",
+      "caveat": "Use the same click definition in both reports. If the first placement converts 10% of clicks and the second converts 2%, their costs per purchase are $20 and $50. The ranking flips again.",
+      "adsn_take": "We’d like to congratulate both media buyers on winning the same spreadsheet.",
+      "source": {
+        "name": "Google Ads Help · Average cost per click",
+        "url": "https://support.google.com/google-ads/answer/14074?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Average cost per click",
+          "url": "https://support.google.com/google-ads/answer/14074?hl=en"
+        },
+        {
+          "name": "Google Ads Help · Click-through rate",
+          "url": "https://support.google.com/google-ads/answer/2615875?hl=en"
+        }
+      ],
+      "formula": "CPC = CPM ÷ (1,000 × CTR as a decimal)",
+      "example_title": "When the expensive impression wins",
+      "topic": "Media buying",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/cpa-vs-cac/"
+    },
+    {
+      "question": "What’s the difference between CPM and viewable CPM?",
+      "answer": "CPM uses all counted impressions. Effective viewable CPM divides the same spend by viewable impressions in thousands. A viewability threshold tells you whether an ad had an opportunity to be seen. It cannot tell you who paid attention.",
+      "url": "https://theadsn.com/answers/viewable-cpm/",
+      "published": "2026-12-24",
+      "example": "A buyer pays $800 for 100,000 impressions. Of those, 80,000 are measurable and 40,000 qualify as viewable. CPM is $8. Viewability among measurable impressions is 50%. Effective viewable CPM is $20. Dividing $8 by 50% gives the wrong answer because it ignores unmeasured inventory.",
+      "caveat": "Ask for served, measurable and viewable counts. Google’s standard display example uses at least half the ad on screen for at least one second. Check the format’s own rule before comparing display with video.",
+      "adsn_take": "If we’re buying an opportunity to be seen, we’d like to know how many opportunities nobody could measure.",
+      "source": {
+        "name": "Google Ads Help · Viewable CPM",
+        "url": "https://support.google.com/google-ads/answer/3499086?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Viewable CPM",
+          "url": "https://support.google.com/google-ads/answer/3499086?hl=en"
+        }
+      ],
+      "formula": "Effective vCPM = spend × 1,000 ÷ viewable impressions",
+      "example_title": "The missing 20,000 impressions",
+      "topic": "Media buying",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/cpm-cpc-ctr/"
+    },
+    {
+      "question": "Can average frequency hide wasted impressions?",
+      "answer": "Reach counts distinct people exposed over a period. Average frequency divides person-level impressions by people reached. An average of three can describe very different viewing patterns.",
+      "url": "https://theadsn.com/answers/reach-frequency/",
+      "published": "2026-12-24",
+      "example": "Two campaigns reach 100,000 people with 300,000 person-level impressions each. In one, everyone sees three ads. In the other, 90,000 people see one and 10,000 see 21. That last 10% gets 70% of the impressions.",
+      "caveat": "Ask for the distribution and the number of people reached at least twice. For connected TV, check whether the report counts households, devices or modeled viewers. A single TV playback can reach multiple people. High frequency alone does not prove waste.",
+      "adsn_take": "We’d ask what the 21st impression did for the business. The answer might be a sale. It might be a customer looking for the mute button.",
+      "source": {
+        "name": "Google Ads Help · Reach and frequency",
+        "url": "https://support.google.com/google-ads/answer/2472714?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Reach and frequency",
+          "url": "https://support.google.com/google-ads/answer/2472714?hl=en"
+        }
+      ],
+      "formula": "Average frequency = person-level impressions ÷ unique people reached",
+      "example_title": "Same reach, same average, different audience",
+      "topic": "Media buying",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/viewable-cpm/"
+    },
+    {
+      "question": "How does real-time bidding work in advertising?",
+      "answer": "Real-time bidding (RTB) lets buyers bid on an individual ad opportunity as it becomes available. OpenRTB is a standard for exchanging requests and bids. The auction rules determine what a winning buyer pays.",
+      "url": "https://theadsn.com/answers/real-time-bidding/",
+      "published": "2026-12-24",
+      "example": "A publisher offers one display impression with a $5 CPM floor. Two eligible buyers bid $8 and $12 CPM. In a simple first-price auction, the $12 bid wins. If the impression is billable, that’s 1.2 cents before fees. A million identical wins would cost $12,000.",
+      "caveat": "Check the floor, auction type, creative eligibility and billing event. A winning bid, an ad that renders and an impression that meets a viewability threshold are separate events.",
+      "adsn_take": "We’d rather reconcile a thousand wins with the invoice than spend another meeting talking about the speed of the auction.",
+      "source": {
+        "name": "IAB Tech Lab · OpenRTB",
+        "url": "https://iabtechlab.com/standards/openrtb/"
+      },
+      "sources": [
+        {
+          "name": "IAB Tech Lab · OpenRTB",
+          "url": "https://iabtechlab.com/standards/openrtb/"
+        }
+      ],
+      "formula": "A $12 CPM bid values one impression at $0.012.",
+      "example_title": "A very small auction",
+      "topic": "Media buying",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/ads-txt-sellers-json/"
+    },
+    {
+      "question": "What’s the difference between ads.txt and sellers.json?",
+      "answer": "A publisher uses ads.txt to list accounts authorized to sell its inventory. An advertising platform uses sellers.json to describe the sellers behind account IDs. The SupplyChain object records the selling path declared for a particular bid request.",
+      "url": "https://theadsn.com/answers/ads-txt-sellers-json/",
+      "published": "2026-12-24",
+      "example": "A publisher lists exchange.example, 42, DIRECT in ads.txt. The buyer checks account 42 in that exchange’s sellers.json and compares the seller with the publisher. A request naming account 42 at a different exchange needs its own check. Account numbers can repeat across systems.",
+      "caveat": "DIRECT describes the publisher’s relationship to the listed account. It doesn’t establish that the entire transaction has no intermediaries. Check the request’s supply chain and flag missing or confidential entries for review. Authorization alone cannot prove a human viewed the ad.",
+      "adsn_take": "We’d ask for the path on a real impression. Everyone’s supply chain looks direct in a sales deck.",
+      "source": {
+        "name": "IAB Tech Lab · Authorized digital sellers",
+        "url": "https://iabtechlab.com/ads-txt/"
+      },
+      "sources": [
+        {
+          "name": "IAB Tech Lab · Authorized digital sellers",
+          "url": "https://iabtechlab.com/ads-txt/"
+        },
+        {
+          "name": "IAB Tech Lab · Sellers.json and the SupplyChain object",
+          "url": "https://iabtechlab.com/sellers-json/"
+        }
+      ],
+      "formula": "Match the selling system’s domain and account ID together.",
+      "example_title": "Who is account 42?",
+      "topic": "Media buying",
+      "example_type": "hypothetical",
+      "related_guide": "https://theadsn.com/answers/real-time-bidding/"
     }
   ]
 }
