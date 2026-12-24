@@ -1,21 +1,41 @@
 const origin = 'https://theadsn.com';
 const base = 'https://api.beehiiv.com/v2/publications/pub_c21bffdf-e7d0-4cef-b666-a86b8d538e4c';
+const lists = {
+  adsys:'nl_list_01a2a942-35ba-7d30-b341-4824f780f79d',
+  daily:'nl_list_01a2a942-be26-7745-abbb-8bf178d295d1',
+  irl:'nl_list_01a2a943-18f2-797a-8d0e-ea9be8a533da',
+  newsletter:'nl_list_01a2a943-786a-73b4-926b-75d16be167d5'
+};
+let readyUntil=0;
 const attempts = new Map();
 export default async function signup(req,res) {
   res.setHeader('Cache-Control','no-store');
   res.setHeader('Vary','Origin');
   if(req.headers.origin !== origin) return res.status(403).end();
   res.setHeader('Access-Control-Allow-Origin',origin);
-  res.setHeader('Access-Control-Allow-Methods','POST, OPTIONS');
+  res.setHeader('Access-Control-Allow-Methods','GET, POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers','Content-Type');
   if(req.method==='OPTIONS') return res.status(204).end();
+  if(req.method==='GET'){
+    if(readyUntil>Date.now()) return res.status(200).json({ready:true});
+    const token=process.env.BEEHIIV_API_KEY;
+    if(!token) return res.status(503).end();
+    try{
+      const check=await fetch(base+'/newsletter_lists?limit=100',{headers:{Authorization:'Bearer '+token},signal:AbortSignal.timeout(4500)});
+      if(!check.ok)return res.status(503).end();
+      const {data}=await check.json();
+      if(!Object.values(lists).every(id=>data.some(l=>l.id===id)))return res.status(503).end();
+      readyUntil=Date.now()+60000;
+      return res.status(200).json({ready:true});
+    }catch{return res.status(503).end()}
+  }
   if(req.method!=='POST') return res.status(405).end();
   if(req.headers['content-type']?.split(';')[0]!=='application/json') return res.status(415).end();
   const {list,email,name,company='',website}=req.body||{};
   const valid=(s,n)=>typeof s==='string' && s.length<=n && !/[\x00-\x1f]/.test(s);
-  if(!['newsletter','daily','irl','adsys'].includes(list)||website||!valid(email,254)||!/^\S+@[^@\s]+\.[^@\s]+$/.test(email)||
+  if(!['newsletter','daily','irl','adsys'].includes(list)||website||!valid(email,254)||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)||
      !valid(name,100)||!name.trim()||!valid(company,120)||(list==='irl'&&!company.trim()))return res.status(400).end();
-  const key=process.env.BEEHIIV_API_KEY, id=process.env['LIST_'+list.toUpperCase()];
+  const key=process.env.BEEHIIV_API_KEY, id=lists[list];
   if(!key || !/^nl_list_[a-f0-9-]{36}$/.test(id||'')) return res.status(503).end();
   const ip=req.headers['x-vercel-forwarded-for'] || req.socket.remoteAddress;
   const now=Date.now();
@@ -34,7 +54,7 @@ export default async function signup(req,res) {
     if(!result.ok)return res.status(502).end();
     const {data}=await result.json();
     if(!data?.id || !['active','pending','validating'].includes(data.status))return res.status(502).end();
-    if(data.status==='active' && result.status===200){
+    if(data.status==='active'){
       const added=await post('/newsletter_lists/'+id+'/subscriptions',{subscription_id:data.id});
       if(!added.ok && added.status!==409)return res.status(502).end();
     }
