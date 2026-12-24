@@ -16,7 +16,7 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:ital,wght@0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
-<script async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+
 <style>
 :root{--ink:#082345;--red:#c41016;--paper:#faf7ef}
 *{box-sizing:border-box}
@@ -78,20 +78,13 @@ dialog{padding:36px 20px 24px}.cta{padding:14px 18px;gap:14px}.read{font-size:13
 <h1>We found our<br><em>third amigo.</em></h1>
 <p class="intro">Imran Khan is officially joining James Borow and Daniel Druger as the third partner at ADSN.</p>
 <div class="actions">
-<button class="cta" data-open="signup">Get on the list <svg width="21" height="18" viewBox="0 0 21 18" aria-hidden="true"><path d="M1 9H19M12 2L19 9L12 16" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+<button class="cta" data-adsn="newsletter">Get on the list <svg width="21" height="18" viewBox="0 0 21 18" aria-hidden="true"><path d="M1 9H19M12 2L19 9L12 16" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
 <button class="read" data-open="release">Read the announcement</button>
 </div>
 <p class="note">Get the ADSN newsletter for new shows and <a href="/IRL/">ADSN IRL</a> events in 2027.</p>
 </section>
 </main>
-<dialog id="signup" aria-labelledby="signup-title">
-<button class="close" aria-label="Close signup">×</button>
-<p class="kicker">ADSN</p>
-<h2 id="signup-title">Get on the list.</h2>
-<p>Get the latest episodes, interviews and live event announcements in the ADSN newsletter.</p>
-<div id="newsletter"></div>
-<a class="fallback" href="https://adsn.beehiiv.com/subscribe">Subscribe directly on Beehiiv ↗</a>
-</dialog>
+
 <dialog id="release" aria-labelledby="release-title">
 <button class="close" aria-label="Close announcement">×</button>
 <p class="kicker">ADSN &nbsp; / &nbsp; Press release</p>
@@ -101,22 +94,17 @@ dialog{padding:36px 20px 24px}.cta{padding:14px 18px;gap:14px}.read{font-size:13
 <p>What began as a podcast has grown into a network covering the business of ads like a sport. ADSN interviews the executives behind the platforms, breaks news about industry moves and turns those moves into collectible trading cards.</p>
 <p>In 2027, the partners plan to launch new shows and introduce <a href="/IRL/">ADSN IRL</a>, a series of live events where the people building ad platforms and the marketers using them can meet in person.</p>
 <p><b>About ADSN</b><br>ADSN is where monetization meets marketing. Founded by James Borow and Daniel Druger, ADSN covers the business of advertising through shows including <i>The Rundown</i> and <i>30 Minutes</i>, a newsletter and live events.</p>
-<button class="cta" data-open="signup">Get on the list</button>
+<button class="cta" data-adsn="newsletter">Get on the list</button>
 </dialog>
 <script>
-const slot=document.querySelector('#newsletter');
+
 for(const button of document.querySelectorAll('[data-open]')){
  button.onclick=()=>{
   button.closest('dialog')?.close();
   const modal=document.getElementById(button.dataset.open);
   modal.showModal();
   modal.scrollTop=0;
-  if(modal.id==='signup' && !slot.firstChild){
-   const script=document.createElement('script');
-   script.src='https://subscribe-forms.beehiiv.com/v3/loader.js';
-   script.setAttribute('data-beehiiv-form','fd0a0f67-9558-4ea3-8ab6-b22f127ab1c7');
-   slot.append(script);
-  }
+
  };
 }
 for(const modal of document.querySelectorAll('dialog')){
@@ -127,5 +115,5 @@ for(const modal of document.querySelectorAll('dialog')){
  };
 }
 </script>
-</body>
+<style>button[data-adsn]{cursor:pointer;border:0;font-family:inherit}</style><script src="/assets/signup.js" data-endpoint="https://adsn-signup.vercel.app/api/signup"></script></body>
 </html>

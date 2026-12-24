@@ -65,8 +65,8 @@ header,main,footer{width:90%}header{height:58px}.logo{width:74px}main{display:fl
 <div class="host"><em>Hosted by</em> Greg Lieber</div>
 <div class="star" aria-hidden="true">✦</div>
 <div class="invite"><h2>Who takes home an ADSY?</h2>
-<p>We’re announcing the winners soon. Sign up for ADSN and we’ll email you the results.</p>
-<a class="cta" id="open" href="https://subscribe-forms.beehiiv.com/v3/forms/0c672ae0-182c-409a-8b19-66af63959e2e?utm_source=adsys&amp;utm_campaign=adsys_2026">Get the winners <span aria-hidden="true">→</span></a></div>
+<p>We’re announcing the winners soon. Sign up for ADSYs updates and we’ll email you the results.</p>
+<button type="button" class="cta" data-adsn="adsys">Get the winners <span aria-hidden="true">→</span></button></div>
 </section>
 <figure>
 <div class="stage"><video controls playsinline preload="none" poster="/adsys/greg.jpg" width="720" height="900" aria-label="Greg Lieber opens the 2026 ADSYs with a musical number" src="/adsys/opening.mp4"> <a href="/adsys/opening.mp4">Watch the opening number</a></video></div>
@@ -74,18 +74,4 @@ header,main,footer{width:90%}header{height:58px}.logo{width:74px}main{display:fl
 </figure>
 </main>
 <footer><span>© 2026 ADSN</span><a href="/daily/">ADSN Daily ↗</a></footer>
-<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Close">×</button></form>
-<h2 id="title">Get the ADSYs winners</h2>
-<p>Subscribe to ADSN for the winner announcements.</p>
-<div id="signup"><iframe title="ADSYs winner announcement signup" src="https://subscribe-forms.beehiiv.com/v3/forms/0c672ae0-182c-409a-8b19-66af63959e2e?utm_source=adsys&amp;utm_campaign=adsys_2026" style="border:0;width:calc(100% + 128px);margin-left:-64px;height:330px;max-height:58svh"></iframe></div>
-<a href="https://subscribe-forms.beehiiv.com/v3/forms/0c672ae0-182c-409a-8b19-66af63959e2e?utm_source=adsys&amp;utm_campaign=adsys_2026" target="_blank" rel="noopener">Open the form in a new tab</a>
-</dialog>
-<script>
-const dialog=document.querySelector('dialog');
-document.querySelector('#open').addEventListener('click',e=>{
- if(!dialog.showModal)return;
- e.preventDefault();dialog.showModal();window.dispatchEvent(new Event('resize'));
-});
-dialog.addEventListener('click',e=>{const b=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))dialog.close()});
-</script>
-</body></html>
+<style>button[data-adsn]{cursor:pointer;border:0;font-family:inherit}</style><script src="/assets/signup.js" data-endpoint="https://adsn-signup.vercel.app/api/signup"></script></body></html>
