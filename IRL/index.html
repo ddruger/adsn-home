@@ -29,49 +29,9 @@ button,input{font:inherit}.cta{cursor:pointer}dialog{width:min(460px,calc(100vw 
 <p class="eyebrow">Coming in 2027</p>
 <h1 id="headline">Where monetization meets marketing.</h1>
 <p class="intro">Both sides of the ad business.<br>In the same room.</p>
-<button class="cta" type="button" id="open-waitlist">Join the waitlist</button>
+<button class="cta" type="button" data-adsn="irl">Join the waitlist</button>
 <p class="note">Be first to hear about our 2027 events.</p>
 </section>
 </main>
 <footer class="footer"><span>ADSN IRL</span><a href="/">The business of ads.</a></footer>
-<dialog id="waitlist-modal" aria-labelledby="modal-title">
-<button class="modal-close" type="button" aria-label="Close waitlist form">×</button>
-<p class="modal-kicker">ADSN <span>IRL</span></p>
-<div id="signup-panel">
-<h2 id="modal-title">Join the waitlist.</h2>
-<p class="subcopy">Leave your details. We’ll be in touch when events are announced.</p>
-<form id="waitlist-form" method="POST" action="https://docs.google.com/forms/d/e/1FAIpQLSdFTcwZgyffoRBqUOmGopzAFp3t5Pyh1DTDuCg40mjxlUD76A/formResponse" target="waitlist-response">
-<label class="field"><span>Name</span><input name="entry.657226021" id="signup-name" type="text" autocomplete="name" required maxlength="200"></label>
-<label class="field"><span>Email</span><input name="entry.582756675" id="signup-email" type="email" autocomplete="email" required maxlength="254"></label>
-<label class="field"><span>Company</span><input name="entry.421743616" id="signup-company" type="text" autocomplete="organization" required maxlength="200"></label>
-<button class="cta submit-btn" type="submit" id="submit-waitlist">Join the waitlist</button>
-<p class="form-error" id="form-error" role="alert" hidden></p>
-<p class="privacy">Only updates about ADSN IRL.</p>
-</form>
-</div>
-<div class="success-panel" id="success-panel" hidden aria-live="polite" tabindex="-1">
-<h2>You’re on the list.</h2><p>We’ll email you when events are announced. See you in 2027.</p><button class="cta submit-btn" type="button" id="done-waitlist">Done</button>
-</div>
-</dialog>
-<iframe class="submission-frame" name="waitlist-response" id="waitlist-response" title="Waitlist submission" aria-hidden="true" tabindex="-1"></iframe>
-<script>
-(()=>{
-const modal=document.getElementById('waitlist-modal'), form=document.getElementById('waitlist-form'), submit=document.getElementById('submit-waitlist'), error=document.getElementById('form-error'), panel=document.getElementById('signup-panel'), success=document.getElementById('success-panel'), response=document.getElementById('waitlist-response');
-let pending=false,timer;
-function close(){modal.close()}
-document.getElementById('open-waitlist').addEventListener('click',()=>{modal.showModal();if(!success.hidden)document.getElementById('done-waitlist').focus();else document.getElementById('signup-name').focus()});
-modal.querySelector('.modal-close').addEventListener('click',close);document.getElementById('done-waitlist').addEventListener('click',close);
-modal.addEventListener('click',e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close()}});
-form.addEventListener('submit',e=>{
-if(pending){e.preventDefault();return}
-for(const input of form.querySelectorAll('input')){input.value=input.value.trim();input.setCustomValidity(input.value?'':'Please fill out this field.')}
-if(!form.reportValidity()){e.preventDefault();return}
-error.hidden=true;pending=true;submit.disabled=true;submit.textContent='Submitting…';
-timer=setTimeout(()=>{if(!pending)return;pending=false;submit.disabled=false;submit.textContent='Try again';error.textContent='We couldn’t confirm your submission. Please try again or email irl@adsnventures.com.';error.hidden=false},20000);
-});
-form.addEventListener('input',e=>{if(e.target instanceof HTMLInputElement)e.target.setCustomValidity('')});
-response.addEventListener('load',()=>{if(!pending)return;pending=false;clearTimeout(timer);panel.hidden=true;success.hidden=false;modal.setAttribute('aria-label','Waitlist confirmation');success.focus();form.reset()});
-})();
-</script>
-</body>
-</html>
+<style>button[data-adsn]{cursor:pointer;border:0;font-family:inherit}</style><script src="/assets/signup.js" data-endpoint=""></script></body></html>
