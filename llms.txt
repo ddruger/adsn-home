@@ -21,6 +21,16 @@
 - [How does real-time bidding work in advertising?](https://theadsn.com/answers/real-time-bidding/)
 - [What’s the difference between ads.txt and sellers.json?](https://theadsn.com/answers/ads-txt-sellers-json/)
 
+## Original analysis and interviews
+- [Did ADSN put AI in more episode titles than ads?](https://theadsn.com/answers/ai-in-adsn-headlines/)
+- [How can a brand measure discovery in AI search?](https://theadsn.com/answers/ai-search-brand-discovery/)
+- [Did the video ad drive the branded search?](https://theadsn.com/answers/video-branded-search/)
+- [Can ads pay for a free AI chatbot?](https://theadsn.com/answers/ai-chat-ad-economics/)
+- [How do you measure an ad that completes a task inside a chat?](https://theadsn.com/answers/actionable-ai-ads/)
+- [What happens to retail media when a shopping agent skips the shelf?](https://theadsn.com/answers/shopping-agents-retail-media/)
+- [When should a publisher put ads in an AI answer product?](https://theadsn.com/answers/ai-product-monetization/)
+- [Episode title data](https://theadsn.com/answers/ai-in-adsn-headlines/data.json)
+
 ## Reporting and interviews
 - [Latest Daily and archive](https://theadsn.com/daily/): Permanent editions use /daily/YYYY-MM-DD/. Story fragments point to individual articles.
 - [Daily edition index](https://theadsn.com/daily/editions.json): Newest first. Resolve relative URLs against https://theadsn.com/. The dated HTML is authoritative.

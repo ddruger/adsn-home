@@ -1,0 +1,433 @@
+{
+  "source": "https://anchor.fm/s/100dbf884/podcast/rss",
+  "method": "We counted each unique episode in the ADSN podcast feed dated January 1 through December 24, 2026 (UTC). We matched whole words regardless of case. AI-powered counts for AI. OpenAI alone does not. The second group matches ad, ads, advertising or adtech. A title can match both groups. Repeated words count once per group.",
+  "rows": [
+    {
+      "date": "2026-12-22",
+      "title": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
+      "guid": "c4688161-9047-4180-ad8c-c1793b9bb6e3",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": "30 Minutes: Imagination & Creativity 100x The Value Of Marketers In An AI World",
+      "guid": "dbcbf958-9ce6-40b4-9932-7cdce42a821e",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": "30 Minutes: 95% of people don't pay for AI, Andrea Tortella is building Thrad so you never have to",
+      "guid": "820be91f-1d54-4103-a695-b39c3e5d14a0",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-12-08",
+      "title": "30 Minutes | Yahoo's Comeback and the Power of Daily Habits",
+      "guid": "e10135e4-91da-4a9f-9b9d-5ed30c7f376b",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": "ADSN Rundown | Meta's Play for The Hardware Crown and New Media: Small TAM, Big Influence",
+      "guid": "7f02678b-bc65-4d99-948e-412991937bdc",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-12-01",
+      "title": "30 Minutes | Google's Dan Taylor on AI Search, Brand Discovery, and Measuring What Matters",
+      "guid": "aa5b4ae9-9022-4239-9cdc-76cc3a597907",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-11-25",
+      "title": "30 Minutes | Gokul Rajaram on the biggest mistakes startups make, what makes a good board member, and leadership qualities from some of the greats",
+      "guid": "10c8ad80-bfdb-4d38-9fc6-5449f465e6c3",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-11-18",
+      "title": "New Life for TV Classics, APIs Become Apps, and Adtech's Value Test | ADSN Rundown",
+      "guid": "fba597d3-3fe8-4d8b-86c4-b7696d0f61ce",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Knowledge Creators, New Media Business, and Going Beyond Brand Deals With Jenny Rothenberg | 30 Minutes",
+      "guid": "34ac87d1-e009-43a0-930b-2f550779d782",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-11-06",
+      "title": "X's New Product Chapter, YouTube's Moat, and Creator Pay | ADSN Rundown",
+      "guid": "ce435394-3aeb-4f7e-a7c9-446c8e0cef98",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-11-04",
+      "title": "SPECIAL: ADSN + Unharnessed | Muse, AI Shopping, and the Future of Ads",
+      "guid": "dd24b968-775f-47d4-be49-a1ae9f863de9",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Netflix's Ad Strategy and Why Vibe Coding May Not Kill SaaS | ADSN Rundown",
+      "guid": "09fcfaa1-f74a-4fb9-a72e-49fb50ee59b5",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Will Shopping Agents Break Retail Media? ft. Ari Paparo | 30 Minutes",
+      "guid": "fd10bccc-614a-4829-8fd0-397ed59b6fd3",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Run-on-Ones, Career Advisors, and Unlimited PTO | Ladies Who Launch",
+      "guid": "1995b9ea-d269-4365-809f-f4b1d9ec2514",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-10-16",
+      "title": "Dorm Room Ads, Consumer AI Economics, and Apple's Big Opportunity | THE RUNDOWN",
+      "guid": "87b21f45-5891-4f5c-97c9-f57229065181",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Alex Hormozi, Shelby Sapp, and Noah Kagan All Have This One Things in Common | SPECIAL EPISODE w/ Jay Yang",
+      "guid": "7c1305b7-7db5-4f9a-90ee-cb04347957d9",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-10-01",
+      "title": "ADSN RUNDOWN | America.gov, McDonald’s Ads and Data Centers in Space",
+      "guid": "ba88efd7-c959-40e4-a3ec-4ea03f8e7945",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-09-30",
+      "title": "30 minutes: AI-Powered Scams Are Exploding and No One's Ready ft. Rob Leathern",
+      "guid": "435a3262-7bbb-4dd7-bf70-0c2ccacb2186",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-09-24",
+      "title": "ADSN RUNDOWN | Meta, Shopify and Stripe Build the New Open Web",
+      "guid": "00cc64bf-3ac7-40a9-93e6-af998da08c36",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-09-22",
+      "title": "30 minutes: The Millionaire Meme Maker and Humor Arbitrage ft. Jason Levin",
+      "guid": "354b194b-445f-4f52-8c05-3a368baf33a0",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-09-15",
+      "title": "30 minutes: How 450K Dashcams Are Training the Future of Physical AI ft. Zach Greenberger",
+      "guid": "800b9acc-4df4-4fdb-a9b8-7f079081f7e8",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-09-10",
+      "title": "ADSN RUNDOWN | Meta’s Muse, Agent Insurance, and Buttox Ads (not a joke)",
+      "guid": "049fcab2-d581-4942-a669-28492fb6b72f",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-09-08",
+      "title": "30 Minutes: Ghost Angels and Why Every Tech Mafia Has a Fund ft. Max Rivera",
+      "guid": "706a1aed-27c7-42c2-9f66-32942ffbbbbe",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-08-31",
+      "title": "30 minutes: How AI Can Make the Economy Better & Why AI Pessimists Are Wrong ft. Eric Seufert",
+      "guid": "924a9467-7afa-4e4e-9eca-ae1ea837427d",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-08-27",
+      "title": "ADSN RUNDOWN | Humanoid Robots, Live Commerce, Anthropic's $2T Moment",
+      "guid": "6e766411-2574-4130-80d0-5a7bbbfd5e39",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-08-21",
+      "title": "30 Minutes: Peptides, GLP-1s and the DIY Health Revolution ft. Dr. Neil Paulvin",
+      "guid": "4880b99b-e3c3-4338-957f-276c1b7bbb41",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-08-18",
+      "title": "ADSN RUNDOWN | Agents Won't Kill Ads, YouTube Kills the View, Apple's API",
+      "guid": "c032996a-23c9-47ba-8cf5-6d57bfe1cd73",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-08-13",
+      "title": "ADSN RUNDOWN | How Creators Took Over The Open Web",
+      "guid": "3341608b-eeed-47c9-bef9-3c453e985f97",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-08-11",
+      "title": "30 Minutes: Self-Driving Cars Are Here And What It Means for You ft. Harry Campbell",
+      "guid": "8cb6408f-21da-4bd4-a3eb-d7d5a3a6e2ce",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-08-06",
+      "title": "ADSN RUNDOWN | AI Slop Backlash, BMW the Ad Company?, and Arnold Flexes His App",
+      "guid": "e8f97dc9-ac29-4b1a-960c-9108430f077c",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-08-04",
+      "title": "No Permission Episode 1: Tackling the 67% GenZ Loneliness Epidemic ft. Carter Munk",
+      "guid": "2adf1a46-f38d-4efc-97c2-dae018c11e68",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-07-29",
+      "title": "ADSN RUNDOWN | Women Dominate the App Economy, TikTok Rivals Amazon, Jersey Mike's $8B IPO",
+      "guid": "3d19429a-1798-43a2-bc30-95ad1d440156",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-07-16",
+      "title": "Why No One Knows Who You Are (And How to Fix It) | Joe Zappa, Sharp Pen Media",
+      "guid": "21240f54-306f-478b-b6df-89e7d27989a8",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-07-08",
+      "title": "Ads Rule Everything: We're All Marketing, How to be a Real Problem Solver, and Prediction Market Hedging",
+      "guid": "8a990eca-7d8c-4af9-bc82-0ef57572c934",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-06-18",
+      "title": "The Most Capital Intensive Week in Tech: SpaceX, Cursor, and Agentic Banking",
+      "guid": "d640c5e2-d711-42a7-b29b-8c4660d56728",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-06-11",
+      "title": "Alphabet's $80B Raise, the App Distribution Crisis, and Why Substack Is a Landlord",
+      "guid": "efefae64-dc92-4783-a898-8872a1516268",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-06-05",
+      "title": "Why B2B Advertising Is Broken and How Newsletters are the Next Frontier | ft. Adam Ryan",
+      "guid": "3ae49608-c053-488e-ad8a-0602a7ce9934",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-05-30",
+      "title": "Chat Apps Are the New Newsfeeds, AI Isn't Public Opinion, and Kuzma Goes Deep",
+      "guid": "c4397932-2f45-4cbf-bb1d-3a8685bb00c0",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-05-28",
+      "title": "Why Marketing, Product, and Measurement are Collapsing ft. Brian Quinn, AppsFlyer",
+      "guid": "c82cf02c-07b0-4a38-be78-73ef60a19903",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-05-23",
+      "title": "Zuck’s Leaked Audio on Training AI, DraftKings CEO Goes Off & Why Your Feed Is Fake",
+      "guid": "96c2fbec-38e2-4faa-8469-a93a40bce983",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-05-13",
+      "title": "Why Everyone in Ads Is Wrong About OpenAI, Shopify, and Gen Z",
+      "guid": "1e54660a-2e54-4097-9576-f5d24c60429d",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-05-07",
+      "title": "GameStop Wants to Buy eBay, Parker Card Dies Overnight & Every Platform Goes API-First | ADSN Ep. 18",
+      "guid": "9eddb452-878b-4271-b71c-7302021d6ada",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-04-29",
+      "title": "Elon's $60B Lego Set and How PE Firms Are Using Claude Code to Kill Deals",
+      "guid": "b58c4a35-9f5f-409a-96c7-1139c435607c",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-04-22",
+      "title": "The Death of SaaS, OpenAI's Ad Problem, and Tim Cook Steps Down",
+      "guid": "d887cdb3-65af-4abf-835a-739b434db95d",
+      "ai": false,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-04-17",
+      "title": "She Rebuilt Her Entire Agency with AI in 3 Weeks ft. Julia Knight",
+      "guid": "6f442248-a514-4fa9-9054-6c0a5579df04",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-04-15",
+      "title": "The Masters vs. AI, Meta Muse is Everywhere, Why Diplo Thinks You Can’t Beat AI (And How You Can Use It)",
+      "guid": "eb0671ab-aad1-4d07-8641-6e6c9b8a4167",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-04-08",
+      "title": "OpenAI's $100M Grab, Elon Forces Grok on Wall Street & Ads for AI Agents",
+      "guid": "7e570e28-f193-4057-99ce-a2c18e037609",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-04-02",
+      "title": "Snapchat's $8M Turnaround Plan: Can This 6-Point Strategy Actually Save Snap?",
+      "guid": "35339ae7-75e5-42d3-b3b8-334c846c1757",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-04-01",
+      "title": "Token Spend Is the New Salary & AI Is Choosing Your Stack",
+      "guid": "3fd3ff4b-f174-4cb8-a433-7ef80f93115a",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-03-25",
+      "title": "Ads, AI, and the Internet Meltdown",
+      "guid": "ee9b5ce7-48f1-4c6e-a913-40ce1fbe40e2",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-03-22",
+      "title": "The New Marketing Playbook That's Leaving Most Brands Behind (ft. Olivia Kory, Haus)",
+      "guid": "975e3534-de03-4edb-8b19-5ad4e89a2d89",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-03-18",
+      "title": "Travis Kalanick’s Founder Pump-up Speech, and Why 40 Is Not the Deadline, It’s the Starting Line",
+      "guid": "e84115cc-b5b5-40e9-8164-73d9dfdae448",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-03-12",
+      "title": "How this founder is taking Cheetos head on w/ AI and Grass Fed Beef",
+      "guid": "effe4954-360d-45db-92a8-f0dabdc48bb1",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-03-11",
+      "title": "Meta's AI crackdown faces advertiser backlash, Visa gives cards to agents, and a new definition of SaaS",
+      "guid": "f955c8f4-6c5f-4af3-8933-4c755f51b951",
+      "ai": true,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-03-04",
+      "title": "Block Cuts 40%, Data Centers vs Offices, and Bots on Bots on Bots | Ft. Bock Exec Dante DiCicco",
+      "guid": "400ad2e6-83c6-4b16-9da2-0a5730e186ff",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-02-24",
+      "title": "a16z's Bryan Kim on why adtech is investable again, plus the energy space race, AI monetizing, and web 4.0",
+      "guid": "87609273-39d8-4089-80fe-c762b421c490",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-02-18",
+      "title": "The Agent Era: OpenAI Scoops OpenClaw, Manus Meets Ads Manager & Ben Putley on AI-Crypto Convergence",
+      "guid": "c8f91596-212f-43c1-809b-fd7250cbfb74",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-02-10",
+      "title": "From Moltbook to Mars, ADSN Heading to the Olympics, Netflix Meets the Senate",
+      "guid": "8d86d9db-946d-4882-8a07-be4f8b9b418d",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-02-03",
+      "title": "Sam Khoury on B2B Creator Businesses, Netflix+WB4EVA, the $1B Digital Twin, and Meta the Energy Company",
+      "guid": "1b7c9f2e-3d50-418f-a01c-9c2fb86c89f0",
+      "ai": false,
+      "ad_terms": false
+    },
+    {
+      "date": "2026-01-26",
+      "title": "AI ad wars with Eric Seufert, Netflix (social) media battle, and OpenAI’s ecomm money grab.",
+      "guid": "b488fe2a-7a7b-4028-a5c9-29cb7c6212fb",
+      "ai": true,
+      "ad_terms": true
+    },
+    {
+      "date": "2026-01-20",
+      "title": "ADSN is back! Agentic Commerce, Converging Media, and Mike Khristo on going from idea to launch with AI",
+      "guid": "d54afd54-5451-4a94-8a7c-947706a95bd8",
+      "ai": true,
+      "ad_terms": false
+    }
+  ]
+}
