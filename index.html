@@ -1,481 +1,150 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ADSN | Where monetization meets marketing</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://www.youtube.com"><link rel="stylesheet" href="/assets/network/network.css">
+<title>ADSN | Where monetization meets marketing</title><link rel="canonical" href="https://theadsn.com/"><meta name="description" content="Watch the latest show, catch up on industry moves and read ADSN Daily in three minutes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADSN">
 <meta property="og:title" content="ADSN | Where monetization meets marketing">
+<meta property="og:description" content="Watch the latest show, catch up on industry moves and read ADSN Daily in three minutes.">
+<meta property="og:url" content="https://theadsn.com/">
+<meta property="og:image" content="https://theadsn.com/social/home.jpg">
+<meta property="og:image:secure_url" content="https://theadsn.com/social/home.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ADSN hosts and the red ADSN wordmark. Where monetization meets marketing.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ADSN | Where monetization meets marketing">
-<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-<meta name="theme-color" content="#000000">
-<meta name="description" content="ADSN is a media network that includes a weekly live show, original shows, newsletter, and social media following the biggest headlines and people on the move, that focuses on big tech, advertising, and AI.">
-<script>try{var t=new URLSearchParams(location.search).get("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:ital,wght@0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --red:#DC2626;--blue:#2563EB;--blue-2:#93C5FD;
-  --bg:#0A0A0A;--surface:#111214;--surface-2:#17181B;--ink:#FFFFFF;--soft:#C8CAD0;--muted:#8B8E96;--line:#25272C;--line-2:#33363C;
-  --accent-ink:#93C5FD;--sel-bg:#FFFFFF;--sel-ink:#0A0A0A;--sel-sub:#4B4F58;--foot-bg:#000000;
-  --logo-filter:brightness(0) invert(1);--stage-shadow:0 30px 80px -30px rgba(37,99,235,.45);
-  --hero-bg:radial-gradient(70% 55% at 25% 20%,rgba(37,99,235,.20),transparent 70%),radial-gradient(40% 40% at 90% 10%,rgba(220,38,38,.10),transparent 70%);
-  --display:"Inter Tight","Inter",ui-sans-serif,system-ui,sans-serif;
-  --body:"Inter",ui-sans-serif,system-ui,sans-serif;
-  --r:12px;
-  color-scheme:dark;box-sizing:border-box;
-}
-:root:not([data-theme="dark"]){
-  color-scheme:light;
-  --bg:#F5F5F2;--surface:#FFFFFF;--surface-2:#F0F1F3;--ink:#0B0B0C;--soft:#41454D;--muted:#6B7079;--line:#E2E3E7;--line-2:#CFD2D8;
-  --accent-ink:#1D4ED8;--sel-bg:#0B0B0C;--sel-ink:#FFFFFF;--sel-sub:#A8ABB2;--foot-bg:#ECECE8;
-  --logo-filter:brightness(0);--stage-shadow:0 24px 60px -28px rgba(15,23,42,.45);
-  --hero-bg:radial-gradient(70% 55% at 25% 20%,rgba(37,99,235,.10),transparent 70%),radial-gradient(40% 40% at 90% 10%,rgba(220,38,38,.07),transparent 70%);
-}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-img{max-width:100%}
-.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-.eyebrow{font:600 12px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
-.eyebrow.red{color:var(--red)}
-.eyebrow.blue{color:var(--blue)}
-h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.025em;margin:0}
-h1{font-size:clamp(38px,5.6vw,68px);line-height:1;max-width:15ch;margin:0 0 16px}
-h2{font-size:clamp(30px,3.6vw,44px);line-height:1.05;margin:0 0 10px}
-h3{font-size:20px;line-height:1.2;letter-spacing:-.01em}
-.sub{color:var(--soft);max-width:62ch;margin:0 0 28px}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--blue-2);outline-offset:3px}
-[hidden]{display:none!important}
-
-/* Top bar */
-.topbar{background:#000;border-bottom:1px solid #25272C;position:sticky;top:0;z-index:20}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px}
-.logo{display:flex;align-items:center;height:64px}
-.logo img{height:46px;width:auto;display:block;mix-blend-mode:screen}
-.topnav{display:flex;align-items:center;gap:20px}
-.topnav>a{color:#C8CAD0;font:500 14px/1 var(--body);text-decoration:none}
-.topnav>a:hover{color:#fff}
-.topnav>a.pill{color:#fff;background:var(--red);padding:9px 14px;border-radius:999px;font-weight:600}
-.topnav>a.pill:hover{filter:brightness(1.1)}
-@media (max-width:620px){
-  .topbar .wrap{height:64px;gap:8px;padding:0 12px}
-  .logo{flex:none}
-  .logo img{width:58px;height:auto}
-  .topnav{flex-wrap:nowrap;gap:10px}
-  .topnav>a{font-size:12px;white-space:nowrap;padding:15px 0}
-  .topnav>a.pill{padding:10px;border-radius:999px}
-}
-
-/* Hero */
-.hero{background:var(--hero-bg),var(--bg);padding:56px 0 60px;border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
-@media (max-width:920px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:36px}}
-.hero h1{font-size:clamp(30px,calc(11vw - 4px),64px);line-height:1;letter-spacing:-.03em;max-width:none;margin:0 0 20px}
-/* Three fixed lines; the size tracks the column width. */
-@media (min-width:921px){.hero h1{font-size:clamp(36px,calc(5.3vw - 5px),58px)}}
-.hero h1 .l{display:block;white-space:nowrap}
-.lede{color:var(--soft);max-width:50ch;margin:0 0 26px;font-size:17px;line-height:1.6}
-.lede b{color:var(--ink);font-weight:600}
-.ctas{display:flex;gap:10px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:14px 18px;font:700 16px/1 var(--display);letter-spacing:-.01em;background:var(--red);color:#fff;cursor:pointer;text-decoration:none;transition:filter .15s,transform .05s}
-.btn:hover{filter:brightness(1.1)}.btn:active{transform:translateY(1px)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
-.btn.ghost:hover{background:var(--surface-2);filter:none}
-.btn svg{width:18px;height:18px;flex:none}
-.hero-right{min-width:0;scroll-margin-top:80px}
-.vhead{display:flex;align-items:center;gap:10px;font-size:clamp(20px,2vw,24px);letter-spacing:-.02em;margin:0 0 12px}
-.vhead i{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(220,38,38,.55);animation:pulse 1.8s infinite;flex:none}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(220,38,38,0)}100%{box-shadow:0 0 0 0 rgba(220,38,38,0)}}
-@media (prefers-reduced-motion:reduce){.vhead i{animation:none}}
-.hero-video{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--stage-shadow)}
-
-section.block{padding:72px 0 0;scroll-margin-top:64px}
-.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
-.section-head .sub{margin:0}
-
-/* Newsletter form (beehiiv embed, or a button until the embed code is added) */
-.nl-form{max-width:480px;min-height:47px}
-.nl-form iframe{display:block;width:100%;max-width:100%;border:0;background:transparent;margin:0}
-.nl-note{font-size:13px;color:var(--muted);margin:10px 0 0}
-
-/* Latest episode */
-.vplayer{position:relative;aspect-ratio:16/9;background:#000}
-.vplayer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vplayer button{all:unset;position:absolute;inset:0;cursor:pointer;display:block}
-.vplayer button:focus-visible{outline:2px solid var(--blue-2);outline-offset:-4px}
-.vplayer img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92;transition:opacity .2s}
-.vplayer button:hover img{opacity:1}
-.vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(220,38,38,.95);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
-.vplay svg{width:28px;height:28px;margin-left:4px}
-.vinfo{padding:16px 18px 18px}
-.vtag{display:inline-block;font:600 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
-.vinfo h3{font-size:clamp(19px,2.2vw,24px);letter-spacing:-.02em}
-.vlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media (max-width:880px){.vlist{grid-template-columns:minmax(0,1fr)}}
-.vlist li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;min-width:0}
-.vlist .vplay{width:56px;height:56px}
-.vlist .vplay svg{width:22px;height:22px}
-.vcap{padding:12px 14px 14px}
-.vcap .vtag{margin-bottom:6px}
-.vlist b{font:700 15px/1.3 var(--display);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-
-/* Watched by */
-.watchers{padding:44px 0 0;text-align:center}
-.watchers .eyebrow{margin-bottom:22px}
-.marquee{position:relative;overflow:hidden;display:grid;gap:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
-.mrow{display:flex;width:max-content;animation:marquee 48s linear infinite}
-.mrow.rev{animation-direction:reverse}
-.marquee:hover .mrow{animation-play-state:paused}
-.mset{display:flex;align-items:center;flex:none}
-.mset img{box-sizing:content-box;flex:none;height:26px;width:auto;max-width:150px;padding:0 34px;filter:var(--logo-filter);opacity:.72}
-.mset img.w-wide{height:15px;max-width:180px}
-.mset img.w-snap,.mset img.w-roku{height:22px}
-.mset img.w-comcast{height:34px}
-.mset img.w-apple,.mset img.w-lyft{height:28px}
-.mset img.w-sm{height:21px}
-.mset img.w-pg{height:25px}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (max-width:640px){.marquee{gap:22px}.mrow{animation-duration:36s}.mset img{height:19px;padding:0 22px}.mset img.w-wide{height:11px}.mset img.w-snap,.mset img.w-roku,.mset img.w-sm{height:16px}.mset img.w-comcast{height:25px}.mset img.w-apple,.mset img.w-lyft{height:21px}.mset img.w-pg{height:18px}}
-@media (prefers-reduced-motion:reduce){.marquee{-webkit-mask-image:none;mask-image:none}.mrow{animation:none;width:auto;justify-content:center}.mset{flex-wrap:wrap;justify-content:center;row-gap:20px}.mset[aria-hidden]{display:none}}
-
-/* Shows */
-.shows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-@media (max-width:880px){.shows{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){
-  .swipe{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -20px;padding:0 20px 6px;scroll-padding:0 20px}
-  .swipe::-webkit-scrollbar{display:none}
-  .swipe>*{flex:0 0 84%;scroll-snap-align:start;min-width:0}
-}
-.show{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:border-color .15s}
-a.show:hover{border-color:var(--ink)}
-.show .socials{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:6px 14px}
-.show .socials a{font:700 14px/1 var(--display);color:var(--red);text-decoration:none}
-.show .socials a:hover{text-decoration:underline;text-underline-offset:3px}
-.show .eyebrow{margin:0}
-.show .more{margin-top:auto;padding-top:6px;font:700 14px/1 var(--display);color:var(--red)}
-.show .more::after{content:" →"}
-.show h3{font-size:22px}
-.show p{margin:0;color:var(--soft);font-size:15px}
-
-/* Audience */
-.why-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-@media (max-width:880px){.why-grid{grid-template-columns:1fr}}
-.why-grid h3{margin-bottom:12px}
-.roster{list-style:none;margin:0;padding:0}
-.roster li{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.roster .pos{font:700 12px/22px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);background:rgba(37,99,235,.12);border:1px solid rgba(37,99,235,.35);border-radius:6px;padding:0 8px;grid-row:span 2;align-self:start;min-width:3.6em;text-align:center}
-.roster strong{font-weight:600}
-.roster span{color:var(--muted);font-size:14px}
-.guests{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
-.guests li{padding:12px 0;border-bottom:1px solid var(--line)}
-.guests strong{display:block;font:700 17px/1.25 var(--display)}
-.guests span{color:var(--muted);font-size:14px}
-@media (max-width:480px){.guests{gap:0 16px}.guests strong{font-size:15px}.guests span{font-size:13px;line-height:1.35;display:block}}
-.partners{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
-.partners p{margin:0 0 18px}
-.plogos{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px clamp(14px,1.7vw,22px)}
-.plogos img{flex:none;height:clamp(15px,2vw,24px);width:auto;filter:var(--logo-filter);opacity:.78;transition:opacity .15s}
-.plogos img:hover{opacity:1}
-.plogos img.tall{height:clamp(20px,2.7vw,32px)}
-/* Two-line wordmarks need more height to stay readable. */
-.plogos img.stack{height:clamp(24px,3vw,36px)}
-@media (max-width:640px){.plogos{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;mask-image:linear-gradient(90deg,#000 85%,transparent)}.plogos::-webkit-scrollbar{display:none}.plogos img{height:22px}.plogos img.tall{height:28px}.plogos img.stack{height:34px}}
-
-/* Newsletter + listen */
-.cta-band{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
-@media (max-width:880px){.cta-band{grid-template-columns:1fr}}
-.cta-card{border:1px solid var(--line);background:var(--surface);border-radius:var(--r);padding:26px 22px;scroll-margin-top:80px}
-.cta-card.dark{background:#000;border-color:#22304F;color:#fff;box-shadow:var(--stage-shadow)}
-.cta-card.dark p{color:#C8CAD0}
-.cta-card h2{font-size:clamp(26px,3vw,34px)}
-.cta-card p{margin:0 0 20px;color:var(--soft);max-width:52ch}
-.platforms{display:flex;gap:10px;flex-wrap:wrap}
-.platforms .btn{padding:12px 14px;font-size:15px}
-.plat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-@media (max-width:420px){.plat{grid-template-columns:1fr}}
-.plat a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:16px;border:1px solid var(--line-2);border-radius:var(--r);text-decoration:none;font:700 15px/1.2 var(--display);transition:border-color .15s,background .15s}
-@media (max-width:420px){.plat a{flex-direction:row;align-items:center}}
-.plat a:hover{border-color:var(--ink);background:var(--surface-2)}
-.plat svg{width:40px;height:40px;flex:none}
-.plat small{display:block;font:500 13px/1.3 var(--body);color:var(--muted);margin-top:3px}
-.nl-points{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px;color:#C8CAD0;font-size:15px}
-.nl-points li{display:flex;gap:10px;align-items:flex-start}
-.nl-points li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--red);margin-top:9px}
-
-/* Sponsor */
-.sponsor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:start}
-@media (max-width:880px){.sponsor{grid-template-columns:1fr;gap:24px}}
-.sponsor-pitch p{color:var(--soft);margin:0 0 14px;max-width:48ch}
-.offer{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.offer li{padding:12px 0;border-bottom:1px solid var(--line)}
-.offer strong{display:block;font:700 17px/1.25 var(--display)}
-.offer span{color:var(--muted);font-size:14px}
-.sponsor-pitch .btn{margin-top:8px;padding:15px 22px;font-size:17px}
-.sponsor .partners{grid-column:1/-1;margin-top:8px}
-
-footer{margin-top:72px;background:var(--foot-bg);border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:24px 0}
-footer a{color:var(--soft)}
-.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-</style>
-</head>
-<body>
-<div class="topbar"><div class="wrap">
-  <a class="logo" href="/" aria-label="ADSN home"><img src="/assets/adsn-logo.jpg" alt="ADSN" width="720" height="295"></a>
-  <nav class="topnav" aria-label="Main"><a href="#sponsor">Sponsor</a><a class="irl" href="/IRL">IRL</a><a href="https://adsnventures.com" target="_blank" rel="noopener">Ventures</a><a class="pill" data-adsn="newsletter" href="#newsletter">Subscribe</a></nav>
-</div></div>
-
-<header class="hero"><div class="wrap">
-  <div class="hero-grid">
-    <div>
-      <h1><span class="l">Where</span> <span class="l">monetization</span> <span class="l">meets marketing.</span></h1>
-      <p class="lede">Inside the platforms making money and the brands spending it. With people who know both.</p>
-      <div class="nl-form"><button type="button" class="btn" data-adsn="newsletter">Subscribe to ADSN</button></div>
-    </div>
-    <div class="hero-right" id="latest">
-      <h2 class="vhead"><i aria-hidden="true"></i>Airing Now on ADSN</h2>
-      <div class="hero-video">
-        <div class="vplayer" id="vplayer"></div>
-        <div class="vinfo"><span class="vtag" id="vtag">ADSN</span><h3 id="vtitle">Loading the newest episode…</h3></div>
-      </div>
-    </div>
-  </div>
-</div></header>
-
-<main class="wrap">
-  <section class="watchers" aria-labelledby="watchersTitle">
-    <p class="eyebrow" id="watchersTitle">Read and watched by people at</p>
-    <div class="marquee">
-      <div class="mrow">
-        <div class="mset">
-          <img src="/assets/watchers/snap.svg" alt="Snap" class="w-snap">
-          <img src="/assets/watchers/google.svg" alt="Google">
-          <img src="/assets/watchers/amazon.svg" alt="Amazon">
-          <img src="/assets/watchers/apple.svg" alt="Apple" class="w-apple">
-          <img src="/assets/watchers/meta.svg" alt="Meta" class="w-sm">
-          <img src="/assets/watchers/adobe.svg" alt="Adobe" class="w-sm">
-          <img src="/assets/watchers/reddit.svg" alt="Reddit">
-          <img src="/assets/watchers/spotify.svg" alt="Spotify">
-          <img src="/assets/watchers/tiktok.svg" alt="TikTok" class="w-sm">
-          <img src="/assets/watchers/pinterest.svg" alt="Pinterest">
-        </div>
-        <div class="mset" aria-hidden="true">
-          <img src="/assets/watchers/snap.svg" alt="" class="w-snap">
-          <img src="/assets/watchers/google.svg" alt="">
-          <img src="/assets/watchers/amazon.svg" alt="">
-          <img src="/assets/watchers/apple.svg" alt="" class="w-apple">
-          <img src="/assets/watchers/meta.svg" alt="" class="w-sm">
-          <img src="/assets/watchers/adobe.svg" alt="" class="w-sm">
-          <img src="/assets/watchers/reddit.svg" alt="">
-          <img src="/assets/watchers/spotify.svg" alt="">
-          <img src="/assets/watchers/tiktok.svg" alt="" class="w-sm">
-          <img src="/assets/watchers/pinterest.svg" alt="">
-        </div>
-      </div>
-      <div class="mrow rev">
-        <div class="mset">
-          <img src="/assets/watchers/uber.svg" alt="Uber" class="w-sm">
-          <img src="/assets/watchers/lyft.svg" alt="Lyft" class="w-lyft">
-          <img src="/assets/watchers/stripe.svg" alt="Stripe">
-          <img src="/assets/watchers/comcast.svg" alt="Comcast" class="w-comcast">
-          <img src="/assets/watchers/nbcuniversal.svg" alt="NBCUniversal" class="w-wide">
-          <img src="/assets/watchers/roku.svg" alt="Roku" class="w-roku">
-          <img src="/assets/watchers/pg.svg" alt="P&amp;G" class="w-pg">
-          <img src="/assets/watchers/thetradedesk.svg" alt="The Trade Desk" class="w-wide">
-          <img src="/assets/watchers/appsflyer.svg" alt="AppsFlyer">
-          <img src="/assets/watchers/taboola.svg" alt="Taboola" class="w-sm">
-        </div>
-        <div class="mset" aria-hidden="true">
-          <img src="/assets/watchers/uber.svg" alt="" class="w-sm">
-          <img src="/assets/watchers/lyft.svg" alt="" class="w-lyft">
-          <img src="/assets/watchers/stripe.svg" alt="">
-          <img src="/assets/watchers/comcast.svg" alt="" class="w-comcast">
-          <img src="/assets/watchers/nbcuniversal.svg" alt="" class="w-wide">
-          <img src="/assets/watchers/roku.svg" alt="" class="w-roku">
-          <img src="/assets/watchers/pg.svg" alt="" class="w-pg">
-          <img src="/assets/watchers/thetradedesk.svg" alt="" class="w-wide">
-          <img src="/assets/watchers/appsflyer.svg" alt="">
-          <img src="/assets/watchers/taboola.svg" alt="" class="w-sm">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="network" aria-labelledby="networkTitle">
-    <div class="section-head">
-      <div><h2 id="networkTitle">The ADSN network</h2><p class="sub">Never miss ADSN, four ways to follow along.</p></div>
-    </div>
-    <div class="shows swipe" aria-label="The ADSN network (swipe for more)">
-      <a class="show" data-adsn="newsletter" href="#newsletter"><p class="eyebrow blue">01 · Inboxes</p><h3>The Newsletter</h3><p>The week in big tech and AI, with episode recaps to 4.8K subscribers.</p><span class="more">Subscribe</span></a>
-      <a class="show" href="https://www.youtube.com/@theadsn" target="_blank" rel="noopener"><p class="eyebrow blue">02 · Big tech</p><h3>ADSN Rundown</h3><p>The weekly news show on Spotify, Apple Podcasts, and YouTube.</p><span class="more">Watch</span></a>
-      <a class="show" href="https://www.youtube.com/@theadsn" target="_blank" rel="noopener"><p class="eyebrow blue">03 · Shows</p><h3>ADSN Originals</h3><p>Long-form shows like Ladies Who Launch, 30 Minutes, No Permission, and more.</p><span class="more">Watch</span></a>
-      <div class="show"><p class="eyebrow blue">04 · Always on</p><h3>Social Media</h3><p>Follow along across LinkedIn, X, and Instagram to watch show clips and industry announcements.</p><span class="socials"><a href="https://www.linkedin.com/company/theadsn" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/the_adsn" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/adsn.ig/" target="_blank" rel="noopener">Instagram</a></span></div>
-    </div>
-  </section>
-
-  <section class="block" id="episodes" aria-labelledby="episodesTitle" hidden>
-    <div class="section-head">
-      <div><h2 id="episodesTitle">Recent Shows</h2></div>
-      <a class="btn ghost" href="https://www.youtube.com/@theadsn?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
-    </div>
-    <ul class="vlist swipe" id="vlist"></ul>
-  </section>
-
-  <section class="block" id="audience">
-    <h2>Who's watching, and who's been on</h2>
-    <p class="sub">The people who build, buy, and invest in advertising.</p>
-    <div class="why-grid">
-      <div>
-        <h3>Who's watching</h3>
-        <ul class="roster">
-          <li><span class="pos">Buy</span><strong>Media buyers and planners</strong><span>Agency traders at independents and holding companies</span></li>
-          <li><span class="pos">CMO</span><strong>Brand marketers and CMOs</strong><span>Managing six- to eight-figure media budgets</span></li>
-          <li><span class="pos">Build</span><strong>Ad tech operators and founders</strong><span>The people building platforms, DSPs, and monetization tools</span></li>
-          <li><span class="pos">VC</span><strong>Investors and advisors</strong><span>Venture investors across ad tech and media</span></li>
-          <li><span class="pos">Pub</span><strong>Publishers and creators</strong><span>Media owners figuring out how to monetize what's next</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Who's been on</h3>
-        <ul class="guests">
-          <li><strong>Eric Seufert</strong><span>Mobile Dev Memo</span></li>
-          <li><strong>Ari Paparo</strong><span>Marketecture, founder of Beeswax</span></li>
-          <li><strong>Bryan Kim</strong><span>Partner, a16z</span></li>
-          <li><strong>Gokul Rajaram</strong><span>Board member, Pinterest and Coinbase</span></li>
-          <li><strong>Conor McKenna</strong><span>Partner, LUMA Partners</span></li>
-          <li><strong>Per Sandell</strong><span>Head of Monetization Product, Spotify</span></li>
-          <li><strong>Patrick Harris</strong><span>Snap</span></li>
-          <li><strong>Adam Ryan</strong><span>CEO, Workweek</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="listen">
-    <div class="cta-band">
-      <div class="cta-card dark" id="newsletter">
-        <p class="eyebrow red">The ADSN newsletter</p>
-        <h2>Get the week in big tech, in your inbox</h2>
-        <p>Join 4,800+ people in ads, media, and tech. Free.</p>
-        <ul class="nl-points">
-          <li>The takeaways from every episode, without watching the whole thing</li>
-          <li>What we're reading and arguing about this week</li>
-          <li>First word on new shows, guests, and events</li>
-        </ul>
-        <div class="nl-form"><button type="button" class="btn" data-adsn="newsletter">Subscribe to ADSN</button></div>
-      </div>
-      <div class="cta-card">
-        <h2>Watch or listen anywhere</h2>
-        <p>New episodes every week, wherever you watch or listen.</p>
-        <div class="plat">
-          <a href="https://www.youtube.com/@theadsn" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#FF0000"/><path d="M16 13.5v13l11-6.5z" fill="#fff"/></svg><span>YouTube<small>Watch every episode</small></span></a>
-          <a href="https://open.spotify.com/show/3JyftL7aNBc7Q5axOdIaov" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#1DB954"/><path d="M10.5 15.2c6.3-1.9 13.4-1.4 19 1.7M11.7 20.6c5.3-1.5 11-1 15.6 1.6M12.8 25.7c4.3-1.2 8.7-.8 12.3 1.2" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"/></svg><span>Spotify<small>Watch or listen</small></span></a>
-          <a href="https://podcasts.apple.com/us/podcast/adsn/id1685124657" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="apg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F452FF"/><stop offset="1" stop-color="#832BC1"/></linearGradient></defs><rect width="40" height="40" rx="9" fill="url(#apg)"/><circle cx="20" cy="17" r="3.4" fill="#fff"/><path d="M20 22c-1.7 0-2.7 1-2.5 2.7l.7 6c.1 1.2.8 1.8 1.8 1.8s1.7-.6 1.8-1.8l.7-6c.2-1.7-.8-2.7-2.5-2.7z" fill="#fff"/><path d="M13.6 24.4a8.4 8.4 0 1 1 12.8 0M10.8 27.6a12.2 12.2 0 1 1 18.4 0" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/></svg><span>Apple Podcasts<small>Listen</small></span></a>
-        </div>
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="sponsor">
-    <div class="sponsor">
-      <div class="sponsor-pitch">
-        <p class="eyebrow red">Sponsor ADSN</p>
-        <h2>Put your brand in front of the people who run advertising</h2>
-        <p>Our audience buys, sells, builds, and invests in ads. Tell us what you have in mind and Daniel will get back to you within a couple of business days.</p>
-        <a class="btn" id="sponsorMail" href="mailto:daniel@adsnventures.com?subject=Sponsoring%20ADSN">Get in touch</a>
-      </div>
-      <ul class="offer">
-        <li><strong>Episode sponsorship</strong><span>A host-read spot on The Rundown or 30 Minutes</span></li>
-        <li><strong>On-set placement</strong><span>Your brand on the studio wall, James's hat, or the shirt, for 3 full months</span></li>
-        <li><strong>Newsletter ad</strong><span>A placement in the ADSN newsletter</span></li>
-      </ul>
-      <div class="partners">
-      <p class="eyebrow">You’re in good company</p>
-      <div class="plogos">
-        <img src="/assets/partners/thrad.svg" alt="Thrad" class="tall">
-        <img src="/assets/partners/adquick.png" alt="AdQuick">
-        <img src="/assets/partners/roku.svg" alt="Roku">
-        <img src="/assets/partners/morningbrew.svg" alt="Morning Brew">
-        <img src="/assets/partners/beehiiv.svg" alt="beehiiv">
-        <img src="/assets/partners/measured.svg" alt="Measured">
-        <img src="/assets/partners/dashfi.svg" alt="Dash.fi">
-        <img src="/assets/partners/sharppenmedia.png" alt="Sharp Pen Media" class="stack">
-      </div>
-      </div>
-    </div>
-  </section>
+<meta name="twitter:description" content="Watch the latest show, catch up on industry moves and read ADSN Daily in three minutes.">
+<meta name="twitter:image" content="https://theadsn.com/social/home.jpg">
+<meta name="twitter:image:alt" content="ADSN hosts and the red ADSN wordmark. Where monetization meets marketing."><link rel="icon" href="/assets/favicon.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><script>if(location.hash==="#sponsor") location.replace("/sponsor/")</script></head>
+<body id="home">
+<header><div class="mastrow">
+<button class="menu" aria-expanded="false" aria-controls="guide" aria-label="Menu"><svg width="25" height="22" viewBox="0 0 25 22" stroke="currentColor" stroke-width="2.6"><path d="M1 4H24M1 11H24M1 18H24"/></svg><span>Menu</span></button>
+<a href="#home" class="brand" aria-label="ADSN home"><span>Where monetization meets marketing.</span></a>
+<a class="sub" data-adsn="daily" aria-haspopup="dialog" href="#newsletter">Get the Daily</a></div>
+<nav id="guide" hidden><a href="/sponsor/">Sponsor</a><a href="https://theadsn.com/IRL/">IRL</a><a href="https://theadsn.com/ventures/">Ventures</a></nav>
+</header><main class="wrap">
+<div class="grid"><section class="tv" id="tv"><div class="screen"><div id="player"></div><button class="poster" aria-label="Play episode"><img src="/assets/network/waS8fSQKn3k.jpg" alt="" fetchpriority="high"><span>Play episode</span></button></div><div class="cap"><div><div class="now"><svg width="16" height="15" stroke="currentColor" stroke-width="2.3"><path d="M2 5V10M6 1V14M10 3V12M14 5V10"/></svg><b>Latest upload</b><span>30 Minutes</span></div><h1></h1></div><button class="audio" aria-label="Turn sound on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9H7L12 5V19L7 15H3Z"/><path class="off" d="M16 9L22 15M22 9L16 15"/><path class="on" d="M16 8Q20 12 16 16 M19 5Q26 12 19 19"/></svg><span>Sound on</span></button><a class="yt" target="_blank" rel="noopener" aria-label="Open in YouTube"><svg width="34" height="25" viewBox="0 0 34 25"><rect x="0" y="1" width="34" height="23" rx="6" fill="#f32228"/><path fill="white" d="M14 7L24 12.5L14 18Z"/></svg></a></div></section>
+<aside class="daily" id="daily"><div class="head"><h2 class="mast"><span class="mark">ADSN</span> DAILY</h2><span class="stamp">THU, DEC 24</span></div>
+<a class="story first" href="https://theadsn.com/daily/2026-12-24/#story-1"><span class="label">AI &amp; Commerce</span><h3>Did AI sell one extra cup of tea?</h3></a>
+<a class="story" href="https://theadsn.com/daily/2026-12-24/#story-2"><span class="label">Google Ads</span><h3>Can your agent still change a bid in January?</h3></a>
+<a class="story" href="https://theadsn.com/daily/2026-12-24/#story-3"><span class="label">Small Business</span><h3>Google’s small business pitch just got a lot bigger.</h3></a>
+<a class="story" href="https://theadsn.com/daily/2026-12-24/#story-4"><span class="label">Snap</span><h3>Snap can bill you for an unopened message.</h3></a>
+<a class="read" href="https://theadsn.com/daily/2026-12-24/">Read the full Daily <span>3 min read</span></a><div class="invite"><div><b>Get the Daily free</b><p>Three minutes on the business of ads, every weekday.</p></div><a class="join" data-adsn="daily" aria-haspopup="dialog" href="#newsletter">Sign me up</a></div></aside></div>
+<section class="block" id="news"><div class="head"><h2>News Desk</h2><span class="source"><i>in</i> From the ADSN LinkedIn archive</span></div><div class="newsgrid" id="cards"></div></section>
+<section class="block" id="shows"><div class="head"><h2>On demand</h2><div class="barlinks"><button aria-label="Previous shows">‹</button><button aria-label="Next shows">›</button></div></div><div class="list" id="lineup"></div></section>
 </main>
-
-<footer><div class="wrap foot"><span>© 2026 ADSN</span><span><a href="https://x.com/the_adsn" target="_blank" rel="noopener">X</a> · <a href="https://www.linkedin.com/company/theadsn" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/adsn.ig/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@theadsn" target="_blank" rel="noopener">YouTube</a></span></div></footer>
-
-<script>
-(function(){
-  "use strict";
-  // Shown if latest.json can't load. latest.json itself is refreshed hourly by .github/workflows/latest.yml.
-  const FALLBACK_VIDEOS = [
-    { id: "ASEYVgCY1YM", title: "Run-on-Ones, Career Advisors, and Unlimited PTO | Ladies Who Launch", published: "2026-10-20T13:00:15+00:00" },
-    { id: "_dog0tGGiF8", title: "Dorm Room Ads, Consumer AI Economics, and Apple's Big Opportunity | THE RUNDOWN", published: "2026-10-16T13:00:32+00:00" },
-  ];
-  // "Recent Shows": the newest episode of each show, in this order (keys match latest.json "shows").
-  const SHOW_ORDER = ["rundown", "ladies", "thirty"];
-
-  const $ = id => document.getElementById(id);
-  const showName = t => /rundown/i.test(t) ? "The Rundown" : /30 minutes/i.test(t) ? "30 Minutes" : /ladies who launch/i.test(t) ? "Ladies Who Launch" : /no permission/i.test(t) ? "No Permission" : "ADSN";
-  const embed = (id, title, sound) => {
-    const f = document.createElement("iframe");
-    // Browsers only allow autoplay with the sound off; a click to play keeps the sound on.
-    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&playsinline=1&rel=0&modestbranding=1" + (sound ? "" : "&mute=1");
-    f.title = title; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
-    return f;
+<footer><img src="/assets/network/banner.jpg" loading="lazy" alt="ADSN. Where monetization meets marketing."><div class="wrap head"><a href="https://theadsn.com/adsys/">ADSYs</a><a href="https://theadsn.com/daily/#archive">Daily archive</a><a href="https://www.youtube.com/@theadsn">Watch on YouTube</a><a href="#home">Back to top</a></div></footer>
+<script data-endpoint="https://adsn-signup.vercel.app/api/signup">(() => {
+  const lists = {
+    adsys: ['The ADSYs', 'Who takes home an ADSY?', 'Get the winners in your inbox as we reveal them.', 'Send me the winners'],
+    daily: ['ADSN Daily', 'What happened in ads today?', 'The biggest stories in advertising and our take on each one. Free every weekday.', 'Get ADSN Daily free'],
+    irl: ['ADSN IRL', 'Get in the room.', 'Join the waitlist for our 2027 events. We’ll email you when spots open.', 'Join the waitlist'],
+    newsletter: ['ADSN Newsletter', 'The week in ads, in one email.', 'Join 4,800+ readers for the best of the show and what we’re arguing about this week.', 'Subscribe free']
   };
-  const thumb = (id, title, size, onPlay) => {
-    const b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", "Play: " + title);
-    const img = document.createElement("img"); img.alt = ""; img.loading = "lazy";
-    img.src = "https://i.ytimg.com/vi/" + id + "/" + size + ".jpg";
-    img.onerror = () => { img.onerror = null; img.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"; };
-    const p = document.createElement("span"); p.className = "vplay";
-    p.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="#fff"/></svg>';
-    b.append(img, p); b.addEventListener("click", onPlay);
-    return b;
+  const endpoint = document.currentScript.dataset.endpoint;
+  const host = document.createElement('div');
+  const root = host.attachShadow({mode:'open'});
+  root.innerHTML = `<style>
+  *{box-sizing:border-box}
+  dialog{width:min(440px,calc(100vw - 28px));max-height:90dvh;padding:clamp(24px,6vw,38px);border:0;border-top:6px solid #c90912;border-radius:16px;background:#fff;color:#121212;font:16px/1.4 Inter,Arial,sans-serif;text-align:left;box-shadow:0 24px 100px #0004}
+  dialog::backdrop{background:#09090cba}
+  strong{display:block;letter-spacing:.12em;font-size:12px;text-transform:uppercase;color:#bd161c;padding-right:26px}
+  h2{font-size:32px;line-height:1.06;letter-spacing:-.04em;margin:16px 0 10px}
+  p{margin:0 0 20px;color:#494949}
+  button,input{font:inherit;border-radius:7px}
+  button{cursor:pointer;border:0;font-weight:700}
+  #close{background:none;position:absolute;right:10px;top:10px;width:44px;height:44px;font-size:26px;color:#161616}
+  label{display:block;font-weight:600;font-size:14px;margin-top:13px}
+  input{width:100%;font-size:16px;font-weight:400;padding:12px;margin-top:5px;background:#fff;border:1px solid #bbb;color:#121212}
+  #submit{width:100%;margin-top:20px;background:#c90912;color:white;padding:14px}
+  :focus-visible{outline:3px solid #205ad6;outline-offset:2px}
+  #submit:hover{background:#a70610}
+  #submit:disabled{opacity:.7;cursor:progress}
+  small{display:block;margin-top:10px;text-align:center;color:#585858}
+  #error:empty{display:none}
+  @media(max-height:660px){dialog{padding:18px 22px}h2{font-size:25px;margin:10px 0}label{margin-top:8px}p{margin-bottom:10px}input{padding:9px}#submit{margin-top:14px}}
+  #error{font-size:14px;color:#ad1319;margin:12px 0 0}
+  </style><dialog aria-labelledby="title" aria-describedby="note">
+  <button id="close" aria-label="Close">×</button><strong></strong>
+  <h2 id="title" tabindex="-1"></h2><p id="note"></p>
+  <form method="post">
+    <label>Email<input name="email" type="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" required maxlength="254" autocomplete="email"></label>
+    <label>Name<input name="name" required maxlength="100" autocomplete="name" pattern=".*\\S.*"></label>
+    <label>Company<input name="company" maxlength="120" autocomplete="organization" pattern=".*\\S.*"></label>
+    <input name="website" hidden tabindex="-1" autocomplete="off">
+    <button id="submit">Sign up</button><small>Unsubscribe anytime.</small><p role="alert" id="error"></p>
+  </form></dialog>`;
+  document.body.append(host);
+  const $ = selector => root.querySelector(selector);
+  const dialog = $('dialog'), form = $('form'), submit = $('#submit');
+  let list, pending = false;
+  $('#close').onclick = () => dialog.close();
+  dialog.onclick = e => {
+    const b = dialog.getBoundingClientRect();
+    if (e.target === dialog && (e.clientX<b.left || e.clientX>b.right || e.clientY<b.top || e.clientY>b.bottom)) dialog.close();
   };
-
-  /* ---------- Latest video (plays muted on arrival) ---------- */
-  function renderVideos(videos, shows){
-    if (!videos.length) { $("vtitle").textContent = "Watch ADSN on YouTube"; return; }
-    const v = videos[0];
-    $("vtag").textContent = showName(v.title);
-    $("vtitle").textContent = v.title;
-    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const pl = $("vplayer");
-    pl.replaceChildren(reduce ? thumb(v.id, v.title, "maxresdefault", () => pl.replaceChildren(embed(v.id, v.title, true))) : embed(v.id, v.title, false));
-
-    // Recent Shows: the newest episode of each show, each playable right on the page.
-    const ul = $("vlist"); ul.replaceChildren();
-    const picks = shows ? SHOW_ORDER.map(k => shows[k]).filter(Boolean) : videos.slice(1, 4);
-    picks.forEach(r => {
-      const li = document.createElement("li");
-      const box = document.createElement("div"); box.className = "vplayer";
-      box.appendChild(thumb(r.id, r.title, "mqdefault", () => box.replaceChildren(embed(r.id, r.title, true))));
-      const cap = document.createElement("div"); cap.className = "vcap";
-      const tag = document.createElement("span"); tag.className = "vtag"; tag.textContent = showName(r.title);
-      const t = document.createElement("b"); t.textContent = r.title;
-      cap.append(tag, t); li.append(box, cap); ul.appendChild(li);
-    });
-    $("episodes").hidden = !ul.children.length;
+  function openSignup(button) {
+    const next = button.dataset.adsn;
+    if (pending && next !== list) return;
+    button.closest('dialog')?.close();
+    if (!pending) {
+      if (list !== next) form.reset();
+      list = next;
+      form.hidden = false;
+      const [label, title, note, action] = lists[list];
+      $('strong').textContent = label;
+      $('#title').textContent = title;
+      submit.textContent = action;
+      $('#note').textContent = note;
+      $('#error').textContent = '';
+      form.elements.company.required = list === 'irl';
+      form.elements.company.parentElement.firstChild.textContent = list === 'irl' ? 'Company' : 'Company (optional)';
+    }
+    dialog.showModal();
+    form.elements.email.focus({preventScroll:true});
+    dialog.scrollTop = 0;
   }
-  fetch("/latest.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : Promise.reject())
-    .then(d => d.videos && d.videos.length ? renderVideos(d.videos, d.shows) : renderVideos(FALLBACK_VIDEOS))
-    .catch(() => renderVideos(FALLBACK_VIDEOS));
-
-  /* ---------- Sponsor email ---------- */
-  // A ready-to-fill draft, so the details Daniel needs are already listed.
-  $("sponsorMail").href = "mailto:daniel@adsnventures.com?subject=" + encodeURIComponent("Sponsoring ADSN") + "&body=" + encodeURIComponent(
-    "Hi Daniel,\n\nCompany:\nWhat we're promoting:\nInterested in (episode sponsorship, on-set placement, newsletter ad):\nRough budget:\nTiming:\n\n");
+  const defaultList = document.querySelector('button[data-adsn]')?.dataset.adsn;
+  document.querySelectorAll('a[href="#newsletter"],[data-adsn]').forEach(button => {
+    button.dataset.adsn ||= defaultList;
+    button.setAttribute('aria-haspopup','dialog');
+    button.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      openSignup(button);
+    });
+  });
+  const openFromHash = () => {
+    const link = document.querySelector('a[href="#newsletter"]');
+    if (link && location.hash === '#newsletter' && !dialog.open) openSignup(link);
+  };
+  window.addEventListener('hashchange',openFromHash);
+  openFromHash();
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (pending) return;
+    pending = submit.disabled = true;
+    submit.textContent = 'Signing up…'; $('#error').textContent = '';
+    try {
+      if (!endpoint) throw Error();
+      const response = await fetch(endpoint, {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({...Object.fromEntries(new FormData(form)),list}),
+        signal:AbortSignal.timeout(12000)
+      });
+      if (!response.ok || !(await response.json()).accepted) throw Error();
+      form.reset(); form.hidden = true;
+      $('#title').textContent = 'Check your inbox';
+      $('#note').textContent = 'If you receive a confirmation email, follow the link to finish signing up for ' + lists[list][0] + '.';
+      $('#title').focus();
+    } catch {
+      $('#error').textContent = 'We couldn’t confirm your signup. Please try again.';
+    } finally {
+      pending = submit.disabled = false; submit.textContent = lists[list][3];
+    }
+  };
 })();
 </script>
-<style>button[data-adsn]{cursor:pointer;border:0;font-family:inherit}</style><script src="/assets/signup.js?v=2" data-endpoint="https://adsn-signup.vercel.app/api/signup"></script></body>
-</html>
-
+<script src="/assets/network/app.js"></script></body></html>
