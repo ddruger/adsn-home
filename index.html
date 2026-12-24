@@ -224,7 +224,7 @@ footer a{color:var(--soft)}
 <body>
 <div class="topbar"><div class="wrap">
   <a class="logo" href="/" aria-label="ADSN home"><img src="/assets/adsn-logo.jpg" alt="ADSN" width="720" height="295"></a>
-  <nav class="topnav" aria-label="Main"><a href="#sponsor">Sponsor</a><a class="irl" href="/IRL">IRL</a><a href="https://adsnventures.com" target="_blank" rel="noopener">Ventures</a><a class="pill" href="#newsletter">Subscribe</a></nav>
+  <nav class="topnav" aria-label="Main"><a href="#sponsor">Sponsor</a><a class="irl" href="/IRL">IRL</a><a href="https://adsnventures.com" target="_blank" rel="noopener">Ventures</a><a class="pill" data-adsn="newsletter" href="#newsletter">Subscribe</a></nav>
 </div></div>
 
 <header class="hero"><div class="wrap">
@@ -308,7 +308,7 @@ footer a{color:var(--soft)}
       <div><h2 id="networkTitle">The ADSN network</h2><p class="sub">Never miss ADSN, four ways to follow along.</p></div>
     </div>
     <div class="shows swipe" aria-label="The ADSN network (swipe for more)">
-      <a class="show" href="#newsletter"><p class="eyebrow blue">01 · Inboxes</p><h3>The Newsletter</h3><p>The week in big tech and AI, with episode recaps to 4.8K subscribers.</p><span class="more">Subscribe</span></a>
+      <a class="show" data-adsn="newsletter" href="#newsletter"><p class="eyebrow blue">01 · Inboxes</p><h3>The Newsletter</h3><p>The week in big tech and AI, with episode recaps to 4.8K subscribers.</p><span class="more">Subscribe</span></a>
       <a class="show" href="https://www.youtube.com/@theadsn" target="_blank" rel="noopener"><p class="eyebrow blue">02 · Big tech</p><h3>ADSN Rundown</h3><p>The weekly news show on Spotify, Apple Podcasts, and YouTube.</p><span class="more">Watch</span></a>
       <a class="show" href="https://www.youtube.com/@theadsn" target="_blank" rel="noopener"><p class="eyebrow blue">03 · Shows</p><h3>ADSN Originals</h3><p>Long-form shows like Ladies Who Launch, 30 Minutes, No Permission, and more.</p><span class="more">Watch</span></a>
       <div class="show"><p class="eyebrow blue">04 · Always on</p><h3>Social Media</h3><p>Follow along across LinkedIn, X, and Instagram to watch show clips and industry announcements.</p><span class="socials"><a href="https://www.linkedin.com/company/theadsn" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/the_adsn" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/adsn.ig/" target="_blank" rel="noopener">Instagram</a></span></div>
@@ -476,6 +476,6 @@ footer a{color:var(--soft)}
     "Hi Daniel,\n\nCompany:\nWhat we're promoting:\nInterested in (episode sponsorship, on-set placement, newsletter ad):\nRough budget:\nTiming:\n\n");
 })();
 </script>
-<style>button[data-adsn]{cursor:pointer;border:0;font-family:inherit}</style><script src="/assets/signup.js" data-endpoint="https://adsn-signup.vercel.app/api/signup"></script></body>
+<style>button[data-adsn]{cursor:pointer;border:0;font-family:inherit}</style><script src="/assets/signup.js?v=2" data-endpoint="https://adsn-signup.vercel.app/api/signup"></script></body>
 </html>
 

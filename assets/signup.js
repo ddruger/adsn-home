@@ -1,16 +1,16 @@
 (() => {
   const lists = {
-    adsys: ['The ADSYs', 'Get the winners', 'Find out who wins the inaugural ADSYs.'],
-    daily: ['ADSN Daily', 'Get the Daily', 'Get the business of advertising in your inbox every weekday.'],
-    irl: ['ADSN IRL', 'Join the waitlist', 'Get event announcements and invitations.'],
-    newsletter: ['ADSN Newsletter', 'Subscribe', 'Get new shows, stories and announcements from ADSN.']
+    adsys: ['The ADSYs', 'Who takes home an ADSY?', 'Get the winners in your inbox as we reveal them.', 'Send me the winners'],
+    daily: ['ADSN Daily', 'What happened in ads today?', 'The biggest stories in advertising and our take on each one. Free every weekday.', 'Get ADSN Daily free'],
+    irl: ['ADSN IRL', 'Get in the room.', 'Join the waitlist for our 2027 events. We’ll email you when spots open.', 'Join the waitlist'],
+    newsletter: ['ADSN Newsletter', 'The week in ads, in one email.', 'Join 4,800+ readers for the best of the show and what we’re arguing about this week.', 'Subscribe free']
   };
   const endpoint = document.currentScript.dataset.endpoint;
   const host = document.createElement('div');
   const root = host.attachShadow({mode:'open'});
   root.innerHTML = `<style>
   *{box-sizing:border-box}
-  dialog{width:min(440px,calc(100vw - 28px));max-height:90dvh;padding:clamp(24px,6vw,38px);border:0;border-radius:16px;background:#fff;color:#121212;font:16px/1.4 Inter,Arial,sans-serif;text-align:left;box-shadow:0 24px 100px #0004}
+  dialog{width:min(440px,calc(100vw - 28px));max-height:90dvh;padding:clamp(24px,6vw,38px);border:0;border-top:6px solid #c90912;border-radius:16px;background:#fff;color:#121212;font:16px/1.4 Inter,Arial,sans-serif;text-align:left;box-shadow:0 24px 100px #0004}
   dialog::backdrop{background:#09090cba}
   strong{display:block;letter-spacing:.12em;font-size:12px;text-transform:uppercase;color:#bd161c;padding-right:26px}
   h2{font-size:32px;line-height:1.06;letter-spacing:-.04em;margin:16px 0 10px}
@@ -22,16 +22,21 @@
   input{width:100%;font-size:16px;font-weight:400;padding:12px;margin-top:5px;background:#fff;border:1px solid #bbb;color:#121212}
   #submit{width:100%;margin-top:20px;background:#c90912;color:white;padding:14px}
   :focus-visible{outline:3px solid #205ad6;outline-offset:2px}
+  #submit:hover{background:#a70610}
+  #submit:disabled{opacity:.7;cursor:progress}
+  small{display:block;margin-top:10px;text-align:center;color:#585858}
+  #error:empty{display:none}
+  @media(max-height:660px){dialog{padding:18px 22px}h2{font-size:25px;margin:10px 0}label{margin-top:8px}p{margin-bottom:10px}input{padding:9px}#submit{margin-top:14px}}
   #error{font-size:14px;color:#ad1319;margin:12px 0 0}
   </style><dialog aria-labelledby="title" aria-describedby="note">
   <button id="close" aria-label="Close">×</button><strong></strong>
   <h2 id="title" tabindex="-1"></h2><p id="note"></p>
   <form method="post">
+    <label>Email<input name="email" type="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" required maxlength="254" autocomplete="email"></label>
     <label>Name<input name="name" required maxlength="100" autocomplete="name" pattern=".*\\S.*"></label>
-    <label>Email<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
     <label>Company<input name="company" maxlength="120" autocomplete="organization" pattern=".*\\S.*"></label>
     <input name="website" hidden tabindex="-1" autocomplete="off">
-    <button id="submit">Sign up</button><p role="alert" id="error"></p>
+    <button id="submit">Sign up</button><small>Unsubscribe anytime.</small><p role="alert" id="error"></p>
   </form></dialog>`;
   document.body.append(host);
   const $ = selector => root.querySelector(selector);
@@ -42,23 +47,43 @@
     const b = dialog.getBoundingClientRect();
     if (e.target === dialog && (e.clientX<b.left || e.clientX>b.right || e.clientY<b.top || e.clientY>b.bottom)) dialog.close();
   };
-  document.querySelectorAll('[data-adsn]').forEach(button => {
-    button.onclick = () => {
-      button.closest('dialog')?.close();
-      if (!pending) {
-        list = button.dataset.adsn;
-        form.reset(); form.hidden = false;
-        const [label, title, note] = lists[list];
-        $('strong').textContent = label;
-        $('#title').textContent = submit.textContent = title;
-        $('#note').textContent = note;
-        $('#error').textContent = '';
-        form.elements.company.required = list === 'irl';
-        form.elements.company.parentElement.firstChild.textContent = list === 'irl' ? 'Company' : 'Company (optional)';
-      }
-      dialog.showModal(); form.elements.name.focus();
-    };
+  function openSignup(button) {
+    const next = button.dataset.adsn;
+    if (pending && next !== list) return;
+    button.closest('dialog')?.close();
+    if (!pending) {
+      if (list !== next) form.reset();
+      list = next;
+      form.hidden = false;
+      const [label, title, note, action] = lists[list];
+      $('strong').textContent = label;
+      $('#title').textContent = title;
+      submit.textContent = action;
+      $('#note').textContent = note;
+      $('#error').textContent = '';
+      form.elements.company.required = list === 'irl';
+      form.elements.company.parentElement.firstChild.textContent = list === 'irl' ? 'Company' : 'Company (optional)';
+    }
+    dialog.showModal();
+    form.elements.email.focus({preventScroll:true});
+    dialog.scrollTop = 0;
+  }
+  const defaultList = document.querySelector('button[data-adsn]')?.dataset.adsn;
+  document.querySelectorAll('a[href="#newsletter"],[data-adsn]').forEach(button => {
+    button.dataset.adsn ||= defaultList;
+    button.setAttribute('aria-haspopup','dialog');
+    button.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      openSignup(button);
+    });
   });
+  const openFromHash = () => {
+    const link = document.querySelector('a[href="#newsletter"]');
+    if (link && location.hash === '#newsletter' && !dialog.open) openSignup(link);
+  };
+  window.addEventListener('hashchange',openFromHash);
+  openFromHash();
   form.onsubmit = async event => {
     event.preventDefault();
     if (pending) return;
@@ -79,7 +104,7 @@
     } catch {
       $('#error').textContent = 'We couldn’t confirm your signup. Please try again.';
     } finally {
-      pending = submit.disabled = false; submit.textContent = lists[list][1];
+      pending = submit.disabled = false; submit.textContent = lists[list][3];
     }
   };
 })();
