@@ -113,5 +113,60 @@
     "insight": "The Gokul Rajaram discussion describes how a buying platform can compete with its agency customers by approaching brands directly or trading on its own account. Passing on those dollars can preserve the agency’s incentive to send more business.",
     "take": "Ask a distribution partner which sale would make them stop recommending the product. That puts a price on channel conflict before the direct revenue shows up.",
     "seconds": 1816
+  },
+  "07d536867286b4ee": {
+    "guest": "George Zhou",
+    "question": "What can paid preorders tell a food founder before launch?",
+    "insight": "BUFFS co-founder George Zhou describes taking preorders from people who had yet to taste the snack. He advises founders to identify their customer and check whether that customer will pay before committing to a build.",
+    "take": "Track paid orders from people outside the founders’ network, then track how many reorder after delivery. The first tells you whether the pitch sells. The second tells you whether the snack does."
+  },
+  "d5335b6d515e660e": {
+    "guest": "Jonathan Moffie and Joseph Hirsch",
+    "question": "Which part of a purchase should a shopping agent handle first?",
+    "insight": "In an ADSN crossover with Unharnessed, Joseph Hirsch brings up using an agent to find and buy a vintage Bronco. The group debates how much of the purchase they would hand over to an agent.",
+    "take": "Offer buyers a way to delegate the search while keeping final approval. Track how often they accept the shortlist and where they still ask for a person to verify a detail before paying."
+  },
+  "305ebc9b309f7587": {
+    "guest": "Jay Yang",
+    "question": "What can a sample project prove in a cold pitch for a content role?",
+    "insight": "Jay Yang’s interview describes how he built a pitch deck specifically for a creator he wanted to work with and went on to lead that creator’s content. The pitch gave the recipient a sample of how Yang would approach the work.",
+    "take": "Build the pitch around one piece the recipient could plausibly publish this week. Test whether the sample earns a working conversation about the idea or a generic reply."
+  },
+  "3616ca6d2ba63714": {
+    "guest": "Rob Leathern",
+    "question": "What should a public ad library reveal about suspicious ads?",
+    "insight": "Rob Leathern, who created Facebook’s Ad Library, argues for more ad transparency while protecting details that could help scammers learn how enforcement works.",
+    "take": "Test whether an independent reviewer can find an ad, identify its sponsor and submit a useful report from the public record. Audit separately for disclosures that could compromise enforcement."
+  },
+  "659f705a8fe5463e": {
+    "guest": "Max Rivera",
+    "question": "What can a small operator fund offer in a crowded round?",
+    "insight": "Ghost Angels founder Max Rivera describes keeping the fund’s checks small enough to fit into oversubscribed rounds and concentrating on sectors where former Snap operators have relevant experience, such as social, media and ad tech.",
+    "take": "Before allocating space to a small fund, ask which operator will own a specific introduction, hire or product review. Check after the round whether the founders actually called on that person."
+  },
+  "d7cd71150ede98be": {
+    "guest": "Carter Munk",
+    "question": "How can a social app tell whether coordinating plans is the real problem?",
+    "insight": "Pinned Social founder Carter Munk started from the idea that people want to see their friends but struggle to coordinate. He used interviews to explore that friction before launching.",
+    "take": "Compare a simple invitation with one that proposes a time and place. Count completed meetups and repeat plans per group to see whether reducing coordination work changes behavior."
+  },
+  "ed3df08a9c58aa27": {
+    "guest": "Joe Zappa",
+    "question": "What should a B2B executive keep doing when a comms team helps with their writing?",
+    "insight": "Joe Zappa makes the case for executives showing up consistently in public. The interview discusses how outsourcing an executive’s voice can undermine the point of publishing under their name.",
+    "take": "Have the executive supply one specific decision and the reasoning behind it, then let the comms team edit for clarity. Track replies from target buyers that engage with the argument."
+  },
+  "259d26c6f4133956": {
+    "guest": "Brian Quinn",
+    "question": "What changes when measurement starts controlling campaigns in real time?",
+    "insight": "AppsFlyer’s Brian Quinn describes measurement moving from reporting on campaigns to optimizing them while they run. He connects the shift to marketing and product teams working more closely together.",
+    "take": "Agree on one downstream outcome with product before letting campaign software optimize toward an early event. Check whether the apparent improvement carries through to that downstream outcome."
+  },
+  "ff426d66820ebfa6": {
+    "guest": "Dante DiCicco",
+    "question": "Why does a restaurant’s system of record have an edge when it adds new tools?",
+    "insight": "The segment with restaurant owner Dante DiCicco describes how a platform embedded in a restaurant’s operations can learn what operators need and turn that feedback into new features.",
+    "take": "Compare an integrated feature with a specialist tool on time to first use, repeat use by staff and the manual work each removes during a busy shift.",
+    "seconds": 2612
   }
 }
