@@ -30,13 +30,13 @@ def publish(path,title,desc,body,data,kind='Dataset'):
     tags={'og:title':title+' | ADSN','og:url':url,'og:type':'article' if kind=='Article' else 'website','og:site_name':'ADSN','og:image':img,'og:image:width':'1200','og:image:height':'630','og:image:type':'image/jpeg','og:description':desc,'twitter:card':'summary_large_image','twitter:image':img,'twitter:title':title+' | ADSN','twitter:description':desc}
     meta=''.join('<meta '+('property' if k.startswith('og:') else 'name')+'="'+k+'" content="'+e(v)+'">' for k,v in tags.items())
     ld=dump(schema).replace('<',r'\u003c')
-    page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | ADSN Answers</title><link rel="canonical" href="{url}"><meta name="description" content="{e(desc)}">{meta}
+    page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | ADSN Research</title><link rel="canonical" href="{url}"><meta name="description" content="{e(desc)}">{meta}
 <link rel="alternate" type="application/json" href="{url}data.json"><script type="application/ld+json">{ld}</script>
 <link rel="stylesheet" href="/answers/style.css"><link rel="stylesheet" href="/assets/masthead.css"><script defer src="/assets/masthead.js"></script><script defer src="/assets/traffic.js"></script>
 <style>table{{width:100%;font-size:15px;border-collapse:collapse;font-variant-numeric:tabular-nums}}td,th{{text-align:right;padding:9px 4px;border-bottom:1px solid #11254444}}td:first-child,th:first-child{{text-align:left}}.scroll{{overflow-x:auto}}main nav{{display:flex;flex-wrap:wrap;gap:14px}}section{{scroll-margin-top:70px}}small{{font-size:15px}}.take a:hover{{color:white}}h3{{line-height:1.2}}.label a{{color:inherit}}</style></head>
-{header}<main><div class="label"><a href="/answers/">ADSN Answers</a> / <a href="/answers/{path.split('/')[0]}/">{path.split('/')[0]}</a></div>
+{header}<main><div class="label"><a href="/research/">ADSN Research</a> / <a href="/answers/{path.split('/')[0]}/">{path.split('/')[0]}</a></div>
 <h1>{e(title)}</h1><p id="answer" class="intro">{e(desc)}</p><nav><a href="data.json">Download JSON</a><a href="#method">Method</a><a href="#cite">Cite</a></nav>{body}
-<section id="cite"><h2>Cite this page</h2><p>ADSN Answers. {link(url,title)}.</p></section></main>{footer}'''
+<section id="cite"><h2>Cite this page</h2><p>ADSN Research. {link(url,title)}.</p></section></main>{footer}'''
     (folder/'index.html').write_text(page)
     (folder/'data.json').write_text(dump(dict(publisher='ADSN',url=url,title=title,answer=desc,**data)))
 def table(labels,rows):
