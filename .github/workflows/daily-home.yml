@@ -1,0 +1,36 @@
+name: Refresh homepage from approved Daily archive
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'daily/editions.json'
+      - 'scripts/sync-daily-home.mjs'
+      - '.github/workflows/daily-home.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: adsn-daily-home
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify and refresh existing approved archive links
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2; do
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/sync-daily-home.mjs
+            git add index.html sitemap.xml
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Refresh homepage links from approved Daily archive"
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
