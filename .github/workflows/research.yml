@@ -1,0 +1,29 @@
+name: ADSN research
+on:
+  schedule:
+    - cron: '23 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/archive-episodes.py', 'scripts/research.py', 'scripts/insights.json', '.github/workflows/research.yml', 'answers/earnings/data.json']
+permissions:
+  contents: write
+concurrency:
+  group: adsn-research
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect ADSN episode evidence
+        run: python3 scripts/archive-episodes.py
+      - name: Save episode archive
+        run: |
+          git add answers/interviews/episodes.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public ADSN episode evidence"
+          git push origin HEAD:main
