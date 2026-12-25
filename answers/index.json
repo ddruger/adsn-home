@@ -974,5 +974,7 @@
       },
       "json": "https://theadsn.com/answers/creator-promo-codes/answer.json"
     }
-  ]
+  ],
+  "interviews": "https://theadsn.com/answers/interviews/data.json",
+  "benchmarks": "https://theadsn.com/answers/benchmarks/data.json"
 }

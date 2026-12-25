@@ -22,7 +22,7 @@ directory = read('llms.txt')
 catalog = {g['url'] for g in guides}
 assert len(guides) == len(catalog)
 assert catalog <= {part['url'] for part in schema(home)['hasPart']}
-assert catalog == {f'https://theadsn.com/{p.parent}/' for p in Path('answers').glob('*/index.html') if p.parent.name != 'earnings'}
+assert catalog == {f'https://theadsn.com/{p.parent}/' for p in Path('answers').glob('*/index.html') if p.parent.name not in ('earnings','benchmarks','interviews')}
 for g in guides:
     url = g['url']
     page = read(path(url)+'index.html')
@@ -50,3 +50,18 @@ for row in obs:
     assert url in urls and row['source'].startswith('https://www.sec.gov/'), url
     assert page.count(f'id="{anchor}"') == 1 and row['source'] in page.split(f'id="{anchor}"')[1].split('</tr>')[0], row['url']
 print(f"Verified {len(guides)} guides and {len(obs)} records across {len(companies)} companies.")
+
+for folder in ['benchmarks','interviews']:
+    catalog = json.loads(read('answers/'+folder+'/data.json'))
+    for x in catalog.get('series',catalog.get('interviews')):
+        if 'json' not in x: continue
+        assert x['url'] in urls and x['url'] in directory
+        html = read(path(x['url'])+'index.html')
+        doc = json.loads(read(path(x['json'])))
+        assert schema(html)['url'] == doc['url'] == x['url']
+        assert doc['answer'] in unescape(html.split('<body')[1])
+        assert all(url in unescape(html) for url in doc.get('sources',[])), x['url']
+        for row in doc.get('observations',[]):
+            assert row['answer'] in unescape(html) and row['url'].split('#')[1] in html
+            assert row['start'] <= row['end']
+print('Research citations verified.')

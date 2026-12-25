@@ -1,0 +1,117 @@
+{
+  "5398a30fa5af3722": {
+    "guest": "Varunram Ganesh",
+    "question": "What stops brands from handing ad budgets to an AI agent?",
+    "insight": "Lapis founder Varunram Ganesh describes a gap between what an agent can do and how much money a brand will let it spend. The system studies a brand and draws on previously graded creative before it starts optimizing campaigns.",
+    "take": "Track the share of spend that can run without a person approving each change. Pair it with the rate of reversals. Together they show whether better recommendations actually earn more autonomy."
+  },
+  "abbc935b498ef3cb": {
+    "guest": "Jenny Rothenberg",
+    "question": "What does a brand buy beyond a creator’s reach?",
+    "insight": "Smooth Media’s Jenny Rothenberg argues that a creator’s knowledge of the audience is part of the product. A rigid brief can strip away that advantage before the campaign starts.",
+    "take": "Hold the offer and budget constant and test two reads with the same creator. Give the creator control of one opening. Compare attention through the offer and purchases per exposed viewer."
+  },
+  "6269a4c013a08e07": {
+    "guest": "Ari Paparo",
+    "question": "What happens to retail media when a shopping agent skips the shelf?",
+    "insight": "Ari Paparo and ADSN explore what a retailer can still sell when an agent bypasses the sponsored listings shoppers usually see. Purchase data can retain value even when the retailer loses the placement.",
+    "take": "Separate what the retailer earns from displaying ads on its own shelf from what it earns using purchase signals elsewhere. They face different risks when the shopping interface changes."
+  },
+  "5a7e586c7bee8e1f": {
+    "guest": "Adam Ryan",
+    "question": "How can a B2B newsletter prove it reached potential customers?",
+    "insight": "Workweek’s Adam Ryan describes linking newsletter ad engagement to the advertiser’s CRM. The connection gives the sales team a way to check whether a campaign reached accounts it actually sells to.",
+    "take": "Ask for distinct matched accounts, then split existing pipeline from newly opened opportunities. A match to a deal already in progress tells a different story from a first meeting."
+  },
+  "5f60b08e31b0a088": {
+    "guest": "Sam Khoury",
+    "question": "Why would a B2B creator run an event?",
+    "insight": "Sam Khoury describes a path from short clips to live events for B2B creators. The two formats give sponsors different ways to reach a professional audience.",
+    "take": "Track how many viewers become repeat attendees and how many sponsor introductions lead to follow-up meetings. Counting room capacity as additional reach misses the value of a second encounter."
+  },
+  "e5ccaba09a23651f": {
+    "guest": "Jason Levin",
+    "question": "When can humor help a B2B advertiser stand out?",
+    "insight": "Meme Lord founder Jason Levin argues that humor has more room to stand out in categories where buyers expect every supplier to sound the same.",
+    "take": "Test whether people remember the company behind the joke the next day. A widely shared post with weak brand recall might be great distribution for the punchline alone."
+  },
+  "8bb2265790bf0885": {
+    "guest": "Eric Seufert",
+    "question": "Who buys ads when AI makes production cheaper?",
+    "insight": "Eric Seufert lays out a scenario in which cheaper production brings more businesses to market, leaving customer acquisition as the harder problem. That could create new advertisers.",
+    "take": "Watch new paying advertisers and their second-month spend separately. A wave of cheap experiments can lift the first number while barely moving the second."
+  },
+  "7b2fd3d6b26587de": {
+    "guest": "Per Sandell",
+    "question": "How should a subscription service evaluate its ad business?",
+    "insight": "Per Sandell discusses managing Spotify’s subscription and advertising businesses together. That raises a question for any service with a free tier. How does an ad decision affect the path to a paid plan?",
+    "take": "Compare total revenue per listener over a fixed period, including both ads and subscriptions. Check retention too. The best result for this week’s ad sales may change who is still listening next month."
+  },
+  "829bc970cbfe0cb1": {
+    "guest": "Andrea Tortella",
+    "question": "What counts as a conversion when an AI ad does the work?",
+    "insight": "Andrea Tortella describes ads that help complete a task within a conversation. A travel placement, for example, could help execute a booking instead of sending someone to start over on a landing page.",
+    "take": "Keep task starts, completed bookings and bookings still active after cancellations separate. Use a holdout to estimate how many additional bookings the ad created."
+  },
+  "264b77d67a8b814f": {
+    "guest": "Rob Wilk",
+    "question": "Why do daily habits matter to an ad business?",
+    "insight": "Rob Wilk describes how Yahoo products such as mail, fantasy sports and finance give consumers reasons to return. Those recurring visits create repeated opportunities to monetize.",
+    "take": "Measure ad revenue over a month per user assigned to a test. Include people who never return. Revenue per visit can rise while the product loses its most valuable habit."
+  },
+  "1bc3ed96187c9d9d": {
+    "guest": "Dan Taylor",
+    "question": "Can an AI search introduce a brand that the buyer never queried?",
+    "insight": "Google’s Dan Taylor describes a car search that brought unfamiliar brands into consideration. The query that starts a purchase journey can describe a problem without naming any of the eventual finalists.",
+    "take": "Record the shortlist before and after discovery. Track which brands entered, which disappeared and which got a test drive. A final branded query leaves out most of that story.",
+    "seconds": 553
+  },
+  "f12d08a1d736d248": {
+    "guest": "Zach Greenberger",
+    "question": "Why does a dashcam network matter to physical AI?",
+    "insight": "Nexar’s Zach Greenberger discusses the difficulty of gathering real-world examples for systems operating on roads. A distributed camera network can observe situations that are hard to recreate on demand.",
+    "take": "Ask how many distinct, useful scenarios the next thousand cameras add. A thousand more views of the same commute may be less useful than one new operating environment."
+  },
+  "06f8d5564905e189": {
+    "guest": "Olivia Kory",
+    "question": "Where else does the branded search problem show up?",
+    "insight": "The conversation with Haus’s Olivia Kory highlights a blind spot in lift testing. Branded search attracts scrutiny because the shopper has already shown intent. Other placements reach people just as far into a purchase, yet often escape the same test.",
+    "take": "Rank campaigns by how much buying intent exists before the impression. Start the next holdout with a campaign that looks efficient and reaches people already close to buying.",
+    "seconds": 776
+  },
+  "7c973f8002f243b4": {
+    "guest": "Jeffrey Mayer",
+    "question": "Does self-service advertising have to start with small businesses?",
+    "insight": "The conversation with DanAds’ Jeffrey Mayer describes two uses of the same buying software. One publisher limits access to small advertisers with capped budgets. Another lets agencies book directly.",
+    "take": "Track new advertisers for the small-business product. For the agency product, track how much faster an existing buyer gets a campaign live. A single adoption metric can hide a win in either group.",
+    "seconds": 249
+  },
+  "70e3ca8a7daf51ec": {
+    "guest": "Nik Milanović",
+    "question": "Can ads fix a fintech product that users will not pay for?",
+    "insight": "The conversation with Nik Milanović raises a risk for fintech companies that turn to advertising after struggling to earn subscription, lending or transaction revenue. The need for revenue alone says little about demand from advertisers.",
+    "take": "Before building an ad server, identify a repeat financial decision where a relevant offer would help the customer. Test whether buyers return after seeing the results.",
+    "seconds": 1864
+  },
+  "89311532c1d1b8d5": {
+    "guest": "Patrick Harris",
+    "question": "Why can a single engagement metric mislead a Snapchat advertiser?",
+    "insight": "The Patrick Harris interview describes distinct uses of Snapchat, from chatting and opening the camera to following creators and looking at the map. A minute in each environment represents a different activity.",
+    "take": "Break out results by placement and what the user was doing immediately beforehand. A change in the mix of those activities can move total performance even if every placement holds steady.",
+    "seconds": 1215
+  },
+  "8c8017587e359820": {
+    "guest": "Jesse Pujji",
+    "question": "What can a founder give up by raising venture capital?",
+    "insight": "The Jesse Pujji conversation examines a mismatch between an exit a founder would happily accept and the outcome a venture investor needs. Funding choices can narrow the range of attractive exits long before a buyer appears.",
+    "take": "Before a round, calculate founder proceeds at three plausible sale prices under both financing plans. Include the cases where the company grows more slowly than the pitch assumes.",
+    "seconds": 748
+  },
+  "e77fd32f04ccd1df": {
+    "guest": "Gokul Rajaram",
+    "question": "Why would an ad platform turn down direct revenue?",
+    "insight": "The Gokul Rajaram discussion describes how a buying platform can compete with its agency customers by approaching brands directly or trading on its own account. Passing on those dollars can preserve the agency’s incentive to send more business.",
+    "take": "Ask a distribution partner which sale would make them stop recommending the product. That puts a price on channel conflict before the direct revenue shows up.",
+    "seconds": 1816
+  }
+}
