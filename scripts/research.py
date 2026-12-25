@@ -111,6 +111,7 @@ for ep in archive['episodes']:
     uid=ep['id']
     assert re.fullmatch('[a-f0-9]{16}',uid)
     kind=types.get(uid)
+    if not kind and ep.get('platform')=='youtube':kind='review'
     if not kind:
         kind='interview' if re.search(r'30 minutes|no permission|\bft\.? |guest|sit down with|joins? (?:us|james|daniel|the show)|joined by|interview with',ep['title']+' '+ep['notes'][:1200],re.I) else 'review'
     if kind=='hold':kind='interview'
@@ -124,6 +125,7 @@ for ep in archive['episodes']:
     path='interviews/'+uid
     data=dict(episode=title,date=ep['date'],id=uid,sources=[ep['source']],timestamps=[dict(seconds=m['seconds'],topic=m['topic']) for m in marks])
     if marks:data['sources'].append(evidence['source'])
+    if ep.get('video'):data['video']=ep['video']
     feature=editor.get(uid)
     if feature:
         sec=feature.get('seconds')
@@ -139,6 +141,7 @@ for ep in archive['episodes']:
             body+='<p>Listen at '+clock(sec)+' · '+link(evidence['source'],'Spotify transcript (SRT)')+'</p><p>ADSN paraphrased the discussion at the timestamp above. Automated captions can contain errors. Check the recording before quoting a speaker.</p>'
         else:
             body+='<p>ADSN summarized the published episode notes. The analysis above is our own. This summary is not a verbatim quote.</p>'
+        if ep.get('video'):body+='<p>'+link(ep['video'],'Watch on YouTube')+'</p>'
         body+='<p>'+link('/answers/interviews/','More interview insights')+'</p>'
         output={k:v for k,v in data.items() if k not in ('url','json')}
         publish(path,feature['question'],description,body,output,'Article')
@@ -161,6 +164,7 @@ for row in entries:
         year=row['date'][:4]
         body+=f'<h2 id="year-{year}">{year}</h2>'
     body+='<section id="ep-'+row['id']+'"><div class="label">'+link('#ep-'+row['id'],row['date'])+'</div><h3>'+link(row['sources'][0],row['episode'])+'</h3>'
+    if row.get('video'):body+='<p>'+link(row['video'],'Watch on YouTube')+'</p>'
     if row['timestamps']:
         body+='<small>'+e(' · '.join(clock(t['seconds'])+' '+t['topic'] for t in row['timestamps']))+' · '+link(row['sources'][1],'Transcript')+'</small>'
     body+='</section>'
