@@ -1,9 +1,9 @@
 (() => {
   const lists = {
     adsys: ['The ADSYs', 'Who takes home an ADSY?', 'Get the winners in your inbox as we reveal them.', 'Send me the winners'],
-    daily: ['ADSN Daily', 'What happened in ads today?', 'The biggest stories in advertising and our take on each one. Free every weekday.', 'Get ADSN Daily free'],
+    daily: ['ADSN Daily', 'What happened in ads today?', 'For the people who buy ads, sell them and build the platforms behind them. Three minutes every weekday.', 'Get ADSN Daily free'],
     irl: ['ADSN IRL', 'Get in the room.', 'Join the waitlist for our 2027 events. We’ll email you when spots open.', 'Join the waitlist'],
-    newsletter: ['ADSN Newsletter', 'The week in ads, in one email.', 'Join 4,800+ readers for the best of the show and what we’re arguing about this week.', 'Subscribe free']
+    newsletter: ['ADSN Newsletter', 'The week in ads, in one email.', 'Get the best of the show and the debates shaping the business of advertising.', 'Subscribe free']
   };
   const endpoint = document.currentScript.dataset.endpoint;
   const host = document.createElement('div');
