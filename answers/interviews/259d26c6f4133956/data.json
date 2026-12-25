@@ -1,0 +1,18 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/259d26c6f4133956/",
+  "title": "What changes when measurement starts controlling campaigns in real time?",
+  "answer": "AppsFlyer’s Brian Quinn describes measurement moving from reporting on campaigns to optimizing them while they run. He connects the shift to marketing and product teams working more closely together.",
+  "episode": "Why Marketing, Product, and Measurement are Collapsing ft. Brian Quinn, AppsFlyer",
+  "date": "2026-05-28",
+  "id": "259d26c6f4133956",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-Marketing--Product--and-Measurement-are-Collapsing-ft--Brian-Quinn--AppsFlyer-e3k0ib1"
+  ],
+  "timestamps": [],
+  "guest": "Brian Quinn",
+  "question": "What changes when measurement starts controlling campaigns in real time?",
+  "insight": "AppsFlyer’s Brian Quinn describes measurement moving from reporting on campaigns to optimizing them while they run. He connects the shift to marketing and product teams working more closely together.",
+  "take": "Agree on one downstream outcome with product before letting campaign software optimize toward an early event. Check whether the apparent improvement carries through to that downstream outcome.",
+  "basis": "episode notes"
+}

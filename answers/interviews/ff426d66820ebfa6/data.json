@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/ff426d66820ebfa6/",
+  "title": "Why does a restaurant’s system of record have an edge when it adds new tools?",
+  "answer": "The segment with restaurant owner Dante DiCicco describes how a platform embedded in a restaurant’s operations can learn what operators need and turn that feedback into new features.",
+  "episode": "Block Cuts 40%, Data Centers vs Offices, and Bots on Bots on Bots | Ft. Bock Exec Dante DiCicco",
+  "date": "2026-03-04",
+  "id": "ff426d66820ebfa6",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Block-Cuts-40--Data-Centers-vs-Offices--and-Bots-on-Bots-on-Bots--Ft--Bock-Exec-Dante-DiCicco-e3ftib6",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/71aJHIQ7PP6QenS4rhhdol/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 573,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 756,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2612,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 2765,
+      "topic": "Attribution and measurement"
+    }
+  ],
+  "guest": "Dante DiCicco",
+  "question": "Why does a restaurant’s system of record have an edge when it adds new tools?",
+  "insight": "The segment with restaurant owner Dante DiCicco describes how a platform embedded in a restaurant’s operations can learn what operators need and turn that feedback into new features.",
+  "take": "Compare an integrated feature with a specialist tool on time to first use, repeat use by staff and the manual work each removes during a busy shift.",
+  "seconds": 2612,
+  "basis": "transcript"
+}

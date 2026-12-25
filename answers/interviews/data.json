@@ -2,7 +2,7 @@
   "publisher": "ADSN",
   "url": "https://theadsn.com/answers/interviews/",
   "title": "ADSN Interview Insights",
-  "answer": "18 questions answered from interviews, with a listening index covering 102 episodes. Follow each insight back to the original conversation.",
+  "answer": "27 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
   "interviews": [
     {
       "episode": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
@@ -30,8 +30,13 @@
           "topic": "Acquisition and growth"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-07d536867286b4ee",
-      "basis": "topic index"
+      "guest": "George Zhou",
+      "question": "What can paid preorders tell a food founder before launch?",
+      "insight": "BUFFS co-founder George Zhou describes taking preorders from people who had yet to taste the snack. He advises founders to identify their customer and check whether that customer will pay before committing to a build.",
+      "take": "Track paid orders from people outside the founders’ network, then track how many reorder after delivery. The first tells you whether the pitch sells. The second tells you whether the snack does.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/07d536867286b4ee/",
+      "json": "https://theadsn.com/answers/interviews/07d536867286b4ee/data.json"
     },
     {
       "episode": "30 Minutes: Imagination & Creativity 100x The Value Of Marketers In An AI World",
@@ -190,8 +195,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/SPECIAL-ADSN--Unharnessed--Muse--AI-Shopping--and-the-Future-of-Ads-e3rnbq1"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-d5335b6d515e660e",
-      "basis": "episode listing"
+      "guest": "Jonathan Moffie and Joseph Hirsch",
+      "question": "Which part of a purchase should a shopping agent handle first?",
+      "insight": "In an ADSN crossover with Unharnessed, Joseph Hirsch brings up using an agent to find and buy a vintage Bronco. The group debates how much of the purchase they would hand over to an agent.",
+      "take": "Offer buyers a way to delegate the search while keeping final approval. Track how often they accept the shortlist and where they still ask for a person to verify a detail before paying.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/d5335b6d515e660e/",
+      "json": "https://theadsn.com/answers/interviews/d5335b6d515e660e/data.json"
     },
     {
       "episode": "Will Shopping Agents Break Retail Media? ft. Ari Paparo | 30 Minutes",
@@ -217,8 +227,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Alex-Hormozi--Shelby-Sapp--and-Noah-Kagan-All-Have-This-One-Things-in-Common--SPECIAL-EPISODE-w-Jay-Yang-e3qhhp5"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-305ebc9b309f7587",
-      "basis": "episode listing"
+      "guest": "Jay Yang",
+      "question": "What can a sample project prove in a cold pitch for a content role?",
+      "insight": "Jay Yang’s interview describes how he built a pitch deck specifically for a creator he wanted to work with and went on to lead that creator’s content. The pitch gave the recipient a sample of how Yang would approach the work.",
+      "take": "Build the pitch around one piece the recipient could plausibly publish this week. Test whether the sample earns a working conversation about the idea or a generic reply.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/305ebc9b309f7587/",
+      "json": "https://theadsn.com/answers/interviews/305ebc9b309f7587/data.json"
     },
     {
       "episode": "30 minutes: AI-Powered Scams Are Exploding and No One's Ready ft. Rob Leathern",
@@ -228,8 +243,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-minutes-AI-Powered-Scams-Are-Exploding-and-No-Ones-Ready-ft--Rob-Leathern-e3pk1j2"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-3616ca6d2ba63714",
-      "basis": "episode listing"
+      "guest": "Rob Leathern",
+      "question": "What should a public ad library reveal about suspicious ads?",
+      "insight": "Rob Leathern, who created Facebook’s Ad Library, argues for more ad transparency while protecting details that could help scammers learn how enforcement works.",
+      "take": "Test whether an independent reviewer can find an ad, identify its sponsor and submit a useful report from the public record. Audit separately for disclosures that could compromise enforcement.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/3616ca6d2ba63714/",
+      "json": "https://theadsn.com/answers/interviews/3616ca6d2ba63714/data.json"
     },
     {
       "episode": "30 minutes: The Millionaire Meme Maker and Humor Arbitrage ft. Jason Levin",
@@ -271,8 +291,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Ghost-Angels-and-Why-Every-Tech-Mafia-Has-a-Fund-ft--Max-Rivera-e3oho2n"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-659f705a8fe5463e",
-      "basis": "episode listing"
+      "guest": "Max Rivera",
+      "question": "What can a small operator fund offer in a crowded round?",
+      "insight": "Ghost Angels founder Max Rivera describes keeping the fund’s checks small enough to fit into oversubscribed rounds and concentrating on sectors where former Snap operators have relevant experience, such as social, media and ad tech.",
+      "take": "Before allocating space to a small fund, ask which operator will own a specific introduction, hire or product review. Check after the round whether the founders actually called on that person.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/659f705a8fe5463e/",
+      "json": "https://theadsn.com/answers/interviews/659f705a8fe5463e/data.json"
     },
     {
       "episode": "30 minutes: How AI Can Make the Economy Better & Why AI Pessimists Are Wrong ft. Eric Seufert",
@@ -320,8 +345,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/No-Permission-Episode-1-Tackling-the-67-GenZ-Loneliness-Epidemic-ft--Carter-Munk-e3mvqnf"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-d7cd71150ede98be",
-      "basis": "episode listing"
+      "guest": "Carter Munk",
+      "question": "How can a social app tell whether coordinating plans is the real problem?",
+      "insight": "Pinned Social founder Carter Munk started from the idea that people want to see their friends but struggle to coordinate. He used interviews to explore that friction before launching.",
+      "take": "Compare a simple invitation with one that proposes a time and place. Count completed meetups and repeat plans per group to see whether reducing coordination work changes behavior.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/d7cd71150ede98be/",
+      "json": "https://theadsn.com/answers/interviews/d7cd71150ede98be/data.json"
     },
     {
       "episode": "Why No One Knows Who You Are (And How to Fix It) | Joe Zappa, Sharp Pen Media",
@@ -331,8 +361,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-No-One-Knows-Who-You-Are-And-How-to-Fix-It--Joe-Zappa--Sharp-Pen-Media-e3m4so2"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-ed3df08a9c58aa27",
-      "basis": "episode listing"
+      "guest": "Joe Zappa",
+      "question": "What should a B2B executive keep doing when a comms team helps with their writing?",
+      "insight": "Joe Zappa makes the case for executives showing up consistently in public. The interview discusses how outsourcing an executive’s voice can undermine the point of publishing under their name.",
+      "take": "Have the executive supply one specific decision and the reasoning behind it, then let the comms team edit for clarity. Track replies from target buyers that engage with the argument.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/ed3df08a9c58aa27/",
+      "json": "https://theadsn.com/answers/interviews/ed3df08a9c58aa27/data.json"
     },
     {
       "episode": "Why B2B Advertising Is Broken and How Newsletters are the Next Frontier | ft. Adam Ryan",
@@ -358,8 +393,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-Marketing--Product--and-Measurement-are-Collapsing-ft--Brian-Quinn--AppsFlyer-e3k0ib1"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-259d26c6f4133956",
-      "basis": "episode listing"
+      "guest": "Brian Quinn",
+      "question": "What changes when measurement starts controlling campaigns in real time?",
+      "insight": "AppsFlyer’s Brian Quinn describes measurement moving from reporting on campaigns to optimizing them while they run. He connects the shift to marketing and product teams working more closely together.",
+      "take": "Agree on one downstream outcome with product before letting campaign software optimize toward an early event. Check whether the apparent improvement carries through to that downstream outcome.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/259d26c6f4133956/",
+      "json": "https://theadsn.com/answers/interviews/259d26c6f4133956/data.json"
     },
     {
       "episode": "She Rebuilt Her Entire Agency with AI in 3 Weeks ft. Julia Knight",
@@ -451,6 +491,41 @@
       "basis": "topic index"
     },
     {
+      "episode": "Block Cuts 40%, Data Centers vs Offices, and Bots on Bots on Bots | Ft. Bock Exec Dante DiCicco",
+      "date": "2026-03-04",
+      "id": "ff426d66820ebfa6",
+      "sources": [
+        "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Block-Cuts-40--Data-Centers-vs-Offices--and-Bots-on-Bots-on-Bots--Ft--Bock-Exec-Dante-DiCicco-e3ftib6",
+        "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/71aJHIQ7PP6QenS4rhhdol/transcript.srt"
+      ],
+      "timestamps": [
+        {
+          "seconds": 573,
+          "topic": "AI and search"
+        },
+        {
+          "seconds": 756,
+          "topic": "Creative and brand"
+        },
+        {
+          "seconds": 2612,
+          "topic": "Acquisition and growth"
+        },
+        {
+          "seconds": 2765,
+          "topic": "Attribution and measurement"
+        }
+      ],
+      "guest": "Dante DiCicco",
+      "question": "Why does a restaurant’s system of record have an edge when it adds new tools?",
+      "insight": "The segment with restaurant owner Dante DiCicco describes how a platform embedded in a restaurant’s operations can learn what operators need and turn that feedback into new features.",
+      "take": "Compare an integrated feature with a specialist tool on time to first use, repeat use by staff and the manual work each removes during a busy shift.",
+      "seconds": 2612,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/ff426d66820ebfa6/",
+      "json": "https://theadsn.com/answers/interviews/ff426d66820ebfa6/data.json"
+    },
+    {
       "episode": "a16z's Bryan Kim on why adtech is investable again, plus the energy space race, AI monetizing, and web 4.0",
       "date": "2026-02-24",
       "id": "d9b92e21e41b6c08",
@@ -506,6 +581,35 @@
         }
       ],
       "url": "https://theadsn.com/answers/interviews/#ep-bc4e50e6c88a12cb",
+      "basis": "topic index"
+    },
+    {
+      "episode": "From Moltbook to Mars, ADSN Heading to the Olympics, Netflix Meets the Senate",
+      "date": "2026-02-10",
+      "id": "fef031869d0349df",
+      "sources": [
+        "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/From-Moltbook-to-Mars--ADSN-Heading-to-the-Olympics--Netflix-Meets-the-Senate-e3etn2r",
+        "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/356wXfkQsIasmVzryOAA4j/transcript.srt"
+      ],
+      "timestamps": [
+        {
+          "seconds": 824,
+          "topic": "Building companies"
+        },
+        {
+          "seconds": 931,
+          "topic": "Media economics"
+        },
+        {
+          "seconds": 1473,
+          "topic": "Creative and brand"
+        },
+        {
+          "seconds": 2480,
+          "topic": "AI and search"
+        }
+      ],
+      "url": "https://theadsn.com/answers/interviews/#ep-fef031869d0349df",
       "basis": "topic index"
     },
     {
@@ -569,6 +673,35 @@
         }
       ],
       "url": "https://theadsn.com/answers/interviews/#ep-7ce4cd6446607cb4",
+      "basis": "topic index"
+    },
+    {
+      "episode": "ADSN is back! Agentic Commerce, Converging Media, and Mike Khristo on going from idea to launch with AI",
+      "date": "2026-01-20",
+      "id": "aa178d0b01008cbf",
+      "sources": [
+        "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-is-back--Agentic-Commerce--Converging-Media--and-Mike-Khristo-on-going-from-idea-to-launch-with-AI-e3dti1s",
+        "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1H1QhCdzQu3zOR4SskIurZ/transcript.srt"
+      ],
+      "timestamps": [
+        {
+          "seconds": 325,
+          "topic": "Streaming and video"
+        },
+        {
+          "seconds": 1167,
+          "topic": "Creative and brand"
+        },
+        {
+          "seconds": 2169,
+          "topic": "Creators and distribution"
+        },
+        {
+          "seconds": 2520,
+          "topic": "AI and search"
+        }
+      ],
+      "url": "https://theadsn.com/answers/interviews/#ep-aa178d0b01008cbf",
       "basis": "topic index"
     },
     {
@@ -739,6 +872,34 @@
         }
       ],
       "url": "https://theadsn.com/answers/interviews/#ep-a4fc761953b2b4e0",
+      "basis": "topic index"
+    },
+    {
+      "episode": "Rebuilding LA #2: Housing & Zoning with Cover's Alexis Rivas",
+      "date": "2025-02-13",
+      "id": "1d6598863f36fb64",
+      "sources": [
+        "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Rebuilding-LA-2-Housing--Zoning-with-Covers-Alexis-Rivas-e2urf8q"
+      ],
+      "timestamps": [],
+      "url": "https://theadsn.com/answers/interviews/#ep-1d6598863f36fb64",
+      "basis": "episode listing"
+    },
+    {
+      "episode": "Rebuilding LA: EP1 Fire Insurance",
+      "date": "2025-02-05",
+      "id": "dc13d465d4037c25",
+      "sources": [
+        "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Rebuilding-LA-EP1-Fire-Insurance-e2ufqbo",
+        "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7logxxSRUd4eTdvGR7RQFz/transcript.srt"
+      ],
+      "timestamps": [
+        {
+          "seconds": 119,
+          "topic": "Market structure"
+        }
+      ],
+      "url": "https://theadsn.com/answers/interviews/#ep-dc13d465d4037c25",
       "basis": "topic index"
     },
     {

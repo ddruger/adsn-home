@@ -7,17 +7,26 @@
 - [Who captured the growth in ad revenue?](https://theadsn.com/answers/benchmarks/ad-growth/)
 - [How much of Google’s ad revenue comes from YouTube?](https://theadsn.com/answers/benchmarks/youtube-share/)
 - [How much revenue goes to advertising?](https://theadsn.com/answers/benchmarks/advertising-intensity/)
+- [What can paid preorders tell a food founder before launch?](https://theadsn.com/answers/interviews/07d536867286b4ee/): George Zhou · episode notes
 - [What stops brands from handing ad budgets to an AI agent?](https://theadsn.com/answers/interviews/5398a30fa5af3722/): Varunram Ganesh · episode notes
 - [What counts as a conversion when an AI ad does the work?](https://theadsn.com/answers/interviews/829bc970cbfe0cb1/): Andrea Tortella · episode notes
 - [Why do daily habits matter to an ad business?](https://theadsn.com/answers/interviews/264b77d67a8b814f/): Rob Wilk · episode notes
 - [Can an AI search introduce a brand that the buyer never queried?](https://theadsn.com/answers/interviews/1bc3ed96187c9d9d/): Dan Taylor · transcript
 - [What does a brand buy beyond a creator’s reach?](https://theadsn.com/answers/interviews/abbc935b498ef3cb/): Jenny Rothenberg · episode notes
+- [Which part of a purchase should a shopping agent handle first?](https://theadsn.com/answers/interviews/d5335b6d515e660e/): Jonathan Moffie and Joseph Hirsch · episode notes
 - [What happens to retail media when a shopping agent skips the shelf?](https://theadsn.com/answers/interviews/6269a4c013a08e07/): Ari Paparo · episode notes
+- [What can a sample project prove in a cold pitch for a content role?](https://theadsn.com/answers/interviews/305ebc9b309f7587/): Jay Yang · episode notes
+- [What should a public ad library reveal about suspicious ads?](https://theadsn.com/answers/interviews/3616ca6d2ba63714/): Rob Leathern · episode notes
 - [When can humor help a B2B advertiser stand out?](https://theadsn.com/answers/interviews/e5ccaba09a23651f/): Jason Levin · episode notes
 - [Why does a dashcam network matter to physical AI?](https://theadsn.com/answers/interviews/f12d08a1d736d248/): Zach Greenberger · episode notes
+- [What can a small operator fund offer in a crowded round?](https://theadsn.com/answers/interviews/659f705a8fe5463e/): Max Rivera · episode notes
 - [Who buys ads when AI makes production cheaper?](https://theadsn.com/answers/interviews/8bb2265790bf0885/): Eric Seufert · episode notes
+- [How can a social app tell whether coordinating plans is the real problem?](https://theadsn.com/answers/interviews/d7cd71150ede98be/): Carter Munk · episode notes
+- [What should a B2B executive keep doing when a comms team helps with their writing?](https://theadsn.com/answers/interviews/ed3df08a9c58aa27/): Joe Zappa · episode notes
 - [How can a B2B newsletter prove it reached potential customers?](https://theadsn.com/answers/interviews/5a7e586c7bee8e1f/): Adam Ryan · episode notes
+- [What changes when measurement starts controlling campaigns in real time?](https://theadsn.com/answers/interviews/259d26c6f4133956/): Brian Quinn · episode notes
 - [Where else does the branded search problem show up?](https://theadsn.com/answers/interviews/06f8d5564905e189/): Olivia Kory · transcript
+- [Why does a restaurant’s system of record have an edge when it adds new tools?](https://theadsn.com/answers/interviews/ff426d66820ebfa6/): Dante DiCicco · transcript
 - [Why would a B2B creator run an event?](https://theadsn.com/answers/interviews/5f60b08e31b0a088/): Sam Khoury · episode notes
 - [Does self-service advertising have to start with small businesses?](https://theadsn.com/answers/interviews/7c973f8002f243b4/): Jeffrey Mayer · transcript
 - [Why would an ad platform turn down direct revenue?](https://theadsn.com/answers/interviews/e77fd32f04ccd1df/): Gokul Rajaram · transcript
