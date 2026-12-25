@@ -20,19 +20,35 @@
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
   document.head.append(script);
   function event(name,params={}){tag('event',name,{send_to:id,...params})}
-  // Count referred visits separately from citations, which may never generate a click.
-  if (page.pathname.startsWith('/answers/')) {
-    const providers = {'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity','claude.ai':'claude','gemini.google.com':'gemini','copilot.microsoft.com':'copilot','grok.com':'grok'};
-    const origin = ref ? new URL(ref).hostname.replace(/^www\./,'') : '';
-    const campaign = (query.get('utm_source') || '').toLowerCase();
-    const via = Object.hasOwn(providers,origin) ? origin : (origin ? '' : campaign);
-    if (Object.hasOwn(providers,via)) event('answer_ai_visit',{ai_source:providers[via],source_signal:origin?'referrer':'utm'});
+  // Count detectable arrivals, never infer AI traffic from direct visits or Google search.
+  const providers = {
+    'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity',
+    'claude.ai':'claude','gemini.google.com':'gemini','copilot.microsoft.com':'copilot',
+    'grok.com':'grok','chat.deepseek.com':'deepseek','chat.mistral.ai':'mistral'
+  };
+  const origin = ref ? new URL(ref).hostname.replace(/^www\./,'') : '';
+  const campaign = (query.get('utm_source') || '').toLowerCase().replace(/^www\./,'');
+  const fromRef = Object.hasOwn(providers, origin) ? providers[origin] : '';
+  const fromTag = Object.hasOwn(providers,campaign) ? providers[campaign] :
+    (Object.values(providers).includes(campaign) ? campaign : '');
+  const ai = fromRef || (!origin && fromTag);
+  const answers = /^\/answers(?:\/|$)/.test(page.pathname);
+  if (ai) {
+    const params = {ai_source:ai,source_signal:fromRef?'referrer':'utm'};
+    // Event names remain reportable even without a registered custom dimension.
+    event('ai_arrival_'+ai,params);
+    if (answers) event('answer_ai_visit',params);
   }
   const seen = new WeakSet();
   document.addEventListener('click', e => {
     const a = e.target.closest('a,button');
     if (!a) return;
-    if (a.matches('[data-reference]')) event('reference_click',{source:a.hostname});
+    if (a.matches('[data-reference]') || (answers && a.hostname && a.hostname !== location.hostname && a.matches('main a'))) {
+      event('reference_click',{source:a.hostname});
+    }
+    if (answers && a.hostname === location.hostname && a.pathname?.endsWith('.json')) event('answer_json_click');
+    if (answers && a.hash === '#cite') event('answer_cite_click');
+    if (answers && a.hostname === location.hostname && a.pathname?.startsWith('/answers/earnings/') && a.hash && a.pathname !== page.pathname) event('answer_filing_detail_click');
     if (a.matches('.story')) event('daily_story_open',{story_path:a.pathname+a.hash});
     if (a.matches('.tile')) event('episode_select',{episode:a.textContent.slice(0,95)});
     if (a.matches('#sponsorMail')) event('sponsor_contact_click');
