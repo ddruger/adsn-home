@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "When should a publisher put ads in an AI answer product?",
+  "answer": "Test a limited ad experience when the publisher can identify useful placements, label them clearly and measure how they affect repeat use. Compare net revenue per assigned user over time with an ad-free holdout.",
+  "url": "https://theadsn.com/answers/ai-product-monetization/",
+  "published": "2026-12-24",
+  "topic": "From ADSN",
+  "source": {
+    "name": "30 Minutes · Rob Wilk, Yahoo · 2026-12-08",
+    "url": "https://podcasts.apple.com/us/podcast/30-minutes-yahoos-comeback-and-the-power-of-daily-habits/id1685124657?i=1000806383896"
+  },
+  "sources": [
+    {
+      "name": "30 Minutes · Rob Wilk, Yahoo · 2026-12-08",
+      "url": "https://podcasts.apple.com/us/podcast/30-minutes-yahoos-comeback-and-the-power-of-daily-habits/id1685124657?i=1000806383896"
+    }
+  ],
+  "caveat": "Compare users as assigned, including people who never return. Track repeat visits, successful tasks and referrals to source publishers. Test long enough to distinguish a changed habit from curiosity in week one.",
+  "adsn_take": "We’d rather see the second month of a monetization test than the first day of demand.",
+  "related_guide": "https://theadsn.com/answers/reach-frequency/",
+  "interview_summary": "Yahoo CRO Rob Wilk made the case for relevant ads early in an AI product’s life. He also discussed bringing AI into products people already use and the importance of sending readers back to publishers.",
+  "episode_date": "2026-12-08",
+  "guest": "Rob Wilk, Yahoo",
+  "example": "Assign 1,000 users to each experience. Over a month, ads bring in $200. If the ad group generates $150 less in other contribution and costs $75 more to serve, the test is down $25 even though it sold every impression offered.",
+  "example_type": "hypothetical",
+  "example_title": "How much habit can you afford to lose?",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "When should a publisher put ads in an AI answer product?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/ai-product-monetization/",
+    "answer": "https://theadsn.com/answers/ai-product-monetization/#answer",
+    "sources": "https://theadsn.com/answers/ai-product-monetization/#sources",
+    "analysis": "https://theadsn.com/answers/ai-product-monetization/#analysis"
+  },
+  "json": "https://theadsn.com/answers/ai-product-monetization/answer.json"
+}

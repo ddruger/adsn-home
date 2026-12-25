@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "Why is customer acquisition cost higher than CPA?",
+  "answer": "Cost per action (CPA) divides campaign spend by counted actions. Customer acquisition cost (CAC) divides acquisition costs by new paying customers. A repeat order can count toward CPA. It cannot create a second new customer.",
+  "url": "https://theadsn.com/answers/cpa-vs-cac/",
+  "published": "2026-12-24",
+  "example": "A store spends $6,000 on ads and records 300 orders. That’s $20 per order. Only 120 buyers are new, so media spend per new customer is $50. Add $1,200 in acquisition creative and sales costs and CAC reaches $60 for that cohort.",
+  "caveat": "Match the customers to the cost base. For blended CAC, include all acquisition channels and all new customers. For a channel estimate, explain how you assigned shared costs and customers who touched multiple ads.",
+  "adsn_take": "We’d ask for a list of first orders before we asked for another screenshot of the ad account.",
+  "source": {
+    "name": "Google Ads Help · Average CPA",
+    "url": "https://support.google.com/google-ads/answer/6396841?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Average CPA",
+      "url": "https://support.google.com/google-ads/answer/6396841?hl=en"
+    },
+    {
+      "name": "Shopify · Customer acquisition",
+      "url": "https://www.shopify.com/blog/customer-acquisition"
+    }
+  ],
+  "formula": "CAC = acquisition costs ÷ new paying customers",
+  "example_title": "The $20 order and the $60 customer",
+  "topic": "Campaign economics",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/roas-after-returns/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Why is customer acquisition cost higher than CPA?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/cpa-vs-cac/",
+    "answer": "https://theadsn.com/answers/cpa-vs-cac/#answer",
+    "sources": "https://theadsn.com/answers/cpa-vs-cac/#sources",
+    "analysis": "https://theadsn.com/answers/cpa-vs-cac/#analysis"
+  },
+  "json": "https://theadsn.com/answers/cpa-vs-cac/answer.json"
+}

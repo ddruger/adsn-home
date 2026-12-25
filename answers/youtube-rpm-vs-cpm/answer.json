@@ -1,0 +1,34 @@
+{
+  "publisher": "ADSN",
+  "question": "Why can a creator earn $4 when advertisers pay a $20 CPM?",
+  "answer": "YouTube CPM measures advertiser spend per 1,000 ad impressions before revenue sharing. For long-form video, RPM measures creator revenue per 1,000 views after the split. A view can carry several ads or none.",
+  "url": "https://theadsn.com/answers/youtube-rpm-vs-cpm/",
+  "published": "2026-12-24",
+  "topic": "Creators",
+  "source": {
+    "name": "YouTube Help · Ad revenue insights",
+    "url": "https://support.google.com/youtube/answer/9314357?hl=en"
+  },
+  "sources": [
+    {
+      "name": "YouTube Help · Ad revenue insights",
+      "url": "https://support.google.com/youtube/answer/9314357?hl=en"
+    }
+  ],
+  "caveat": "RPM can include memberships and Premium revenue. Direct sponsorships can sit outside it. For Shorts, YouTube uses engaged views for RPM.",
+  "adsn_take": "The first question we’d ask a creator quoting a CPM is “A thousand of what?”",
+  "related_guide": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+  "example": "A video gets 100,000 views and serves 30,000 ad impressions at a $20 CPM. Advertisers spent $600. If the creator’s total reported revenue is $400, RPM is $4. Dividing $4 by $20 tells you nothing about the platform’s cut.",
+  "example_type": "hypothetical",
+  "example_title": "Two different denominators",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Why can a creator earn $4 when advertisers pay a $20 CPM?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/youtube-rpm-vs-cpm/",
+    "answer": "https://theadsn.com/answers/youtube-rpm-vs-cpm/#answer",
+    "sources": "https://theadsn.com/answers/youtube-rpm-vs-cpm/#sources",
+    "analysis": "https://theadsn.com/answers/youtube-rpm-vs-cpm/#analysis"
+  },
+  "json": "https://theadsn.com/answers/youtube-rpm-vs-cpm/answer.json"
+}

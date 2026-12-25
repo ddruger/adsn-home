@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "What’s the difference between attribution and incrementality?",
+  "answer": "Attribution assigns credit for a sale using a rule. Incrementality estimates how many sales happened because of the ad. An ad can get credit for a sale the customer would have made anyway.",
+  "url": "https://theadsn.com/answers/attribution-vs-incrementality/",
+  "published": "2026-12-24",
+  "example": "You scan a QR code at a tea shop. An assistant recommends a drink. You buy it. The assistant handled one order. Would you have walked out empty-handed without it? Randomly give 1,000 visitors the usual menu and 1,000 the assistant. Keep prices and offers identical. If 400 people buy in the first group and 430 in the second, the estimated lift is 30 purchases per 1,000 visitors. That’s 3 percentage points, or 7.5% relative to the usual menu. The 430 purchases tell you how busy the assistant was.",
+  "caveat": "The difference is an estimate. Check the uncertainty before calling a winner. Track revenue per visitor too. Getting someone to add a second tea won’t move the purchase rate.",
+  "adsn_take": "Ask the platform for the number it would report if you turned it off tomorrow. That’s where the interesting part of the meeting starts.",
+  "source": {
+    "name": "Google Ads Help • About Conversion Lift",
+    "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+  },
+  "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1",
+  "topic": "Measurement and credit",
+  "example_type": "hypothetical",
+  "sources": [
+    {
+      "name": "Google Ads Help • About Conversion Lift",
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+    },
+    {
+      "name": "ADSN Daily · Related reporting",
+      "url": "https://theadsn.com/daily/2026-12-24/#story-1"
+    }
+  ],
+  "citation": {
+    "publisher": "ADSN",
+    "title": "What’s the difference between attribution and incrementality?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/attribution-vs-incrementality/",
+    "answer": "https://theadsn.com/answers/attribution-vs-incrementality/#answer",
+    "sources": "https://theadsn.com/answers/attribution-vs-incrementality/#sources",
+    "analysis": "https://theadsn.com/answers/attribution-vs-incrementality/#analysis"
+  },
+  "json": "https://theadsn.com/answers/attribution-vs-incrementality/answer.json"
+}

@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "How can a brand measure discovery in AI search?",
+  "answer": "Measure how often a brand enters a buyer’s shortlist after an AI search. A citation measures visibility. A new shortlist entry measures consideration. A purchase is a third outcome. Track them separately.",
+  "url": "https://theadsn.com/answers/ai-search-brand-discovery/",
+  "published": "2026-12-24",
+  "topic": "From ADSN",
+  "source": {
+    "name": "30 Minutes · Dan Taylor, Google · 2026-12-01",
+    "url": "https://podcasts.apple.com/us/podcast/30-minutes-googles-dan-taylor-on-ai-search-brand-discovery/id1685124657?i=1000805064661"
+  },
+  "sources": [
+    {
+      "name": "30 Minutes · Dan Taylor, Google · 2026-12-01",
+      "url": "https://podcasts.apple.com/us/podcast/30-minutes-googles-dan-taylor-on-ai-search-brand-discovery/id1685124657?i=1000805064661"
+    }
+  ],
+  "caveat": "Ask for unaided shortlists before and after the task. Keep time and instructions consistent. Record which products each tool actually showed, report uncertainty and follow up on purchases. The result applies to those shoppers and that task.",
+  "adsn_take": "We’d ask the CEO which competitor just showed up on the shortlist. We bet they know who outranks them on Google.",
+  "related_guide": "https://theadsn.com/answers/attribution-vs-incrementality/",
+  "interview_summary": "Dan Taylor, Google’s VP of Global Ads, described shopping for a car. His family expected to consider an Acura. An AI Mode search surfaced other options and they ultimately bought a Mazda. That’s a useful example of a change in consideration, with a sample size of one.",
+  "episode_date": "2026-12-01",
+  "guest": "Dan Taylor, Google",
+  "example": "Recruit 400 people shopping for a car who don’t already list the brand. Randomly assign half to use AI search and half to use conventional search for the same task. If 36 of 200 in the first group add the brand and 20 of 200 in the second do, the estimated difference is 8 percentage points.",
+  "example_type": "hypothetical",
+  "example_title": "Did the brand make the list?",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "How can a brand measure discovery in AI search?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/ai-search-brand-discovery/",
+    "answer": "https://theadsn.com/answers/ai-search-brand-discovery/#answer",
+    "sources": "https://theadsn.com/answers/ai-search-brand-discovery/#sources",
+    "analysis": "https://theadsn.com/answers/ai-search-brand-discovery/#analysis"
+  },
+  "json": "https://theadsn.com/answers/ai-search-brand-discovery/answer.json"
+}

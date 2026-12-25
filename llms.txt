@@ -8,6 +8,7 @@
 - [CSV download](https://theadsn.com/answers/earnings/data.csv)
 
 ## Advertising guides
+Each guide has a canonical HTML URL and a linked answer.json file. The citation object links directly to the answer, sources and editorial analysis. Worked examples marked hypothetical are not observed campaign results. The earnings dataset links to individual table rows and SEC filings.
 - [ADSN Answers](https://theadsn.com/answers/): Worked examples are hypothetical. Each page separates the answer, source and ADSN’s analysis.
 - [Answers as JSON](https://theadsn.com/answers/index.json)
 - [What’s the difference between attribution and incrementality?](https://theadsn.com/answers/attribution-vs-incrementality/)

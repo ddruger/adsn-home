@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "How do you measure an ad that completes a task inside a chat?",
+  "answer": "Define a successful task in the advertiser’s system and count confirmed completions per eligible conversation. Separate suggestions, user approvals, completed actions and reversals. A click can miss the entire transaction.",
+  "url": "https://theadsn.com/answers/actionable-ai-ads/",
+  "published": "2026-12-24",
+  "topic": "From ADSN",
+  "source": {
+    "name": "30 Minutes · Andrea Tortella, Thrad · 2026-12-14",
+    "url": "https://podcasts.apple.com/us/podcast/30-minutes-95-of-people-dont-pay-for-ai-andrea/id1685124657?i=1000807507998"
+  },
+  "sources": [
+    {
+      "name": "30 Minutes · Andrea Tortella, Thrad · 2026-12-14",
+      "url": "https://podcasts.apple.com/us/podcast/30-minutes-95-of-people-dont-pay-for-ai-andrea/id1685124657?i=1000807507998"
+    }
+  ],
+  "caveat": "Reconcile confirmation IDs, deduplicate retries and set a cancellation cutoff. Hold out a randomized group to estimate extra bookings across all channels. Get explicit user permission before the system books anything.",
+  "adsn_take": "We’d be nervous if the chatbot and the hotel disagreed about where we’re sleeping.",
+  "related_guide": "https://theadsn.com/answers/cpa-vs-cac/",
+  "interview_summary": "Andrea Tortella described a possible travel ad that could help someone make a booking inside a conversation. He was discussing a product idea. Thrad, the company he co-founded, sponsored the episode.",
+  "episode_date": "2026-12-14",
+  "guest": "Andrea Tortella, Thrad",
+  "example": "Imagine 10,000 eligible chats. People authorize 120 reservations, the hotel confirms 100 and 15 cancel. That leaves 85 standing reservations, or 0.85% of eligible chats. At $1,700 in spend, each costs $20. Completed stays could still be lower.",
+  "example_type": "hypothetical",
+  "example_title": "A reservation is only the beginning",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "How do you measure an ad that completes a task inside a chat?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/actionable-ai-ads/",
+    "answer": "https://theadsn.com/answers/actionable-ai-ads/#answer",
+    "sources": "https://theadsn.com/answers/actionable-ai-ads/#sources",
+    "analysis": "https://theadsn.com/answers/actionable-ai-ads/#analysis"
+  },
+  "json": "https://theadsn.com/answers/actionable-ai-ads/answer.json"
+}

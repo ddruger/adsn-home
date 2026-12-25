@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "What’s the difference between ads.txt and sellers.json?",
+  "answer": "A publisher uses ads.txt to list accounts authorized to sell its inventory. An advertising platform uses sellers.json to describe the sellers behind account IDs. The SupplyChain object records the selling path declared for a particular bid request.",
+  "url": "https://theadsn.com/answers/ads-txt-sellers-json/",
+  "published": "2026-12-24",
+  "example": "A publisher lists exchange.example, 42, DIRECT in ads.txt. The buyer checks account 42 in that exchange’s sellers.json and compares the seller with the publisher. A request naming account 42 at a different exchange needs its own check. Account numbers can repeat across systems.",
+  "caveat": "DIRECT describes the publisher’s relationship to the listed account. It doesn’t establish that the entire transaction has no intermediaries. Check the request’s supply chain and flag missing or confidential entries for review. Authorization alone cannot prove a human viewed the ad.",
+  "adsn_take": "We’d ask for the path on a real impression. Everyone’s supply chain looks direct in a sales deck.",
+  "source": {
+    "name": "IAB Tech Lab · Authorized digital sellers",
+    "url": "https://iabtechlab.com/ads-txt/"
+  },
+  "sources": [
+    {
+      "name": "IAB Tech Lab · Authorized digital sellers",
+      "url": "https://iabtechlab.com/ads-txt/"
+    },
+    {
+      "name": "IAB Tech Lab · Sellers.json and the SupplyChain object",
+      "url": "https://iabtechlab.com/sellers-json/"
+    }
+  ],
+  "formula": "Match the selling system’s domain and account ID together.",
+  "example_title": "Who is account 42?",
+  "topic": "Media buying",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/real-time-bidding/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "What’s the difference between ads.txt and sellers.json?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/ads-txt-sellers-json/",
+    "answer": "https://theadsn.com/answers/ads-txt-sellers-json/#answer",
+    "sources": "https://theadsn.com/answers/ads-txt-sellers-json/#sources",
+    "analysis": "https://theadsn.com/answers/ads-txt-sellers-json/#analysis"
+  },
+  "json": "https://theadsn.com/answers/ads-txt-sellers-json/answer.json"
+}
