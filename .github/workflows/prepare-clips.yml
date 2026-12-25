@@ -1,0 +1,46 @@
+name: Prepare web clips
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prepare-clips.yml', 'adsys/opening.mp4', 'unwrapped/assets/druger-theme.mp4']
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: |
+          if ! command -v ffmpeg; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+      - name: Encode and check fast-start H.264 copies
+        run: |
+          set -eu
+          mkdir -p assets/clips
+          encode() {
+            src="$1"
+            dst="assets/clips/$2.mp4"
+            ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name,bit_rate,duration -of compact "$src"
+            ffmpeg -loglevel error -y -i "$src" -map 0:v:0 -map 0:a:0 -vf "scale=$3:-2:flags=lanczos" -c:v libx264 -pix_fmt yuv420p -preset slow -crf 23 -maxrate 1050k -bufsize 1400k -g 48 -movflags +faststart -c:a copy "$dst"
+            ffmpeg -v error -xerror -i "$dst" -f null -
+            python3 - "$src" "$dst" <<'PY'
+          import subprocess,sys,pathlib
+          def duration(p):
+              return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]))
+          a,b=sys.argv[1:]
+          assert abs(duration(a)-duration(b)) < .2
+          data=pathlib.Path(b).read_bytes()
+          assert 0 < data.find(b'moov') < data.find(b'mdat')
+          print(a,pathlib.Path(a).stat().st_size,b,len(data))
+          PY
+          }
+          encode adsys/opening.mp4 opening 540
+          encode unwrapped/assets/druger-theme.mp4 theme 840
+          git add assets/clips/opening.mp4 assets/clips/theme.mp4
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Prepare playback copies of the two homepage clips'
+          git push origin HEAD:main
