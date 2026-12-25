@@ -3,6 +3,7 @@ from pathlib import Path
 import json, re, urllib.request, hashlib, html, time
 from email.utils import parsedate_to_datetime
 from datetime import timezone
+from urllib.parse import urlparse
 from xml.etree import ElementTree as ET
 
 feed='https://anchor.fm/s/100dbf884/podcast/rss'
@@ -23,6 +24,18 @@ def get():
             if i==2: raise
         time.sleep(4)
     raise ValueError('Empty podcast feed')
+def episode_art(item, old):
+    # Only use HTTPS artwork explicitly supplied by the official ADSN podcast RSS.
+    for tag in item.findall('{*}image') + item.findall('{*}thumbnail'):
+        url=tag.get('href') or tag.get('url') or tag.findtext('url') or ''
+        try:
+            p=urlparse(url)
+            host=(p.hostname or '').lower()
+            if p.scheme=='https' and not p.username and not p.password and len(url)<2048 and (host.endswith('.cloudfront.net') or host.endswith('.spotifycdn.com') or host=='i.scdn.co' or host.endswith('.spotify.com') or host.endswith('.anchor.fm') or host=='anchor.fm'):
+                return url
+        except ValueError:
+            pass
+    return old.get('image')
 rows={x['id']:x for x in json.loads(out.read_text())['episodes']} if out.exists() else {}
 items=get()
 for item in items:
@@ -37,9 +50,12 @@ for item in items:
     notes=re.split(r'(?im)^(?:follow (?:us|james)|subscribe to our|connect with us|links:|socials:|linkedin:|twitter:|show links:)',notes)[0]
     notes='\n'.join(l for l in notes.splitlines() if not re.match(r'(?i)^(?:http|www\.|@|[-—_]{3}|please (?:like|subscribe)|(?:this |our )?(?:episode|show) is (?:sponsored|brought)|sponsored by|subscribe |sign up |check out |leave us )',l))
     tr=[x.get('url') for x in item.findall('{*}transcript') if x.get('url','').startswith('https://') and '?' not in x.get('url')]
-    video=rows.get(uid,{}).get("video")
+    old=rows.get(uid,{})
+    video=old.get("video")
+    image=episode_art(item,old)
     rows[uid]=dict(id=uid,title=title,date=day,source=link,notes=notes[:5000],transcripts=tr)
     if video: rows[uid]['video']=video
+    if image: rows[uid]['image']=image
 # Keep full-length YouTube releases in the review queue even if the podcast feed lags.
 # Do not infer that every new video is an interview.
 from difflib import SequenceMatcher
@@ -67,5 +83,5 @@ for vid,v in videos.items():
         continue
     rows[uid]=dict(id=uid,title=v['title'],date=day,source=url,notes=v.get('notes') or rows.get(uid,{}).get('notes',''),transcripts=[],platform='youtube')
 data=sorted(rows.values(),key=lambda x:(x['date'],x['id']),reverse=True)
-print(len(items),'feed entries,',len(rows),'archived,',sum(bool(x['transcripts']) for x in data),'with transcript links')
+print(len(items),'feed entries,',len(rows),'archived,',sum(bool(x['transcripts']) for x in data),'with transcript links,',sum(bool(x.get('image')) for x in data),'with official feed artwork')
 out.write_text(json.dumps(dict(publisher='ADSN',feed=feed,episodes=data),ensure_ascii=False,indent=2)+'\n')

@@ -22,6 +22,8 @@
       "url": "/episodes/5398a30fa5af3722/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Imagination--Creativity-100x-The-Value-Of-Marketers-In-An-AI-World-e3ufmjl",
       "video": "https://www.youtube.com/watch?v=waS8fSQKn3k",
+      "artwork": "/assets/network/waS8fSQKn3k.jpg",
+      "artwork_kind": "video",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5FrM5cVg1PB7ns1hLNEmem/transcript.srt",
       "guest": "Varunram Ganesh",
       "insight_url": "https://theadsn.com/answers/interviews/5398a30fa5af3722/",
@@ -35,6 +37,8 @@
       "url": "/episodes/829bc970cbfe0cb1/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-95-of-people-dont-pay-for-AI--Andrea-Tortella-is-building-Thrad-so-you-never-have-to-e3u87tc",
       "video": "https://www.youtube.com/watch?v=371zqhLL3DA",
+      "artwork": "/assets/network/371zqhLL3DA.jpg",
+      "artwork_kind": "video",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3A8bAA46A3SJu4Qc2Vs4lL/transcript.srt",
       "guest": "Andrea Tortella",
       "insight_url": "https://theadsn.com/answers/interviews/829bc970cbfe0cb1/",
@@ -48,6 +52,8 @@
       "url": "/episodes/264b77d67a8b814f/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes--Yahoos-Comeback-and-the-Power-of-Daily-Habits-e3tph2h",
       "video": "https://www.youtube.com/watch?v=xGXLG3WE2HQ",
+      "artwork": "/assets/network/xGXLG3WE2HQ.jpg",
+      "artwork_kind": "video",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1YsKhzdnUqIAOsP1hEHyb9/transcript.srt",
       "guest": "Rob Wilk",
       "insight_url": "https://theadsn.com/answers/interviews/264b77d67a8b814f/",
@@ -61,6 +67,8 @@
       "url": "/episodes/bf17987117d0622c/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-Rundown--Metas-Play-for-The-Hardware-Crown-and-New-Media-Small-TAM--Big-Influence-e3titcj",
       "video": "https://www.youtube.com/watch?v=knskHaCsY1E",
+      "artwork": "/assets/network/knskHaCsY1E.jpg",
+      "artwork_kind": "video",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3rMChtYFDIjA5Sp5CQOZTO/transcript.srt"
     },
     {
@@ -71,6 +79,11 @@
       "url": "/episodes/1bc3ed96187c9d9d/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes--Googles-Dan-Taylor-on-AI-Search--Brand-Discovery--and-Measuring-What-Matters-e3tagtt",
       "video": "https://www.youtube.com/watch?v=o293nmBSd3A",
+      "artwork": "/unwrapped/assets/episode-56.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Dan Taylor"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/73aBozbabNxDL4PSa5Ql1i/transcript.srt",
       "guest": "Dan Taylor",
       "insight_url": "https://theadsn.com/answers/interviews/1bc3ed96187c9d9d/",
@@ -83,6 +96,11 @@
       "show": "30 Minutes",
       "url": "/episodes/9fbfb8c84b7f6ac0/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes--Gokul-Rajaram-on-the-biggest-mistakes-startups-make--what-makes-a-good-board-member--and-leadership-qualities-from-some-of-the-greats-e3sto2p",
+      "artwork": "/unwrapped/assets/episode-0.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Gokul Rajaram"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4PsqkLacGOqd9W2E0m3jqf/transcript.srt",
       "original": "/episodes/e77fd32f04ccd1df/"
     },
@@ -92,7 +110,10 @@
       "date": "2026-11-18",
       "show": "The Rundown",
       "url": "/episodes/8525681b84265e53/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/New-Life-for-TV-Classics--APIs-Become-Apps--and-Adtechs-Value-Test--ADSN-Rundown-e3skehl"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/New-Life-for-TV-Classics--APIs-Become-Apps--and-Adtechs-Value-Test--ADSN-Rundown-e3skehl",
+      "video": "https://www.youtube.com/watch?v=QgG0NxHk19I",
+      "artwork": "/unwrapped/assets/episode-1.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "abbc935b498ef3cb",
@@ -101,6 +122,12 @@
       "show": "30 Minutes",
       "url": "/episodes/abbc935b498ef3cb/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Knowledge-Creators--New-Media-Business--and-Going-Beyond-Brand-Deals-With-Jenny-Rothenberg--30-Minutes-e3s48e4",
+      "video": "https://www.youtube.com/watch?v=VzaQ-Erl2Qo",
+      "artwork": "/unwrapped/assets/episode-2.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Jenny Rothenberg"
+      ],
       "guest": "Jenny Rothenberg",
       "insight_url": "https://theadsn.com/answers/interviews/abbc935b498ef3cb/",
       "question": "What does a brand buy beyond a creator’s reach?"
@@ -111,7 +138,10 @@
       "date": "2026-11-06",
       "show": "The Rundown",
       "url": "/episodes/a76191a4e4a5a322/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Xs-New-Product-Chapter--YouTubes-Moat--and-Creator-Pay--ADSN-Rundown-e3rrvm4"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Xs-New-Product-Chapter--YouTubes-Moat--and-Creator-Pay--ADSN-Rundown-e3rrvm4",
+      "video": "https://www.youtube.com/watch?v=LO40HxVIx7Y",
+      "artwork": "/unwrapped/assets/episode-3.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "d5335b6d515e660e",
@@ -120,6 +150,13 @@
       "show": "ADSN archive",
       "url": "/episodes/d5335b6d515e660e/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/SPECIAL-ADSN--Unharnessed--Muse--AI-Shopping--and-the-Future-of-Ads-e3rnbq1",
+      "video": "https://www.youtube.com/watch?v=_Vpc4k1oJXw",
+      "artwork": "/unwrapped/assets/episode-4.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Jonathan Moffie",
+        "Joseph Hirsch"
+      ],
       "guest": "Jonathan Moffie and Joseph Hirsch",
       "insight_url": "https://theadsn.com/answers/interviews/d5335b6d515e660e/",
       "question": "Which part of a purchase should a shopping agent handle first?"
@@ -130,7 +167,10 @@
       "date": "2026-10-27",
       "show": "The Rundown",
       "url": "/episodes/d22e33b9437de80d/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Netflixs-Ad-Strategy-and-Why-Vibe-Coding-May-Not-Kill-SaaS--ADSN-Rundown-e3r52iu"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Netflixs-Ad-Strategy-and-Why-Vibe-Coding-May-Not-Kill-SaaS--ADSN-Rundown-e3r52iu",
+      "video": "https://www.youtube.com/watch?v=fDdGINk3q7A",
+      "artwork": "/unwrapped/assets/episode-5.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "6269a4c013a08e07",
@@ -139,6 +179,12 @@
       "show": "30 Minutes",
       "url": "/episodes/6269a4c013a08e07/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Will-Shopping-Agents-Break-Retail-Media--ft--Ari-Paparo--30-Minutes-e3qlp68",
+      "video": "https://www.youtube.com/watch?v=6Aoka2NcmGs",
+      "artwork": "/unwrapped/assets/episode-6.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Ari Paparo"
+      ],
       "guest": "Ari Paparo",
       "insight_url": "https://theadsn.com/answers/interviews/6269a4c013a08e07/",
       "question": "What happens to retail media when a shopping agent skips the shelf?"
@@ -150,7 +196,13 @@
       "show": "Ladies Who Launch",
       "url": "/episodes/f1ec14b7be8d1501/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Run-on-Ones--Career-Advisors--and-Unlimited-PTO--Ladies-Who-Launch-e3qljtg",
-      "video": "https://www.youtube.com/watch?v=ASEYVgCY1YM"
+      "video": "https://www.youtube.com/watch?v=ASEYVgCY1YM",
+      "artwork": "/unwrapped/assets/episode-7.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Chloe Wix",
+        "Mary Bloom"
+      ]
     },
     {
       "id": "7a68246a45e39c9b",
@@ -158,7 +210,10 @@
       "date": "2026-10-16",
       "show": "The Rundown",
       "url": "/episodes/7a68246a45e39c9b/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Dorm-Room-Ads--Consumer-AI-Economics--and-Apples-Big-Opportunity--THE-RUNDOWN-e3qj5rk"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Dorm-Room-Ads--Consumer-AI-Economics--and-Apples-Big-Opportunity--THE-RUNDOWN-e3qj5rk",
+      "video": "https://www.youtube.com/watch?v=_dog0tGGiF8",
+      "artwork": "/unwrapped/assets/episode-8.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "305ebc9b309f7587",
@@ -167,6 +222,11 @@
       "show": "ADSN archive",
       "url": "/episodes/305ebc9b309f7587/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Alex-Hormozi--Shelby-Sapp--and-Noah-Kagan-All-Have-This-One-Things-in-Common--SPECIAL-EPISODE-w-Jay-Yang-e3qhhp5",
+      "artwork": "/unwrapped/assets/episode-9.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Jay Yang"
+      ],
       "guest": "Jay Yang",
       "insight_url": "https://theadsn.com/answers/interviews/305ebc9b309f7587/",
       "question": "What can a sample project prove in a cold pitch for a content role?"
@@ -177,7 +237,10 @@
       "date": "2026-10-01",
       "show": "The Rundown",
       "url": "/episodes/80e5cafe3cab61ee/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--America-gov--McDonalds-Ads-and-Data-Centers-in-Space-e3pnbej"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--America-gov--McDonalds-Ads-and-Data-Centers-in-Space-e3pnbej",
+      "video": "https://www.youtube.com/watch?v=Soxop4EGCO4",
+      "artwork": "/unwrapped/assets/episode-10.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "3616ca6d2ba63714",
@@ -186,6 +249,12 @@
       "show": "30 Minutes",
       "url": "/episodes/3616ca6d2ba63714/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-minutes-AI-Powered-Scams-Are-Exploding-and-No-Ones-Ready-ft--Rob-Leathern-e3pk1j2",
+      "video": "https://www.youtube.com/watch?v=BSOAcb2gXLk",
+      "artwork": "/unwrapped/assets/episode-11.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Rob Leathern"
+      ],
       "guest": "Rob Leathern",
       "insight_url": "https://theadsn.com/answers/interviews/3616ca6d2ba63714/",
       "question": "What should a public ad library reveal about suspicious ads?"
@@ -196,7 +265,10 @@
       "date": "2026-09-24",
       "show": "The Rundown",
       "url": "/episodes/ae9c94af27add5e5/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Meta--Shopify-and-Stripe-Build-the-New-Open-Web-e3pai6v"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Meta--Shopify-and-Stripe-Build-the-New-Open-Web-e3pai6v",
+      "video": "https://www.youtube.com/watch?v=oidFbmhzkTE",
+      "artwork": "/unwrapped/assets/episode-12.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "e5ccaba09a23651f",
@@ -205,6 +277,12 @@
       "show": "30 Minutes",
       "url": "/episodes/e5ccaba09a23651f/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-minutes-The-Millionaire-Meme-Maker-and-Humor-Arbitrage-ft--Jason-Levin-e3p5mhf",
+      "video": "https://www.youtube.com/watch?v=C4dwywzzgGk",
+      "artwork": "/unwrapped/assets/episode-13.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Jason Levin"
+      ],
       "guest": "Jason Levin",
       "insight_url": "https://theadsn.com/answers/interviews/e5ccaba09a23651f/",
       "question": "When can humor help a B2B advertiser stand out?"
@@ -216,6 +294,12 @@
       "show": "30 Minutes",
       "url": "/episodes/f12d08a1d736d248/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-minutes-How-450K-Dashcams-Are-Training-the-Future-of-Physical-AI-ft--Zach-Greenberger-e3o1pfs",
+      "video": "https://www.youtube.com/watch?v=ukvTcJUVgkU",
+      "artwork": "/unwrapped/assets/episode-14.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Zach Greenberger"
+      ],
       "guest": "Zach Greenberger",
       "insight_url": "https://theadsn.com/answers/interviews/f12d08a1d736d248/",
       "question": "Why does a dashcam network matter to physical AI?"
@@ -226,7 +310,10 @@
       "date": "2026-09-10",
       "show": "The Rundown",
       "url": "/episodes/08ab82cf9c6f1c6f/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Metas-Muse--Agent-Insurance--and-Buttox-Ads-not-a-joke-e3om8bk"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Metas-Muse--Agent-Insurance--and-Buttox-Ads-not-a-joke-e3om8bk",
+      "video": "https://www.youtube.com/watch?v=tmvcs21EYgg",
+      "artwork": "/unwrapped/assets/episode-15.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "659f705a8fe5463e",
@@ -235,6 +322,12 @@
       "show": "30 Minutes",
       "url": "/episodes/659f705a8fe5463e/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Ghost-Angels-and-Why-Every-Tech-Mafia-Has-a-Fund-ft--Max-Rivera-e3oho2n",
+      "video": "https://www.youtube.com/watch?v=iAFybMd-i1I",
+      "artwork": "/unwrapped/assets/episode-16.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Max Rivera"
+      ],
       "guest": "Max Rivera",
       "insight_url": "https://theadsn.com/answers/interviews/659f705a8fe5463e/",
       "question": "What can a small operator fund offer in a crowded round?"
@@ -246,6 +339,12 @@
       "show": "30 Minutes",
       "url": "/episodes/8bb2265790bf0885/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-minutes-How-AI-Can-Make-the-Economy-Better--Why-AI-Pessimists-Are-Wrong-ft--Eric-Seufert-e3o50bp",
+      "video": "https://www.youtube.com/watch?v=Ay6r68z3FzE",
+      "artwork": "/unwrapped/assets/episode-17.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Eric Seufert"
+      ],
       "guest": "Eric Seufert",
       "insight_url": "https://theadsn.com/answers/interviews/8bb2265790bf0885/",
       "question": "Who buys ads when AI makes production cheaper?"
@@ -256,7 +355,10 @@
       "date": "2026-08-27",
       "show": "The Rundown",
       "url": "/episodes/0421f44901224e62/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Humanoid-Robots--Live-Commerce--Anthropics-2T-Moment-e3o00e9"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Humanoid-Robots--Live-Commerce--Anthropics-2T-Moment-e3o00e9",
+      "video": "https://www.youtube.com/watch?v=Uc9Wupw4v_A",
+      "artwork": "/unwrapped/assets/episode-18.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "d62776ba3413546a",
@@ -264,7 +366,13 @@
       "date": "2026-08-21",
       "show": "30 Minutes",
       "url": "/episodes/d62776ba3413546a/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Peptides--GLP-1s-and-the-DIY-Health-Revolution-ft--Dr--Neil-Paulvin-e3nn91g"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Peptides--GLP-1s-and-the-DIY-Health-Revolution-ft--Dr--Neil-Paulvin-e3nn91g",
+      "video": "https://www.youtube.com/watch?v=nYRnq89xrZU",
+      "artwork": "/unwrapped/assets/episode-19.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Dr. Neil Paulvin"
+      ]
     },
     {
       "id": "5b6a1152788d6ac5",
@@ -272,7 +380,10 @@
       "date": "2026-08-18",
       "show": "The Rundown",
       "url": "/episodes/5b6a1152788d6ac5/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Agents-Wont-Kill-Ads--YouTube-Kills-the-View--Apples-API-e3nirfd"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Agents-Wont-Kill-Ads--YouTube-Kills-the-View--Apples-API-e3nirfd",
+      "video": "https://www.youtube.com/watch?v=dByQjPIzfAs",
+      "artwork": "/unwrapped/assets/episode-20.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "e55ec3db6495b716",
@@ -280,7 +391,10 @@
       "date": "2026-08-13",
       "show": "The Rundown",
       "url": "/episodes/e55ec3db6495b716/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--How-Creators-Took-Over-The-Open-Web-e3nb4co"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--How-Creators-Took-Over-The-Open-Web-e3nb4co",
+      "video": "https://www.youtube.com/watch?v=PUn1UGAeNrs",
+      "artwork": "/unwrapped/assets/episode-21.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "e419333523da92fc",
@@ -288,7 +402,13 @@
       "date": "2026-08-11",
       "show": "30 Minutes",
       "url": "/episodes/e419333523da92fc/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Self-Driving-Cars-Are-Here-And-What-It-Means-for-You-ft--Harry-Campbell-e3n845u"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Self-Driving-Cars-Are-Here-And-What-It-Means-for-You-ft--Harry-Campbell-e3n845u",
+      "video": "https://www.youtube.com/watch?v=MP5G3j1xvU4",
+      "artwork": "/unwrapped/assets/episode-22.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Harry Campbell"
+      ]
     },
     {
       "id": "7dd7c6eddf94de3a",
@@ -296,7 +416,10 @@
       "date": "2026-08-06",
       "show": "The Rundown",
       "url": "/episodes/7dd7c6eddf94de3a/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--AI-Slop-Backlash--BMW-the-Ad-Company---and-Arnold-Flexes-His-App-e3n31lj"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--AI-Slop-Backlash--BMW-the-Ad-Company---and-Arnold-Flexes-His-App-e3n31lj",
+      "video": "https://www.youtube.com/watch?v=KK3SiTIrFAA",
+      "artwork": "/unwrapped/assets/episode-23.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "d7cd71150ede98be",
@@ -305,6 +428,11 @@
       "show": "No Permission",
       "url": "/episodes/d7cd71150ede98be/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/No-Permission-Episode-1-Tackling-the-67-GenZ-Loneliness-Epidemic-ft--Carter-Munk-e3mvqnf",
+      "artwork": "/unwrapped/assets/episode-24.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Carter Munk"
+      ],
       "guest": "Carter Munk",
       "insight_url": "https://theadsn.com/answers/interviews/d7cd71150ede98be/",
       "question": "How can a social app tell whether coordinating plans is the real problem?"
@@ -315,7 +443,10 @@
       "date": "2026-07-29",
       "show": "The Rundown",
       "url": "/episodes/5db1a6e6c85f1233/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Women-Dominate-the-App-Economy--TikTok-Rivals-Amazon--Jersey-Mikes-8B-IPO-e3mm1t5"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-RUNDOWN--Women-Dominate-the-App-Economy--TikTok-Rivals-Amazon--Jersey-Mikes-8B-IPO-e3mm1t5",
+      "video": "https://www.youtube.com/watch?v=FXWBsOw9KGQ",
+      "artwork": "/unwrapped/assets/episode-25.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "ed3df08a9c58aa27",
@@ -324,6 +455,12 @@
       "show": "ADSN archive",
       "url": "/episodes/ed3df08a9c58aa27/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-No-One-Knows-Who-You-Are-And-How-to-Fix-It--Joe-Zappa--Sharp-Pen-Media-e3m4so2",
+      "video": "https://www.youtube.com/watch?v=QncdEwysfRM",
+      "artwork": "/unwrapped/assets/episode-26.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Joe Zappa"
+      ],
       "guest": "Joe Zappa",
       "insight_url": "https://theadsn.com/answers/interviews/ed3df08a9c58aa27/",
       "question": "What should a B2B executive keep doing when a comms team helps with their writing?"
@@ -334,7 +471,10 @@
       "date": "2026-07-08",
       "show": "ADSN archive",
       "url": "/episodes/b86170d53bd77dd8/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Ads-Rule-Everything-Were-All-Marketing--How-to-be-a-Real-Problem-Solver--and-Prediction-Market-Hedging-e3lq30a"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Ads-Rule-Everything-Were-All-Marketing--How-to-be-a-Real-Problem-Solver--and-Prediction-Market-Hedging-e3lq30a",
+      "video": "https://www.youtube.com/watch?v=9Ytvmxcz1oM",
+      "artwork": "/unwrapped/assets/episode-27.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "405a1eb76f211b13",
@@ -342,7 +482,10 @@
       "date": "2026-06-18",
       "show": "ADSN archive",
       "url": "/episodes/405a1eb76f211b13/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Most-Capital-Intensive-Week-in-Tech-SpaceX--Cursor--and-Agentic-Banking-e3kuooj"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Most-Capital-Intensive-Week-in-Tech-SpaceX--Cursor--and-Agentic-Banking-e3kuooj",
+      "video": "https://www.youtube.com/watch?v=CXoaIi5B4Nk",
+      "artwork": "/unwrapped/assets/episode-28.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "2594ad883eccf862",
@@ -350,7 +493,10 @@
       "date": "2026-06-11",
       "show": "ADSN archive",
       "url": "/episodes/2594ad883eccf862/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Alphabets-80B-Raise--the-App-Distribution-Crisis--and-Why-Substack-Is-a-Landlord-e3kkrje"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Alphabets-80B-Raise--the-App-Distribution-Crisis--and-Why-Substack-Is-a-Landlord-e3kkrje",
+      "video": "https://www.youtube.com/watch?v=4aKiAWr71Zs",
+      "artwork": "/unwrapped/assets/episode-29.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "5a7e586c7bee8e1f",
@@ -359,6 +505,12 @@
       "show": "ADSN archive",
       "url": "/episodes/5a7e586c7bee8e1f/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-B2B-Advertising-Is-Broken-and-How-Newsletters-are-the-Next-Frontier--ft--Adam-Ryan-e3kc035",
+      "video": "https://www.youtube.com/watch?v=fDBOT1EfX4Y",
+      "artwork": "/unwrapped/assets/episode-30.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Adam Ryan"
+      ],
       "guest": "Adam Ryan",
       "insight_url": "https://theadsn.com/answers/interviews/5a7e586c7bee8e1f/",
       "question": "How can a B2B newsletter prove it reached potential customers?"
@@ -369,7 +521,10 @@
       "date": "2026-05-30",
       "show": "ADSN archive",
       "url": "/episodes/589c0f61cfd2e574/",
-      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Chat-Apps-Are-the-New-Newsfeeds--AI-Isnt-Public-Opinion--and-Kuzma-Goes-Deep-e3k3fbe"
+      "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Chat-Apps-Are-the-New-Newsfeeds--AI-Isnt-Public-Opinion--and-Kuzma-Goes-Deep-e3k3fbe",
+      "video": "https://www.youtube.com/watch?v=Z_e6g3-4TqQ",
+      "artwork": "/unwrapped/assets/episode-31.webp",
+      "artwork_kind": "original"
     },
     {
       "id": "259d26c6f4133956",
@@ -378,6 +533,12 @@
       "show": "ADSN archive",
       "url": "/episodes/259d26c6f4133956/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-Marketing--Product--and-Measurement-are-Collapsing-ft--Brian-Quinn--AppsFlyer-e3k0ib1",
+      "video": "https://www.youtube.com/watch?v=2OgsQLYxXHA",
+      "artwork": "/unwrapped/assets/episode-32.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Brian Quinn"
+      ],
       "guest": "Brian Quinn",
       "insight_url": "https://theadsn.com/answers/interviews/259d26c6f4133956/",
       "question": "What changes when measurement starts controlling campaigns in real time?"
@@ -389,6 +550,9 @@
       "show": "ADSN archive",
       "url": "/episodes/620838bf60cb2cf6/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Zucks-Leaked-Audio-on-Training-AI--DraftKings-CEO-Goes-Off--Why-Your-Feed-Is-Fake-e3jors5",
+      "video": "https://www.youtube.com/watch?v=qRQEdlHO3Ho",
+      "artwork": "/unwrapped/assets/episode-33.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1HuBaZLApLOn64cVPTKejH/transcript.srt"
     },
     {
@@ -398,6 +562,9 @@
       "show": "ADSN archive",
       "url": "/episodes/b07fec0aec8115e0/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-Everyone-in-Ads-Is-Wrong-About-OpenAI--Shopify--and-Gen-Z-e3j9tb0",
+      "video": "https://www.youtube.com/watch?v=2xYnJN6ZicQ",
+      "artwork": "/unwrapped/assets/episode-34.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5FQYglspNxsgv98KuwUGZO/transcript.srt"
     },
     {
@@ -407,6 +574,9 @@
       "show": "ADSN archive",
       "url": "/episodes/0a99f903b7489af0/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/GameStop-Wants-to-Buy-eBay--Parker-Card-Dies-Overnight--Every-Platform-Goes-API-First--ADSN-Ep--18-e3j0vu5",
+      "video": "https://www.youtube.com/watch?v=_mdAUOaPFi0",
+      "artwork": "/unwrapped/assets/episode-35.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5IFIytgOBNXsmvBWYeI976/transcript.srt"
     },
     {
@@ -416,6 +586,9 @@
       "show": "ADSN archive",
       "url": "/episodes/4113d3b9aceeabcf/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Elons-60B-Lego-Set-and-How-PE-Firms-Are-Using-Claude-Code-to-Kill-Deals-e3ik940",
+      "video": "https://www.youtube.com/watch?v=O-cweL6zpXc",
+      "artwork": "/unwrapped/assets/episode-36.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3qj7II4Ap29SKE49CkmM1I/transcript.srt"
     },
     {
@@ -425,6 +598,9 @@
       "show": "ADSN archive",
       "url": "/episodes/ab98bab5d11ab99a/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Death-of-SaaS--OpenAIs-Ad-Problem--and-Tim-Cook-Steps-Down-e3i9dmv",
+      "video": "https://www.youtube.com/watch?v=bfX_M1buRn4",
+      "artwork": "/unwrapped/assets/episode-37.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6wycjcwQhxnm22VfQ14KrS/transcript.srt"
     },
     {
@@ -434,6 +610,12 @@
       "show": "ADSN archive",
       "url": "/episodes/a6bd7355b966afc6/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/She-Rebuilt-Her-Entire-Agency-with-AI-in-3-Weeks-ft--Julia-Knight-e3i143f",
+      "video": "https://www.youtube.com/watch?v=-oUjgGeGwJM",
+      "artwork": "/unwrapped/assets/episode-38.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Julia Knight"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/27K2WMkgJkpZ5qJeRoRhiT/transcript.srt"
     },
     {
@@ -443,6 +625,9 @@
       "show": "ADSN archive",
       "url": "/episodes/c30fefb5aa7074e9/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Masters-vs--AI--Meta-Muse-is-Everywhere--Why-Diplo-Thinks-You-Cant-Beat-AI-And-How-You-Can-Use-It-e3hu5ca",
+      "video": "https://www.youtube.com/watch?v=fjmfaQuypi0",
+      "artwork": "/unwrapped/assets/episode-39.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6bf0rwC2kukrov6hQtgBON/transcript.srt"
     },
     {
@@ -452,6 +637,9 @@
       "show": "ADSN archive",
       "url": "/episodes/28f789ed016ed549/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/OpenAIs-100M-Grab--Elon-Forces-Grok-on-Wall-Street--Ads-for-AI-Agents-e3hj61i",
+      "video": "https://www.youtube.com/watch?v=XDfS2sSIRUU",
+      "artwork": "/unwrapped/assets/episode-40.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3xti23R7vHNQpLdvzxTUmj/transcript.srt"
     },
     {
@@ -461,6 +649,9 @@
       "show": "ADSN archive",
       "url": "/episodes/1e808ff682d41d6e/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snapchats-8M-Turnaround-Plan-Can-This-6-Point-Strategy-Actually-Save-Snap-e3hblkk",
+      "video": "https://www.youtube.com/watch?v=2KPlWKiz54Y",
+      "artwork": "/unwrapped/assets/episode-41.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/2MTuHToYxGHcVumdE4RJud/transcript.srt"
     },
     {
@@ -470,6 +661,9 @@
       "show": "ADSN archive",
       "url": "/episodes/8f3a7188871dabed/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Token-Spend-Is-the-New-Salary--AI-Is-Choosing-Your-Stack-e3h8nc4",
+      "video": "https://www.youtube.com/watch?v=qiVFaMdHlE0",
+      "artwork": "/unwrapped/assets/episode-42.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5UIAl5TCnw7w6gChMihOEJ/transcript.srt"
     },
     {
@@ -479,6 +673,8 @@
       "show": "ADSN archive",
       "url": "/episodes/9e4e648a2692ac46/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Ads--AI--and-the-Internet-Meltdown-e3gu4d5",
+      "artwork": "/unwrapped/assets/episode-43.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0fCNzFtlZReOCJfrYxTTgR/transcript.srt"
     },
     {
@@ -488,6 +684,12 @@
       "show": "ADSN archive",
       "url": "/episodes/06f8d5564905e189/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-New-Marketing-Playbook-Thats-Leaving-Most-Brands-Behind-ft--Olivia-Kory--Haus-e3gpt0v",
+      "video": "https://www.youtube.com/watch?v=yN0cXIqTU3M",
+      "artwork": "/unwrapped/assets/episode-44.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Olivia Kory"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3DXjniZBwwx0kd5KDJt9UH/transcript.srt",
       "guest": "Olivia Kory",
       "insight_url": "https://theadsn.com/answers/interviews/06f8d5564905e189/",
@@ -500,6 +702,9 @@
       "show": "ADSN archive",
       "url": "/episodes/356f78c41e020749/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Travis-Kalanicks-Founder-Pump-up-Speech--and-Why-40-Is-Not-the-Deadline--Its-the-Starting-Line-e3gjpjt",
+      "video": "https://www.youtube.com/watch?v=CzmQ_B8zMdU",
+      "artwork": "/unwrapped/assets/episode-45.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/13WEnIhEIWeNq3KD7eWITC/transcript.srt"
     },
     {
@@ -509,6 +714,12 @@
       "show": "ADSN archive",
       "url": "/episodes/13a3ff905a88448f/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/How-this-founder-is-taking-Cheetos-head-on-w-AI-and-Grass-Fed-Beef-e3gbtbk",
+      "video": "https://www.youtube.com/watch?v=-hQf27PTo1E",
+      "artwork": "/unwrapped/assets/episode-46.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "George Zhou"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3zNWAmVN7kyUymZG4KD7U5/transcript.srt"
     },
     {
@@ -518,6 +729,9 @@
       "show": "ADSN archive",
       "url": "/episodes/dbbf80997d9ea290/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Metas-AI-crackdown-faces-advertiser-backlash--Visa-gives-cards-to-agents--and-a-new-definition-of-SaaS-e3g8tfc",
+      "video": "https://www.youtube.com/watch?v=iawUW0Iz4FE",
+      "artwork": "/unwrapped/assets/episode-47.webp",
+      "artwork_kind": "original",
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/182iBUM7HXsZN3gKtR6jIz/transcript.srt"
     },
     {
@@ -527,6 +741,12 @@
       "show": "ADSN archive",
       "url": "/episodes/ff426d66820ebfa6/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Block-Cuts-40--Data-Centers-vs-Offices--and-Bots-on-Bots-on-Bots--Ft--Bock-Exec-Dante-DiCicco-e3ftib6",
+      "video": "https://www.youtube.com/watch?v=-zrTuUVBo0w",
+      "artwork": "/unwrapped/assets/episode-48.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Dante DiCicco"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/71aJHIQ7PP6QenS4rhhdol/transcript.srt",
       "guest": "Dante DiCicco",
       "insight_url": "https://theadsn.com/answers/interviews/ff426d66820ebfa6/",
@@ -539,6 +759,12 @@
       "show": "ADSN archive",
       "url": "/episodes/d9b92e21e41b6c08/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/a16zs-Bryan-Kim-on-why-adtech-is-investable-again--plus-the-energy-space-race--AI-monetizing--and-web-4-0-e3fi5l1",
+      "video": "https://www.youtube.com/watch?v=N2jeztoUVC4",
+      "artwork": "/unwrapped/assets/episode-49.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Bryan Kim"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7mJGamapIVh8nezJMRXWGJ/transcript.srt"
     },
     {
@@ -548,6 +774,12 @@
       "show": "ADSN archive",
       "url": "/episodes/bc4e50e6c88a12cb/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Agent-Era-OpenAI-Scoops-OpenClaw--Manus-Meets-Ads-Manager--Ben-Putley-on-AI-Crypto-Convergence-e3f7shn",
+      "video": "https://www.youtube.com/watch?v=ScHVB3yTcYo",
+      "artwork": "/unwrapped/assets/episode-50.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Ben Putley"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6MQy0SI1jMdjOj51HGtFRc/transcript.srt"
     },
     {
@@ -557,6 +789,12 @@
       "show": "ADSN archive",
       "url": "/episodes/fef031869d0349df/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/From-Moltbook-to-Mars--ADSN-Heading-to-the-Olympics--Netflix-Meets-the-Senate-e3etn2r",
+      "video": "https://www.youtube.com/watch?v=7dUFVxcKzVg",
+      "artwork": "/unwrapped/assets/episode-51.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Steven Liss"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/356wXfkQsIasmVzryOAA4j/transcript.srt"
     },
     {
@@ -566,6 +804,12 @@
       "show": "ADSN archive",
       "url": "/episodes/5f60b08e31b0a088/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Sam-Khoury-on-B2B-Creator-Businesses--NetflixWB4EVA--the-1B-Digital-Twin--and-Meta-the-Energy-Company-e3ej8q7",
+      "video": "https://www.youtube.com/watch?v=Q8Rs3dj_wYc",
+      "artwork": "/unwrapped/assets/episode-52.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Sam Khoury"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1RmRiR1bMEz8cDz6MsmyP8/transcript.srt",
       "guest": "Sam Khoury",
       "insight_url": "https://theadsn.com/answers/interviews/5f60b08e31b0a088/",
@@ -578,6 +822,12 @@
       "show": "ADSN archive",
       "url": "/episodes/7ce4cd6446607cb4/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/AI-ad-wars-with-Eric-Seufert--Netflix-social-media-battle--and-OpenAIs-ecomm-money-grab-e3e89h0",
+      "video": "https://www.youtube.com/watch?v=fMRchwZ_BSQ",
+      "artwork": "/unwrapped/assets/episode-53.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Eric Seufert"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/17pf7xlAkA8lT3xb5kto0D/transcript.srt"
     },
     {
@@ -587,6 +837,12 @@
       "show": "ADSN archive",
       "url": "/episodes/aa178d0b01008cbf/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-is-back--Agentic-Commerce--Converging-Media--and-Mike-Khristo-on-going-from-idea-to-launch-with-AI-e3dti1s",
+      "video": "https://www.youtube.com/watch?v=iUKsrTVUdaA",
+      "artwork": "/unwrapped/assets/episode-54.webp",
+      "artwork_kind": "original",
+      "guests": [
+        "Mike Khristo"
+      ],
       "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1H1QhCdzQu3zOR4SskIurZ/transcript.srt"
     },
     {
