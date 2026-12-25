@@ -6,7 +6,7 @@
   const host=document.createElement('div');
   host.id='adsn-measurement';
   const root=host.attachShadow({mode:'open'});
-  const footer=document.querySelector('footer .wrap.head, footer:not(:has(.wrap.head)):not(dialog footer)');
+  const footer=document.querySelector('footer .wrap.head') || document.querySelector('footer:not(dialog footer)');
   (footer || document.body).append(host);
   root.innerHTML=`
     <style>
@@ -14,21 +14,22 @@
       [hidden]{display:none!important}
       button{cursor:pointer;font:inherit;color:inherit}
       #settings{border:none;background:none;text-decoration:underline;padding:10px 4px;font-size:13px}
-      :host([floating]) #settings{position:fixed;bottom:6px;left:6px;background:#fff9ee;color:#112544;padding:5px 9px;border-radius:6px;z-index:999}
-      section{position:fixed;z-index:2147483600;bottom:max(12px,env(safe-area-inset-bottom));right:12px;box-sizing:border-box;width:min(368px,calc(100vw - 24px));max-height:85dvh;overflow:auto;padding:16px 18px;background:#fff9ee;color:#112544;border:1px solid #112544;border-top:4px solid #bd1917;box-shadow:0 6px 32px #08182e22;text-align:left}
+      :host([standalone]){text-align:center;padding:8px}
+      dialog::backdrop{background:#08182e80}
+      dialog{margin:auto;box-sizing:border-box;width:min(368px,calc(100vw - 24px));max-height:85dvh;overflow:auto;padding:16px 18px;background:#fff9ee;color:#112544;border:1px solid #112544;border-top:4px solid #bd1917;box-shadow:0 6px 32px #08182e22;text-align:left}
       p{margin:0 0 12px}strong{font-size:16px;display:block;margin-bottom:4px}
       div{display:flex;gap:10px}
       div button{flex:1;border:1px solid #112544;background:transparent;min-height:42px;font-weight:700;border-radius:4px}
       div button:is(:hover,:focus-visible){color:white;background:#112544}
     </style>
-    <button id="settings" hidden type="button">Analytics settings</button>
-    <section hidden aria-label="Analytics cookies">
-      <strong>Help us improve ADSN?</strong>
-      <p>Can we use Google Analytics cookies to see where readers come from and what they read or watch? You can change your choice in Analytics settings.</p>
+    <button id="settings" aria-haspopup="dialog" type="button">Analytics settings</button>
+    <dialog aria-label="Analytics cookies">
+      <strong>Analytics cookies</strong><p id="status"></p>
+      <p>Google Analytics cookies help ADSN measure visits, referral sources and clicks. You can change your choice here anytime.</p>
       <div><button type="button" id="no">Decline</button><button type="button" id="yes">Allow</button></div>
-    </section>`;
-  if(!footer)host.setAttribute('floating','');
-  const panel=root.querySelector('section'),settings=root.querySelector('#settings');
+    <button type="button" id="close" style="border:none;background:none;text-decoration:underline;margin-top:10px;padding:6px">Close</button></dialog>`;
+  if(!footer)host.setAttribute('standalone','');
+  const panel=root.querySelector('dialog'),settings=root.querySelector('#settings');
   let enabled=false,started=false;
   function read(){
     try{
@@ -38,8 +39,7 @@
     return null;
   }
   function apply(choice){
-    panel.hidden=!!choice;
-    settings.hidden=!choice;
+    if(panel.open)panel.close();
     enabled=choice==='yes';
     if(enabled && !started){
       started=true;
@@ -58,7 +58,11 @@
     try{localStorage.setItem(key,JSON.stringify({choice,until:Date.now()+180*86400000}))}catch{}
     apply(choice);
   }
-  settings.onclick=()=>{panel.hidden=false;root.querySelector('#no').focus({preventScroll:true})};
+  settings.onclick=()=>{
+    root.querySelector('#status').textContent=enabled?'Analytics is on.':'Analytics is off.';
+    panel.showModal();
+  };
+  root.querySelector('#close').onclick=()=>panel.close();
   root.querySelector('#yes').onclick=()=>decide('yes');
   root.querySelector('#no').onclick=()=>decide('no');
   window.addEventListener('storage',e=>{if(e.key===key || e.key===null)apply(read())});
