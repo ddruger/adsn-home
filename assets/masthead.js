@@ -17,7 +17,7 @@
   }
   button.addEventListener('click',()=>toggle(!bar.classList.contains('open')));
   document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)});
-  document.addEventListener('focusin',e=>{if(!bar.contains(e.target))toggle(false)});
+  document.addEventListener('focusin',e=>{if(!bar.contains(e.target)&&e.target.matches(':focus-visible'))toggle(false)});
   document.addEventListener('keydown',e=>{
     if(e.key==='Escape' && bar.classList.contains('open')){toggle(false);button.focus()}
   });

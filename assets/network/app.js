@@ -51,7 +51,7 @@ function select(v,user=false){
  poster.querySelector('img').replaceWith(image(v));
  poster.querySelector('span').textContent='Play episode';
  tv.classList.remove("manual","error");if(ready){screenBox.classList.add("native");poster.hidden=true}screenBox.classList.remove('ready','blocked');
- if(ready)startTimer();else screenBox.classList.add("blocked");
+ if(ready)startTimer();else if(manualStart)screenBox.classList.add("blocked");
  $('#lineup').replaceChildren();
  for(const item of queue.filter(a=>a.id!==v.id)){
  const tile=document.createElement('button');tile.className='tile';tile.innerHTML='<figure><span class="smallplay"></span></figure><div class="show"></div><h3></h3>';tile.querySelector('figure').prepend(image(item,true));tile.querySelector('.show').textContent=title(item)[0];tile.querySelector('h3').textContent=title(item)[1];tile.onclick=()=>{engaged=true;select(item,true);if(!ready)handlePlay();tv.scrollIntoView()};$('#lineup').append(tile)}
@@ -63,6 +63,8 @@ function loadFeed(feed){
  queue=[...feed.videos,...Object.values(feed.shows||{}),...fallback.videos,...Object.values(fallback.shows)].filter(v=>v&&/^[\w-]{11}$/.test(v.id)&&v.title&&Number.isFinite(Date.parse(v.published))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)).filter(v=>!seen.has(v.id)&&seen.add(v.id));
  if(!current||queue[0].id!==current.id)select(queue[0])
 }
+const manualStart=matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
+const clipOpen=()=>!!document.querySelector('#clip-player[open]');
 loadFeed(fallback);
 fetch('/latest.json',{cache:'no-store'}).then(r=>r.json()).then(loadFeed).catch(()=>{});
 function unavailable(){poster.hidden=false;screenBox.classList.remove("native");
@@ -87,10 +89,16 @@ audio.onclick=()=>{
  player.mute();soundLabel(true)
 };
 window.onYouTubeIframeAPIReady=()=>{
- player=new YT.Player('player',{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',videoId:current.id,playerVars:{autoplay:1,mute:0,playsinline:1,controls:1,rel:0,origin:location.origin},events:{
- onReady:()=>{ready=true;tv.classList.add("initialized");tv.classList.remove("error");screenBox.classList.add("native");poster.hidden=true;player.unMute();if(player.getVideoData()?.video_id&&player.getVideoData().video_id!==current.id)player.loadVideoById(current.id);player.playVideo();soundLabel(false)},
+ player=new YT.Player('player',{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',videoId:current.id,playerVars:{autoplay:clipOpen()?0:1,mute:1,playsinline:1,controls:1,rel:0,origin:location.origin},events:{
+ onReady:()=>{ready=true;tv.classList.add("initialized");tv.classList.remove("error");screenBox.classList.add("native");poster.hidden=true;
+   if(engaged)player.unMute();else player.mute();
+   soundLabel(!engaged);
+   if(clipOpen()){player.cueVideoById(current.id);return}
+   if(player.getVideoData()?.video_id&&player.getVideoData().video_id!==current.id)player.loadVideoById(current.id);
+   player.playVideo()
+ },
  onStateChange:e=>{
- if(e.data===1){clearTimeout(timer);tv.classList.remove("manual");screenBox.classList.add("ready");screenBox.classList.remove('blocked');tv.classList.remove('error');screenBox.classList.add('native');poster.hidden=true;soundLabel(player.isMuted());$('.now b').textContent='Now playing'}
+ if(e.data===1){clearTimeout(timer);if(clipOpen()){player.pauseVideo();return}tv.classList.remove("manual");screenBox.classList.add("ready");screenBox.classList.remove('blocked');tv.classList.remove('error');screenBox.classList.add('native');poster.hidden=true;soundLabel(player.isMuted());$('.now b').textContent='Now playing'}
  if(e.data===2){$('.now b').textContent='Paused'}
  if(e.data===0){engaged=true;select(queue[(queue.indexOf(current)+1)%queue.length])}
  },
@@ -101,6 +109,10 @@ function loadPlayer(){
 let api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';api.onerror=unavailable;document.head.append(api);
 setTimeout(()=>{if(!ready)unavailable()},10000);
 }
+// Start muted after the first paint, leaving the native player controls if autoplay is blocked.
+if(!manualStart)requestAnimationFrame(()=>requestAnimationFrame(()=>{
+ if(!loading){loading=true;loadPlayer()}
+}));
 const daily=$('.daily'),items=Array.from(daily.querySelectorAll('.story')),reader=document.createElement('section');
 reader.className='reader';daily.insertBefore(reader,$('.invite'));
 function attach(issue){
