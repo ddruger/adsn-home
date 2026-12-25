@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/archive-episodes.py', 'scripts/research.py', 'scripts/insights.json', '.github/workflows/research.yml', 'answers/earnings/data.json']
+    paths: ['scripts/passages.py', 'scripts/archive-episodes.py', 'scripts/research.py', 'scripts/insights.json', '.github/workflows/research.yml', 'answers/earnings/data.json']
 permissions:
   contents: write
 concurrency:
@@ -19,9 +19,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Collect ADSN episode evidence
         run: python3 scripts/archive-episodes.py
+      - run: python3 scripts/passages.py
       - name: Save episode archive
         run: |
-          git add answers/interviews/episodes.json
+          git add answers/interviews/episodes.json answers/interviews/passages.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
