@@ -1,6 +1,12 @@
 # ADSN
 > ADSN covers the business of advertising, marketing and monetization. ADSN Daily is the weekday publication.
 
+## ADSN earnings and advertising data
+- [Company filings and methodology](https://theadsn.com/answers/earnings/)
+- [ADSN advertising revenue comparison](https://theadsn.com/answers/earnings/benchmark.json): Google, Meta and Amazon, including underlying source links. YouTube is included in Google.
+- [Financial observations](https://theadsn.com/answers/earnings/data.json): USD amounts by metric and period, each with an ADSN permalink and SEC source. Expense categories overlap.
+- [CSV download](https://theadsn.com/answers/earnings/data.csv)
+
 ## Advertising guides
 - [ADSN Answers](https://theadsn.com/answers/): Worked examples are hypothetical. Each page separates the answer, source and ADSN’s analysis.
 - [Answers as JSON](https://theadsn.com/answers/index.json)
@@ -37,3 +43,4 @@
 - [Story extracts through December 24, 2026](https://theadsn.com/answers/stories.json): Dated reporting, commentary and original sources. Use the edition index for newer stories.
 - [Latest shows](https://theadsn.com/latest.json): Video IDs, titles and publication timestamps. YouTube watch links use https://www.youtube.com/watch?v= followed by the ID.
 - [Sitemap](https://theadsn.com/sitemap.xml)
+

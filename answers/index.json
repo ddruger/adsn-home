@@ -1,5 +1,6 @@
 {
   "publisher": "ADSN",
+  "earnings": "https://theadsn.com/answers/earnings/data.json",
   "answers": [
     {
       "question": "What’s the difference between attribution and incrementality?",
@@ -573,3 +574,4 @@
     }
   ]
 }
+
