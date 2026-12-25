@@ -23,7 +23,7 @@ jobs:
             src="$1"
             dst="assets/clips/$2.mp4"
             ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name,bit_rate,duration -of compact "$src"
-            ffmpeg -loglevel error -y -i "$src" -map 0:v:0 -map 0:a:0 -vf "scale=$3:-2:flags=lanczos" -c:v libx264 -pix_fmt yuv420p -preset slow -crf 23 -maxrate 1050k -bufsize 1400k -g 48 -movflags +faststart -c:a copy "$dst"
+            ffmpeg -loglevel error -y -i "$src" -map 0:v:0 -map 0:a:0 -vf "scale=$3:-2:flags=lanczos" -c:v libx264 -pix_fmt yuv420p -preset slow -crf 25 -maxrate "$4" -bufsize "$5" -g 60 -movflags +faststart -c:a copy "$dst"
             ffmpeg -v error -xerror -i "$dst" -f null -
             python3 - "$src" "$dst" <<'PY'
           import subprocess,sys,pathlib
@@ -32,12 +32,13 @@ jobs:
           a,b=sys.argv[1:]
           assert abs(duration(a)-duration(b)) < .2
           data=pathlib.Path(b).read_bytes()
+          assert len(data)<pathlib.Path(a).stat().st_size
           assert 0 < data.find(b'moov') < data.find(b'mdat')
           print(a,pathlib.Path(a).stat().st_size,b,len(data))
           PY
           }
-          encode adsys/opening.mp4 opening 540
-          encode unwrapped/assets/druger-theme.mp4 theme 840
+          encode adsys/opening.mp4 opening 540 780k 960k
+          encode unwrapped/assets/druger-theme.mp4 theme 784 575k 720k
           git add assets/clips/opening.mp4 assets/clips/theme.mp4
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
