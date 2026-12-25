@@ -104,7 +104,7 @@
   });
   const openFromHash = () => {
     const link = document.querySelector('nav [data-adsn="daily"]');
-    if (link && location.hash === '#newsletter' && !dialog.open) openSignup(link);
+    if (link && ['#newsletter','#subscribe'].includes(location.hash) && !dialog.open) openSignup(link);
   };
   window.addEventListener('hashchange',openFromHash);
   document.addEventListener('DOMContentLoaded',openFromHash);

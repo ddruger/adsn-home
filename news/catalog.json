@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "articles": [
+    {
+      "title": "Airbnb hires Per Sandell as VP of Product",
+      "category": "People · ADSN exclusive",
+      "url": "/news/per-sandell-airbnb/",
+      "source": "https://www.linkedin.com/posts/theadsn_an-adsn-exclusive-airbnb-is-entering-activity-7528492920316874752-aaMd",
+      "image": "/assets/network/11.webp",
+      "summary": "ADSN reported that former Snap and Spotify executive Per Sandell joined Airbnb as VP of Product."
+    },
+    {
+      "title": "Samuel Bevan joins OpenAI to lead scaled ad solutions",
+      "category": "People · ADSN breaking news",
+      "url": "/news/samuel-bevan-openai/",
+      "source": "https://www.linkedin.com/posts/theadsn_breaking-news-adsn-can-confirm-that-samuel-activity-7525974817636999168-gN0j",
+      "image": "/assets/network/25.webp",
+      "summary": "ADSN reported that Samuel Bevan joined OpenAI to lead its scaled ad solutions after roles at Spotify and Snap."
+    },
+    {
+      "title": "Peter Sellis takes the top product job at X",
+      "category": "People · ADSN exclusive",
+      "url": "/news/peter-sellis-x/",
+      "source": "https://www.linkedin.com/posts/theadsn_boom-an-adsn-exclusive-elon-musk-has-activity-7520575717923958784-5yrS",
+      "image": "/assets/network/46.webp",
+      "summary": "ADSN reported that Peter Sellis was selected to lead product at X."
+    },
+    {
+      "title": "Kevel raises $52 million to expand its retail media business",
+      "category": "Funding · ADSN breaking news",
+      "url": "/news/kevel-52m-retail-media/",
+      "source": "https://www.linkedin.com/posts/theadsn_breaking-kevel-just-raised-52-million-to-activity-7518723951955492865-w7eb",
+      "image": "/assets/network/55.webp",
+      "summary": "ADSN reported that Kevel raised $52 million to expand its retail media technology business."
+    }
+  ]
+}

@@ -80,7 +80,7 @@
   });
   const openFromHash = () => {
     const link = document.querySelector('a[href="#newsletter"]');
-    if (link && location.hash === '#newsletter' && !dialog.open) openSignup(link);
+    if (link && ['#newsletter','#subscribe'].includes(location.hash) && !dialog.open) openSignup(link);
   };
   window.addEventListener('hashchange',openFromHash);
   openFromHash();
