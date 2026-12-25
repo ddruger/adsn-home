@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "Stella got a yes from the hardest person in Paris to impress.",
+    "dek": "Getting someone in a beer commercial to say they like the beer is easy. Getting Sylvie from Emily in Paris to like anything is a pretty good plot.",
+    "stories": [
+      {
+        "title": "Stella got a yes from the hardest person in Paris to impress.",
+        "html": "<p>Getting someone in a beer commercial to say they like the beer is easy. Getting Sylvie from <i>Emily in Paris</i> to like anything is a pretty good plot.</p><p>Netflix and Stella Artois made two short films for the show’s final season. In one, Sylvie works her way through a gallery opening, passing judgment on everything until she tries the beer. In the other, Luc and Julien agree to wear ugly Christmas sweaters to get a Stella.</p><p>The five-country campaign features alcohol-free Stella Artois 0.0% and gluten-free Pure Gold. GUT New York made the spots with Netflix’s Brand Creative Studio.</p><p><strong>ADSN’s take</strong> &nbsp;A celebrity can tell you a beer tastes good. Sylvie can raise an eyebrow and make you wonder how the beer pulled it off. The show spent six seasons teaching us what that eyebrow means. Now it can put it on a rate card.</p><div class=\"sources\"><a href=\"https://about.netflix.com/en/news/netflix-stella-artois-emily-in-paris-partnership\">Netflix’s campaign announcement</a></div>"
+      },
+      {
+        "title": "Google wrote the ad above your ad.",
+        "html": "<p>Search Engine Roundtable reproduced a Google AI Overviews test for the query “SEO services.” Inside the sponsored section, Google introduced the category, wrote a short description of each advertiser and linked to each one. Then came the actual ads.</p><p>Search Engine Land reports that Google hasn’t confirmed a wider rollout or whether advertisers will have controls for those summaries.</p><p><strong>ADSN’s take</strong> &nbsp;Imagine spending six weeks getting legal to approve “free shipping on orders over $75.” We’d really like to see what happens to the minimum order when somebody else writes the short version.</p><div class=\"sources\"><a href=\"https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html\">Search Engine Roundtable’s screenshots</a> · <a href=\"https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993\">Search Engine Land</a></div>"
+      },
+      {
+        "title": "Meta AI barely cited anyone in one internal test.",
+        "html": "<p>PPC Land reported Thursday on a court filing from Entrepreneur Media. In one internal test cited by the publisher, just 0.24% of Meta AI responses included an outside citation. That’s one historical test described by a party to a lawsuit. It doesn’t measure how often Meta AI cites publishers today or how many people click.</p><p><strong>ADSN’s take</strong> &nbsp;Ask an assistant which running shoes to buy. It reads a review, recommends a pair and sends you straight to the store. The retailer gets a customer. The reviewer gets zero visits. We’d want a licensing deal before we built a business around the thank-you note.</p><div class=\"sources\"><a href=\"https://storage.courtlistener.com/recap/gov.uscourts.cand.459310/gov.uscourts.cand.459310.232.0.pdf#page=28\">Entrepreneur Media filing, p. 28</a> · <a href=\"https://ppc.land/meta-needs-websites-alive-it-would-rather-keep-the-visitors/\">PPC Land</a> · <a href=\"https://x.com/jason_kint/status/2135831331200458926\">Jason Kint on X via PPC Land</a></div>"
+      },
+      {
+        "title": "Santa handles hardware. Nintendo handles recurring revenue.",
+        "html": "<p>Nintendo’s Mario Kart World tournament starts December 26. Switch 2 owners need the game and a Nintendo Switch Online membership to race. Eligible players can use a seven-day trial, which rolls into a paid monthly membership unless canceled.</p><p>The tournament ends December 27. Eligible racers can come back around January 5 to claim 50 Platinum Points.</p><p><strong>ADSN’s take</strong> &nbsp;We love the calendar here. Give someone a console on Friday. Give them a reason to try the subscription on Saturday. Give them a reason to come back after the trial ends. Somebody in growth had a very good Christmas.</p><div class=\"sources\"><a href=\"https://www.nintendo.com/us/whatsnew/race-to-the-end-of-the-year-in-the-mario-kart-world-open-dec-2026-tournament/\">Nintendo’s tournament details</a> · <a href=\"https://ppc.land/nintendos-mario-kart-holiday-race-pays-50-points-and-not-a-cent-in-cash/\">PPC Land’s coverage</a></div>"
+      }
+    ],
+    "url": "/daily/2026-12-25/"
+  },
+  {
     "date": "2026-12-24",
     "title": "Did AI sell one extra cup of tea?",
     "dek": "Walk into a tea shop in Hong Kong, scan a QR code and tell an AI assistant on WhatsApp you want something light. It recommends a drink, takes your order and, with your permission, pays with your Visa card. You pick up the tea at the counter.",
