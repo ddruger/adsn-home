@@ -1,0 +1,35 @@
+{
+  "publisher": "ADSN",
+  "question": "Can average frequency hide wasted impressions?",
+  "answer": "Reach counts distinct people exposed over a period. Average frequency divides person-level impressions by people reached. An average of three can describe very different viewing patterns.",
+  "url": "https://theadsn.com/answers/reach-frequency/",
+  "published": "2026-12-24",
+  "example": "Two campaigns reach 100,000 people with 300,000 person-level impressions each. In one, everyone sees three ads. In the other, 90,000 people see one and 10,000 see 21. That last 10% gets 70% of the impressions.",
+  "caveat": "Ask for the distribution and the number of people reached at least twice. For connected TV, check whether the report counts households, devices or modeled viewers. A single TV playback can reach multiple people. High frequency alone does not prove waste.",
+  "adsn_take": "We’d ask what the 21st impression did for the business. The answer might be a sale. It might be a customer looking for the mute button.",
+  "source": {
+    "name": "Google Ads Help · Reach and frequency",
+    "url": "https://support.google.com/google-ads/answer/2472714?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Reach and frequency",
+      "url": "https://support.google.com/google-ads/answer/2472714?hl=en"
+    }
+  ],
+  "formula": "Average frequency = person-level impressions ÷ unique people reached",
+  "example_title": "Same reach, same average, different audience",
+  "topic": "Media buying",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/viewable-cpm/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Can average frequency hide wasted impressions?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/reach-frequency/",
+    "answer": "https://theadsn.com/answers/reach-frequency/#answer",
+    "sources": "https://theadsn.com/answers/reach-frequency/#sources",
+    "analysis": "https://theadsn.com/answers/reach-frequency/#analysis"
+  },
+  "json": "https://theadsn.com/answers/reach-frequency/answer.json"
+}

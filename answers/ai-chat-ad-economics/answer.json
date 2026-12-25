@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "Can ads pay for a free AI chatbot?",
+  "answer": "Advertising covers variable costs when net ad revenue per conversation meets or exceeds the average variable cost of serving one. Include conversations with no ads when calculating both averages.",
+  "url": "https://theadsn.com/answers/ai-chat-ad-economics/",
+  "published": "2026-12-24",
+  "topic": "From ADSN",
+  "source": {
+    "name": "30 Minutes · Andrea Tortella, Thrad · 2026-12-14",
+    "url": "https://podcasts.apple.com/us/podcast/30-minutes-95-of-people-dont-pay-for-ai-andrea/id1685124657?i=1000807507998"
+  },
+  "sources": [
+    {
+      "name": "30 Minutes · Andrea Tortella, Thrad · 2026-12-14",
+      "url": "https://podcasts.apple.com/us/podcast/30-minutes-95-of-people-dont-pay-for-ai-andrea/id1685124657?i=1000807507998"
+    }
+  ],
+  "caveat": "Use revenue after fees. Count retries and tool calls in serving costs. Covering these costs leaves fixed costs unpaid. Check whether ad exposure changes retention or paid upgrades before scaling.",
+  "adsn_take": "Our first question for an AI publisher selling ads would be how many conversations they refuse to monetize. That number changes the whole model.",
+  "related_guide": "https://theadsn.com/answers/break-even-roas/",
+  "interview_summary": "Thrad co-founder Andrea Tortella explained why growing a free AI product can raise the bill even when nobody subscribes. The more questions people ask, the more inference the publisher has to pay for. Thrad sponsored this episode.",
+  "episode_date": "2026-12-14",
+  "guest": "Andrea Tortella, Thrad",
+  "example": "Suppose 100,000 conversations cost $600 to serve. Half qualify for one ad and 60% of those opportunities sell. That leaves 30,000 paid impressions. The publisher needs a net $20 CPM to cover $600. At $12 net CPM it earns $360 and is $240 short.",
+  "example_type": "hypothetical",
+  "example_title": "What CPM would pay the bill?",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Can ads pay for a free AI chatbot?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/ai-chat-ad-economics/",
+    "answer": "https://theadsn.com/answers/ai-chat-ad-economics/#answer",
+    "sources": "https://theadsn.com/answers/ai-chat-ad-economics/#sources",
+    "analysis": "https://theadsn.com/answers/ai-chat-ad-economics/#analysis"
+  },
+  "json": "https://theadsn.com/answers/ai-chat-ad-economics/answer.json"
+}

@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "What ROAS do you need to break even?",
+  "answer": "Break-even return on ad spend equals 1 divided by your contribution margin before advertising, expressed as a decimal. Use incremental net sales if you want to know whether the ads paid for themselves.",
+  "url": "https://theadsn.com/answers/break-even-roas/",
+  "published": "2026-12-24",
+  "example": "A $100 order costs $50 in product, $12 in fulfillment and $8 in other variable costs. That leaves $30 for ads, a 30% margin. Spend $1,000 to generate $3,000 in extra sales and you earn $900 before ads. You’re $100 short. You need about $3,333 in extra sales, or 3.33x, to break even.",
+  "caveat": "Use the margin on the items the campaign sells. A discount changes both the revenue and the margin. If repeat orders are part of the case, name the payback period and include the costs of serving those orders.",
+  "adsn_take": "We’d put the break-even number next to the ROAS number in every dashboard. Watch how many green arrows change color.",
+  "source": {
+    "name": "Google Ads Help · Target ROAS bidding",
+    "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Target ROAS bidding",
+      "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+    },
+    {
+      "name": "Google Ads Help · Conversion Lift",
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+    }
+  ],
+  "formula": "Break-even ROAS = 1 ÷ pre-ad contribution margin",
+  "example_title": "How 3x can lose money",
+  "topic": "Campaign economics",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/incremental-roas/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "What ROAS do you need to break even?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/break-even-roas/",
+    "answer": "https://theadsn.com/answers/break-even-roas/#answer",
+    "sources": "https://theadsn.com/answers/break-even-roas/#sources",
+    "analysis": "https://theadsn.com/answers/break-even-roas/#analysis"
+  },
+  "json": "https://theadsn.com/answers/break-even-roas/answer.json"
+}

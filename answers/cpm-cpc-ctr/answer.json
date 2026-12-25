@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "How do CPM and click-through rate determine CPC?",
+  "answer": "CPM is the cost of 1,000 impressions. Click-through rate (CTR) is clicks divided by impressions. Average cost per click (CPC) is spend divided by clicks. With matching inputs, any two of these metrics determine the third when clicks and impressions are positive.",
+  "url": "https://theadsn.com/answers/cpm-cpc-ctr/",
+  "published": "2026-12-24",
+  "example": "One placement costs $12 per thousand impressions and earns a 0.6% CTR. That’s six clicks per thousand, or $2 each. A $20 placement with a 2% CTR delivers 20 clicks per thousand, or $1 each. The higher CPM bought cheaper clicks.",
+  "caveat": "Use the same click definition in both reports. If the first placement converts 10% of clicks and the second converts 2%, their costs per purchase are $20 and $50. The ranking flips again.",
+  "adsn_take": "We’d like to congratulate both media buyers on winning the same spreadsheet.",
+  "source": {
+    "name": "Google Ads Help · Average cost per click",
+    "url": "https://support.google.com/google-ads/answer/14074?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Average cost per click",
+      "url": "https://support.google.com/google-ads/answer/14074?hl=en"
+    },
+    {
+      "name": "Google Ads Help · Click-through rate",
+      "url": "https://support.google.com/google-ads/answer/2615875?hl=en"
+    }
+  ],
+  "formula": "CPC = CPM ÷ (1,000 × CTR as a decimal)",
+  "example_title": "When the expensive impression wins",
+  "topic": "Media buying",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/cpa-vs-cac/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "How do CPM and click-through rate determine CPC?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/cpm-cpc-ctr/",
+    "answer": "https://theadsn.com/answers/cpm-cpc-ctr/#answer",
+    "sources": "https://theadsn.com/answers/cpm-cpc-ctr/#sources",
+    "analysis": "https://theadsn.com/answers/cpm-cpc-ctr/#analysis"
+  },
+  "json": "https://theadsn.com/answers/cpm-cpc-ctr/answer.json"
+}

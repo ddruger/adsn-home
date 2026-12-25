@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "Why did sales go up when the attribution window changed?",
+  "answer": "A conversion window sets how long after an eligible interaction a sale can receive ad credit. A longer window can include more purchases from the same order history without changing a single checkout.",
+  "url": "https://theadsn.com/answers/conversion-window/",
+  "published": "2026-12-24",
+  "example": "Take 100 purchases after eligible clicks. Sixty happened within seven days, 25 more by day 30 and 15 later. With one eligible click per order and no other attribution changes, a seven-day rule counts 60. A 30-day rule counts 85. That’s 42% more credited sales.",
+  "caveat": "Use a fully observed cohort. Yesterday’s clicks haven’t had 30 days to convert. Separate click and view rules, and check whether the report groups sales by interaction date or purchase date.",
+  "adsn_take": "We’d love a business where changing a dropdown sold 25 more pairs of shoes.",
+  "source": {
+    "name": "Google Ads Help · Conversion windows",
+    "url": "https://support.google.com/google-ads/answer/3123169?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Conversion windows",
+      "url": "https://support.google.com/google-ads/answer/3123169?hl=en"
+    },
+    {
+      "name": "Google Ads Help · Conversion Lift",
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+    }
+  ],
+  "formula": "Compare the same clicks over the same observation period.",
+  "example_title": "Seven days versus thirty",
+  "topic": "Measurement and credit",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/view-through-conversions/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Why did sales go up when the attribution window changed?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/conversion-window/",
+    "answer": "https://theadsn.com/answers/conversion-window/#answer",
+    "sources": "https://theadsn.com/answers/conversion-window/#sources",
+    "analysis": "https://theadsn.com/answers/conversion-window/#analysis"
+  },
+  "json": "https://theadsn.com/answers/conversion-window/answer.json"
+}

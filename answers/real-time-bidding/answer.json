@@ -1,0 +1,35 @@
+{
+  "publisher": "ADSN",
+  "question": "How does real-time bidding work in advertising?",
+  "answer": "Real-time bidding (RTB) lets buyers bid on an individual ad opportunity as it becomes available. OpenRTB is a standard for exchanging requests and bids. The auction rules determine what a winning buyer pays.",
+  "url": "https://theadsn.com/answers/real-time-bidding/",
+  "published": "2026-12-24",
+  "example": "A publisher offers one display impression with a $5 CPM floor. Two eligible buyers bid $8 and $12 CPM. In a simple first-price auction, the $12 bid wins. If the impression is billable, that’s 1.2 cents before fees. A million identical wins would cost $12,000.",
+  "caveat": "Check the floor, auction type, creative eligibility and billing event. A winning bid, an ad that renders and an impression that meets a viewability threshold are separate events.",
+  "adsn_take": "We’d rather reconcile a thousand wins with the invoice than spend another meeting talking about the speed of the auction.",
+  "source": {
+    "name": "IAB Tech Lab · OpenRTB",
+    "url": "https://iabtechlab.com/standards/openrtb/"
+  },
+  "sources": [
+    {
+      "name": "IAB Tech Lab · OpenRTB",
+      "url": "https://iabtechlab.com/standards/openrtb/"
+    }
+  ],
+  "formula": "A $12 CPM bid values one impression at $0.012.",
+  "example_title": "A very small auction",
+  "topic": "Media buying",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/ads-txt-sellers-json/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "How does real-time bidding work in advertising?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/real-time-bidding/",
+    "answer": "https://theadsn.com/answers/real-time-bidding/#answer",
+    "sources": "https://theadsn.com/answers/real-time-bidding/#sources",
+    "analysis": "https://theadsn.com/answers/real-time-bidding/#analysis"
+  },
+  "json": "https://theadsn.com/answers/real-time-bidding/answer.json"
+}

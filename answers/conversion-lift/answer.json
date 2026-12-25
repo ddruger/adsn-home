@@ -1,0 +1,35 @@
+{
+  "publisher": "ADSN",
+  "question": "Is a 20% lift the same as 20 percentage points?",
+  "answer": "Relative conversion lift divides the difference between treatment and control conversion rates by the control rate. Absolute lift subtracts the control rate from the treatment rate. A move from 5% to 6% is a 20% relative lift and a one percentage point gain.",
+  "url": "https://theadsn.com/answers/conversion-lift/",
+  "published": "2026-12-24",
+  "example": "In a randomized test, 4,800 of 80,000 people assigned to the ad group buy. In the holdout, 1,000 of 20,000 buy. At the holdout rate, you’d expect 4,000 buyers in the larger group. The estimated gain is 800 buyers, well below the raw difference of 3,800.",
+  "caveat": "Count everyone assigned to each group, including people who never saw an impression. Check the confidence interval. If the control rate is zero, relative lift is undefined. Report the absolute difference.",
+  "adsn_take": "We like percentages. We like knowing what 800 customers are worth even more.",
+  "source": {
+    "name": "Google Ads Help · Conversion Lift",
+    "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Conversion Lift",
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+    }
+  ],
+  "formula": "Relative lift = (test rate − control rate) ÷ control rate",
+  "example_title": "What happens with a smaller holdout?",
+  "topic": "Measurement and credit",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/attribution-vs-incrementality/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Is a 20% lift the same as 20 percentage points?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/conversion-lift/",
+    "answer": "https://theadsn.com/answers/conversion-lift/#answer",
+    "sources": "https://theadsn.com/answers/conversion-lift/#sources",
+    "analysis": "https://theadsn.com/answers/conversion-lift/#analysis"
+  },
+  "json": "https://theadsn.com/answers/conversion-lift/answer.json"
+}

@@ -16,7 +16,27 @@
       },
       "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1",
       "topic": "Measurement and credit",
-      "example_type": "hypothetical"
+      "example_type": "hypothetical",
+      "sources": [
+        {
+          "name": "Google Ads Help • About Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        },
+        {
+          "name": "ADSN Daily · Related reporting",
+          "url": "https://theadsn.com/daily/2026-12-24/#story-1"
+        }
+      ],
+      "citation": {
+        "publisher": "ADSN",
+        "title": "What’s the difference between attribution and incrementality?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/attribution-vs-incrementality/",
+        "answer": "https://theadsn.com/answers/attribution-vs-incrementality/#answer",
+        "sources": "https://theadsn.com/answers/attribution-vs-incrementality/#sources",
+        "analysis": "https://theadsn.com/answers/attribution-vs-incrementality/#analysis"
+      },
+      "json": "https://theadsn.com/answers/attribution-vs-incrementality/answer.json"
     },
     {
       "question": "Can an ad get credit for a sale without a click?",
@@ -32,7 +52,27 @@
       },
       "related_reporting": "https://theadsn.com/daily/2026-12-23/#story-1",
       "topic": "Measurement and credit",
-      "example_type": "hypothetical"
+      "example_type": "hypothetical",
+      "sources": [
+        {
+          "name": "Google Ads Help • View-through conversion window",
+          "url": "https://support.google.com/google-ads/answer/7320922?hl=en"
+        },
+        {
+          "name": "ADSN Daily · Related reporting",
+          "url": "https://theadsn.com/daily/2026-12-23/#story-1"
+        }
+      ],
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Can an ad get credit for a sale without a click?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/view-through-conversions/",
+        "answer": "https://theadsn.com/answers/view-through-conversions/#answer",
+        "sources": "https://theadsn.com/answers/view-through-conversions/#sources",
+        "analysis": "https://theadsn.com/answers/view-through-conversions/#analysis"
+      },
+      "json": "https://theadsn.com/answers/view-through-conversions/answer.json"
     },
     {
       "question": "How does offsite retail media work?",
@@ -48,7 +88,27 @@
       },
       "related_reporting": "https://theadsn.com/daily/2026-12-22/#story-3",
       "topic": "Media buying",
-      "example_type": "hypothetical"
+      "example_type": "hypothetical",
+      "sources": [
+        {
+          "name": "IAB and MRC • Retail Media Measurement Guidelines",
+          "url": "https://www.iab.com/wp-content/uploads/2024/01/IAB_Retail_Media_Measurement_Guidelines_January2024.pdf"
+        },
+        {
+          "name": "ADSN Daily · Related reporting",
+          "url": "https://theadsn.com/daily/2026-12-22/#story-3"
+        }
+      ],
+      "citation": {
+        "publisher": "ADSN",
+        "title": "How does offsite retail media work?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/offsite-retail-media/",
+        "answer": "https://theadsn.com/answers/offsite-retail-media/#answer",
+        "sources": "https://theadsn.com/answers/offsite-retail-media/#sources",
+        "analysis": "https://theadsn.com/answers/offsite-retail-media/#analysis"
+      },
+      "json": "https://theadsn.com/answers/offsite-retail-media/answer.json"
     },
     {
       "question": "How do you calculate incremental ROAS?",
@@ -64,7 +124,27 @@
       },
       "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1",
       "topic": "Campaign economics",
-      "example_type": "hypothetical"
+      "example_type": "hypothetical",
+      "sources": [
+        {
+          "name": "Google Ads Help • About Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        },
+        {
+          "name": "ADSN Daily · Related reporting",
+          "url": "https://theadsn.com/daily/2026-12-24/#story-1"
+        }
+      ],
+      "citation": {
+        "publisher": "ADSN",
+        "title": "How do you calculate incremental ROAS?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/incremental-roas/",
+        "answer": "https://theadsn.com/answers/incremental-roas/#answer",
+        "sources": "https://theadsn.com/answers/incremental-roas/#sources",
+        "analysis": "https://theadsn.com/answers/incremental-roas/#analysis"
+      },
+      "json": "https://theadsn.com/answers/incremental-roas/answer.json"
     },
     {
       "question": "What ROAS do you need to break even?",
@@ -92,7 +172,17 @@
       "example_title": "How 3x can lose money",
       "topic": "Campaign economics",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/incremental-roas/"
+      "related_guide": "https://theadsn.com/answers/incremental-roas/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "What ROAS do you need to break even?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/break-even-roas/",
+        "answer": "https://theadsn.com/answers/break-even-roas/#answer",
+        "sources": "https://theadsn.com/answers/break-even-roas/#sources",
+        "analysis": "https://theadsn.com/answers/break-even-roas/#analysis"
+      },
+      "json": "https://theadsn.com/answers/break-even-roas/answer.json"
     },
     {
       "question": "Should you spend more if your average ROAS is strong?",
@@ -120,7 +210,17 @@
       "example_title": "The last $2,000",
       "topic": "Campaign economics",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/break-even-roas/"
+      "related_guide": "https://theadsn.com/answers/break-even-roas/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Should you spend more if your average ROAS is strong?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/marginal-roas/",
+        "answer": "https://theadsn.com/answers/marginal-roas/#answer",
+        "sources": "https://theadsn.com/answers/marginal-roas/#sources",
+        "analysis": "https://theadsn.com/answers/marginal-roas/#analysis"
+      },
+      "json": "https://theadsn.com/answers/marginal-roas/answer.json"
     },
     {
       "question": "Why is customer acquisition cost higher than CPA?",
@@ -148,7 +248,17 @@
       "example_title": "The $20 order and the $60 customer",
       "topic": "Campaign economics",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/roas-after-returns/"
+      "related_guide": "https://theadsn.com/answers/roas-after-returns/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Why is customer acquisition cost higher than CPA?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/cpa-vs-cac/",
+        "answer": "https://theadsn.com/answers/cpa-vs-cac/#answer",
+        "sources": "https://theadsn.com/answers/cpa-vs-cac/#sources",
+        "analysis": "https://theadsn.com/answers/cpa-vs-cac/#analysis"
+      },
+      "json": "https://theadsn.com/answers/cpa-vs-cac/answer.json"
     },
     {
       "question": "How do refunds change reported ROAS?",
@@ -176,7 +286,17 @@
       "example_title": "A very good December and a very bad January",
       "topic": "Campaign economics",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/break-even-roas/"
+      "related_guide": "https://theadsn.com/answers/break-even-roas/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "How do refunds change reported ROAS?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/roas-after-returns/",
+        "answer": "https://theadsn.com/answers/roas-after-returns/#answer",
+        "sources": "https://theadsn.com/answers/roas-after-returns/#sources",
+        "analysis": "https://theadsn.com/answers/roas-after-returns/#analysis"
+      },
+      "json": "https://theadsn.com/answers/roas-after-returns/answer.json"
     },
     {
       "question": "Is a 20% lift the same as 20 percentage points?",
@@ -200,7 +320,17 @@
       "example_title": "What happens with a smaller holdout?",
       "topic": "Measurement and credit",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/attribution-vs-incrementality/"
+      "related_guide": "https://theadsn.com/answers/attribution-vs-incrementality/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Is a 20% lift the same as 20 percentage points?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/conversion-lift/",
+        "answer": "https://theadsn.com/answers/conversion-lift/#answer",
+        "sources": "https://theadsn.com/answers/conversion-lift/#sources",
+        "analysis": "https://theadsn.com/answers/conversion-lift/#analysis"
+      },
+      "json": "https://theadsn.com/answers/conversion-lift/answer.json"
     },
     {
       "question": "Why did sales go up when the attribution window changed?",
@@ -228,7 +358,17 @@
       "example_title": "Seven days versus thirty",
       "topic": "Measurement and credit",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/view-through-conversions/"
+      "related_guide": "https://theadsn.com/answers/view-through-conversions/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Why did sales go up when the attribution window changed?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/conversion-window/",
+        "answer": "https://theadsn.com/answers/conversion-window/#answer",
+        "sources": "https://theadsn.com/answers/conversion-window/#sources",
+        "analysis": "https://theadsn.com/answers/conversion-window/#analysis"
+      },
+      "json": "https://theadsn.com/answers/conversion-window/answer.json"
     },
     {
       "question": "Can a conversion rate exceed 100%?",
@@ -256,7 +396,17 @@
       "example_title": "One click, two goals",
       "topic": "Measurement and credit",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/cpa-vs-cac/"
+      "related_guide": "https://theadsn.com/answers/cpa-vs-cac/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Can a conversion rate exceed 100%?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/conversion-rate/",
+        "answer": "https://theadsn.com/answers/conversion-rate/#answer",
+        "sources": "https://theadsn.com/answers/conversion-rate/#sources",
+        "analysis": "https://theadsn.com/answers/conversion-rate/#analysis"
+      },
+      "json": "https://theadsn.com/answers/conversion-rate/answer.json"
     },
     {
       "question": "How do CPM and click-through rate determine CPC?",
@@ -284,7 +434,17 @@
       "example_title": "When the expensive impression wins",
       "topic": "Media buying",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/cpa-vs-cac/"
+      "related_guide": "https://theadsn.com/answers/cpa-vs-cac/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "How do CPM and click-through rate determine CPC?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/cpm-cpc-ctr/",
+        "answer": "https://theadsn.com/answers/cpm-cpc-ctr/#answer",
+        "sources": "https://theadsn.com/answers/cpm-cpc-ctr/#sources",
+        "analysis": "https://theadsn.com/answers/cpm-cpc-ctr/#analysis"
+      },
+      "json": "https://theadsn.com/answers/cpm-cpc-ctr/answer.json"
     },
     {
       "question": "What’s the difference between CPM and viewable CPM?",
@@ -308,7 +468,17 @@
       "example_title": "The missing 20,000 impressions",
       "topic": "Media buying",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/cpm-cpc-ctr/"
+      "related_guide": "https://theadsn.com/answers/cpm-cpc-ctr/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "What’s the difference between CPM and viewable CPM?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/viewable-cpm/",
+        "answer": "https://theadsn.com/answers/viewable-cpm/#answer",
+        "sources": "https://theadsn.com/answers/viewable-cpm/#sources",
+        "analysis": "https://theadsn.com/answers/viewable-cpm/#analysis"
+      },
+      "json": "https://theadsn.com/answers/viewable-cpm/answer.json"
     },
     {
       "question": "Can average frequency hide wasted impressions?",
@@ -332,7 +502,17 @@
       "example_title": "Same reach, same average, different audience",
       "topic": "Media buying",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/viewable-cpm/"
+      "related_guide": "https://theadsn.com/answers/viewable-cpm/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Can average frequency hide wasted impressions?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/reach-frequency/",
+        "answer": "https://theadsn.com/answers/reach-frequency/#answer",
+        "sources": "https://theadsn.com/answers/reach-frequency/#sources",
+        "analysis": "https://theadsn.com/answers/reach-frequency/#analysis"
+      },
+      "json": "https://theadsn.com/answers/reach-frequency/answer.json"
     },
     {
       "question": "How does real-time bidding work in advertising?",
@@ -356,7 +536,17 @@
       "example_title": "A very small auction",
       "topic": "Media buying",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/ads-txt-sellers-json/"
+      "related_guide": "https://theadsn.com/answers/ads-txt-sellers-json/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "How does real-time bidding work in advertising?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/real-time-bidding/",
+        "answer": "https://theadsn.com/answers/real-time-bidding/#answer",
+        "sources": "https://theadsn.com/answers/real-time-bidding/#sources",
+        "analysis": "https://theadsn.com/answers/real-time-bidding/#analysis"
+      },
+      "json": "https://theadsn.com/answers/real-time-bidding/answer.json"
     },
     {
       "question": "What’s the difference between ads.txt and sellers.json?",
@@ -384,7 +574,17 @@
       "example_title": "Who is account 42?",
       "topic": "Media buying",
       "example_type": "hypothetical",
-      "related_guide": "https://theadsn.com/answers/real-time-bidding/"
+      "related_guide": "https://theadsn.com/answers/real-time-bidding/",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "What’s the difference between ads.txt and sellers.json?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/ads-txt-sellers-json/",
+        "answer": "https://theadsn.com/answers/ads-txt-sellers-json/#answer",
+        "sources": "https://theadsn.com/answers/ads-txt-sellers-json/#sources",
+        "analysis": "https://theadsn.com/answers/ads-txt-sellers-json/#analysis"
+      },
+      "json": "https://theadsn.com/answers/ads-txt-sellers-json/answer.json"
     },
     {
       "question": "Did ADSN put AI in more episode titles than ads?",
@@ -414,7 +614,17 @@
       "episodes": 61,
       "ai_titles": 22,
       "ad_titles": 17,
-      "both": 8
+      "both": 8,
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Did ADSN put AI in more episode titles than ads?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/ai-in-adsn-headlines/",
+        "answer": "https://theadsn.com/answers/ai-in-adsn-headlines/#answer",
+        "sources": "https://theadsn.com/answers/ai-in-adsn-headlines/#sources",
+        "analysis": "https://theadsn.com/answers/ai-in-adsn-headlines/#analysis"
+      },
+      "json": "https://theadsn.com/answers/ai-in-adsn-headlines/answer.json"
     },
     {
       "question": "How can a brand measure discovery in AI search?",
@@ -440,7 +650,17 @@
       "guest": "Dan Taylor, Google",
       "example": "Recruit 400 people shopping for a car who don’t already list the brand. Randomly assign half to use AI search and half to use conventional search for the same task. If 36 of 200 in the first group add the brand and 20 of 200 in the second do, the estimated difference is 8 percentage points.",
       "example_type": "hypothetical",
-      "example_title": "Did the brand make the list?"
+      "example_title": "Did the brand make the list?",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "How can a brand measure discovery in AI search?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/ai-search-brand-discovery/",
+        "answer": "https://theadsn.com/answers/ai-search-brand-discovery/#answer",
+        "sources": "https://theadsn.com/answers/ai-search-brand-discovery/#sources",
+        "analysis": "https://theadsn.com/answers/ai-search-brand-discovery/#analysis"
+      },
+      "json": "https://theadsn.com/answers/ai-search-brand-discovery/answer.json"
     },
     {
       "question": "Did the video ad drive the branded search?",
@@ -466,7 +686,17 @@
       "guest": "Dan Taylor, Google",
       "example": "Suppose 600 of 10,000 people assigned to video search for the brand within a week. In the holdout, 500 of 10,000 do. The estimated gain is 100 additional searchers, or 20% relative lift. With $2,000 of incremental spend, that works out to $20 per extra searcher.",
       "example_type": "hypothetical",
-      "example_title": "Who taught them what to type?"
+      "example_title": "Who taught them what to type?",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Did the video ad drive the branded search?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/video-branded-search/",
+        "answer": "https://theadsn.com/answers/video-branded-search/#answer",
+        "sources": "https://theadsn.com/answers/video-branded-search/#sources",
+        "analysis": "https://theadsn.com/answers/video-branded-search/#analysis"
+      },
+      "json": "https://theadsn.com/answers/video-branded-search/answer.json"
     },
     {
       "question": "Can ads pay for a free AI chatbot?",
@@ -492,7 +722,17 @@
       "guest": "Andrea Tortella, Thrad",
       "example": "Suppose 100,000 conversations cost $600 to serve. Half qualify for one ad and 60% of those opportunities sell. That leaves 30,000 paid impressions. The publisher needs a net $20 CPM to cover $600. At $12 net CPM it earns $360 and is $240 short.",
       "example_type": "hypothetical",
-      "example_title": "What CPM would pay the bill?"
+      "example_title": "What CPM would pay the bill?",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Can ads pay for a free AI chatbot?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/ai-chat-ad-economics/",
+        "answer": "https://theadsn.com/answers/ai-chat-ad-economics/#answer",
+        "sources": "https://theadsn.com/answers/ai-chat-ad-economics/#sources",
+        "analysis": "https://theadsn.com/answers/ai-chat-ad-economics/#analysis"
+      },
+      "json": "https://theadsn.com/answers/ai-chat-ad-economics/answer.json"
     },
     {
       "question": "How do you measure an ad that completes a task inside a chat?",
@@ -518,7 +758,17 @@
       "guest": "Andrea Tortella, Thrad",
       "example": "Imagine 10,000 eligible chats. People authorize 120 reservations, the hotel confirms 100 and 15 cancel. That leaves 85 standing reservations, or 0.85% of eligible chats. At $1,700 in spend, each costs $20. Completed stays could still be lower.",
       "example_type": "hypothetical",
-      "example_title": "A reservation is only the beginning"
+      "example_title": "A reservation is only the beginning",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "How do you measure an ad that completes a task inside a chat?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/actionable-ai-ads/",
+        "answer": "https://theadsn.com/answers/actionable-ai-ads/#answer",
+        "sources": "https://theadsn.com/answers/actionable-ai-ads/#sources",
+        "analysis": "https://theadsn.com/answers/actionable-ai-ads/#analysis"
+      },
+      "json": "https://theadsn.com/answers/actionable-ai-ads/answer.json"
     },
     {
       "question": "What happens to retail media when a shopping agent skips the shelf?",
@@ -544,7 +794,17 @@
       "guest": "Ari Paparo, Marketecture",
       "example": "Across 1,000 eligible trips, suppose browsing earns $300 in net ad revenue and $2,500 in merchandise contribution. Agent-assisted trips earn $100 in ads and $2,750 in merchandise contribution. The agent is ahead by $50, or five cents per trip, before additional service costs.",
       "example_type": "hypothetical",
-      "example_title": "The price of skipping the aisle"
+      "example_title": "The price of skipping the aisle",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "What happens to retail media when a shopping agent skips the shelf?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/shopping-agents-retail-media/",
+        "answer": "https://theadsn.com/answers/shopping-agents-retail-media/#answer",
+        "sources": "https://theadsn.com/answers/shopping-agents-retail-media/#sources",
+        "analysis": "https://theadsn.com/answers/shopping-agents-retail-media/#analysis"
+      },
+      "json": "https://theadsn.com/answers/shopping-agents-retail-media/answer.json"
     },
     {
       "question": "When should a publisher put ads in an AI answer product?",
@@ -570,8 +830,149 @@
       "guest": "Rob Wilk, Yahoo",
       "example": "Assign 1,000 users to each experience. Over a month, ads bring in $200. If the ad group generates $150 less in other contribution and costs $75 more to serve, the test is down $25 even though it sold every impression offered.",
       "example_type": "hypothetical",
-      "example_title": "How much habit can you afford to lose?"
+      "example_title": "How much habit can you afford to lose?",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "When should a publisher put ads in an AI answer product?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/ai-product-monetization/",
+        "answer": "https://theadsn.com/answers/ai-product-monetization/#answer",
+        "sources": "https://theadsn.com/answers/ai-product-monetization/#sources",
+        "analysis": "https://theadsn.com/answers/ai-product-monetization/#analysis"
+      },
+      "json": "https://theadsn.com/answers/ai-product-monetization/answer.json"
+    },
+    {
+      "question": "Why can a creator earn $4 when advertisers pay a $20 CPM?",
+      "answer": "YouTube CPM measures advertiser spend per 1,000 ad impressions before revenue sharing. For long-form video, RPM measures creator revenue per 1,000 views after the split. A view can carry several ads or none.",
+      "url": "https://theadsn.com/answers/youtube-rpm-vs-cpm/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "YouTube Help · Ad revenue insights",
+        "url": "https://support.google.com/youtube/answer/9314357?hl=en"
+      },
+      "sources": [
+        {
+          "name": "YouTube Help · Ad revenue insights",
+          "url": "https://support.google.com/youtube/answer/9314357?hl=en"
+        }
+      ],
+      "caveat": "RPM can include memberships and Premium revenue. Direct sponsorships can sit outside it. For Shorts, YouTube uses engaged views for RPM.",
+      "adsn_take": "The first question we’d ask a creator quoting a CPM is “A thousand of what?”",
+      "related_guide": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+      "example": "A video gets 100,000 views and serves 30,000 ad impressions at a $20 CPM. Advertisers spent $600. If the creator’s total reported revenue is $400, RPM is $4. Dividing $4 by $20 tells you nothing about the platform’s cut.",
+      "example_type": "hypothetical",
+      "example_title": "Two different denominators",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Why can a creator earn $4 when advertisers pay a $20 CPM?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/youtube-rpm-vs-cpm/",
+        "answer": "https://theadsn.com/answers/youtube-rpm-vs-cpm/#answer",
+        "sources": "https://theadsn.com/answers/youtube-rpm-vs-cpm/#sources",
+        "analysis": "https://theadsn.com/answers/youtube-rpm-vs-cpm/#analysis"
+      },
+      "json": "https://theadsn.com/answers/youtube-rpm-vs-cpm/answer.json"
+    },
+    {
+      "question": "What’s a fair price for a sponsored video?",
+      "answer": "Start with the views you expect by a specific date. Divide the fee by those views and multiply by 1,000. Compare that cost with similar deals, then check how many new customers you’d need to break even.",
+      "url": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "YouTube Help · Audience retention",
+        "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+      },
+      "sources": [
+        {
+          "name": "YouTube Help · Audience retention",
+          "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+        }
+      ],
+      "caveat": "Use the median for recent comparable videos. If only 60% of viewers reach the read, the cost per thousand viewers who reach it rises to about $83. Ask what paid usage and exclusivity cost separately.",
+      "adsn_take": "We’d take the retention chart at the sponsor timestamp over a screenshot of the subscriber count.",
+      "related_guide": "https://theadsn.com/answers/creator-partnership-ads/",
+      "example": "A creator with a million subscribers expects 100,000 views in 30 days. A $5,000 sponsor read costs $50 per thousand video views. At $25 of contribution per new customer, you need 200 additional customers to cover the fee.",
+      "example_type": "hypothetical",
+      "example_title": "The $5,000 read",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "What’s a fair price for a sponsored video?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+        "answer": "https://theadsn.com/answers/creator-sponsorship-cpm/#answer",
+        "sources": "https://theadsn.com/answers/creator-sponsorship-cpm/#sources",
+        "analysis": "https://theadsn.com/answers/creator-sponsorship-cpm/#analysis"
+      },
+      "json": "https://theadsn.com/answers/creator-sponsorship-cpm/answer.json"
+    },
+    {
+      "question": "Who paid for the views on a creator’s post?",
+      "answer": "Ask for the organic and paid breakdown. On YouTube, brand partner access lets an advertiser see both sets of metrics and promote a creator’s video. A public view count alone can’t tell you how much distribution the creator delivered.",
+      "url": "https://theadsn.com/answers/creator-partnership-ads/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "YouTube Help · Brand partner access",
+        "url": "https://support.google.com/youtube/answer/15672082?hl=en"
+      },
+      "sources": [
+        {
+          "name": "YouTube Help · Brand partner access",
+          "url": "https://support.google.com/youtube/answer/15672082?hl=en"
+        }
+      ],
+      "caveat": "Check the date range and view definition for each report. One person can see both versions. Adding views won’t give you unique reach.",
+      "adsn_take": "If we paid for the last 300,000 views, we’d like them left out of the pitch for the next post.",
+      "related_guide": "https://theadsn.com/answers/creator-promo-codes/",
+      "example": "A brand pays $4,000 for a post that earns 80,000 organic views. It spends another $6,000 to buy 300,000 paid views. The organic fee works out to $50 per thousand organic views. The paid media cost is $20 per thousand paid views.",
+      "example_type": "hypothetical",
+      "example_title": "One post, two budgets",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Who paid for the views on a creator’s post?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/creator-partnership-ads/",
+        "answer": "https://theadsn.com/answers/creator-partnership-ads/#answer",
+        "sources": "https://theadsn.com/answers/creator-partnership-ads/#sources",
+        "analysis": "https://theadsn.com/answers/creator-partnership-ads/#analysis"
+      },
+      "json": "https://theadsn.com/answers/creator-partnership-ads/answer.json"
+    },
+    {
+      "question": "Did the creator drive every sale that used their code?",
+      "answer": "A promo code counts orders that used a discount. To estimate additional orders from a paid creator campaign, randomly hold back a group from the promotion and compare purchase rates across everyone assigned to each group.",
+      "url": "https://theadsn.com/answers/creator-promo-codes/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "Google Ads Help · Conversion Lift",
+        "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        }
+      ],
+      "caveat": "Count purchases with and without the code. Check uncertainty and code leakage. If both groups could see the organic post, the test measures the added effect of promotion only.",
+      "adsn_take": "We’d pay the agreed commission on qualifying orders. We’d use lift to decide whether to renew.",
+      "related_guide": "https://theadsn.com/answers/youtube-rpm-vs-cpm/",
+      "example": "Of 10,000 shoppers assigned to receive the ad, 460 buy. Of 10,000 held out, 400 buy. Even if 300 buyers used the code, the estimated lift is 60 orders. At $3,000 in spend, that’s $50 per estimated extra order.",
+      "example_type": "hypothetical",
+      "example_title": "Three hundred codes, sixty extra orders",
+      "citation": {
+        "publisher": "ADSN",
+        "title": "Did the creator drive every sale that used their code?",
+        "date": "2026-12-24",
+        "url": "https://theadsn.com/answers/creator-promo-codes/",
+        "answer": "https://theadsn.com/answers/creator-promo-codes/#answer",
+        "sources": "https://theadsn.com/answers/creator-promo-codes/#sources",
+        "analysis": "https://theadsn.com/answers/creator-promo-codes/#analysis"
+      },
+      "json": "https://theadsn.com/answers/creator-promo-codes/answer.json"
     }
   ]
 }
-

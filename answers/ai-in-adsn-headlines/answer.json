@@ -1,0 +1,41 @@
+{
+  "publisher": "ADSN",
+  "question": "Did ADSN put AI in more episode titles than ads?",
+  "answer": "Yes. Of 61 ADSN podcast episodes published in 2026 through December 24, 22 titles mentioned AI (36.1%) and 17 mentioned ad, ads, advertising or adtech (27.9%). Eight mentioned both.",
+  "url": "https://theadsn.com/answers/ai-in-adsn-headlines/",
+  "published": "2026-12-24",
+  "topic": "From ADSN",
+  "source": {
+    "name": "ADSN podcast feed",
+    "url": "https://anchor.fm/s/100dbf884/podcast/rss"
+  },
+  "sources": [
+    {
+      "name": "ADSN podcast feed",
+      "url": "https://anchor.fm/s/100dbf884/podcast/rss"
+    },
+    {
+      "name": "All 61 titles and classification flags (JSON)",
+      "url": "https://theadsn.com/answers/ai-in-adsn-headlines/data.json"
+    }
+  ],
+  "caveat": "This is a count of headlines in one feed. An episode about retail media can miss both categories. A title mentioning AI could cover it for only a minute. The counts measure neither listening time nor advertiser demand.",
+  "adsn_take": "Our own headline about shopping agents and retail media missed both buckets. Try explaining that one to a keyword buyer.",
+  "related_guide": "https://theadsn.com/answers/attribution-vs-incrementality/",
+  "method": "We counted each unique episode in the ADSN podcast feed dated January 1 through December 24, 2026 (UTC). We matched whole words regardless of case. AI-powered counts for AI. OpenAI alone does not. The second group matches ad, ads, advertising or adtech. A title can match both groups. Repeated words count once per group.",
+  "dataset": "https://theadsn.com/answers/ai-in-adsn-headlines/data.json",
+  "episodes": 61,
+  "ai_titles": 22,
+  "ad_titles": 17,
+  "both": 8,
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Did ADSN put AI in more episode titles than ads?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/ai-in-adsn-headlines/",
+    "answer": "https://theadsn.com/answers/ai-in-adsn-headlines/#answer",
+    "sources": "https://theadsn.com/answers/ai-in-adsn-headlines/#sources",
+    "analysis": "https://theadsn.com/answers/ai-in-adsn-headlines/#analysis"
+  },
+  "json": "https://theadsn.com/answers/ai-in-adsn-headlines/answer.json"
+}

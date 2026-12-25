@@ -1,0 +1,34 @@
+{
+  "publisher": "ADSN",
+  "question": "Who paid for the views on a creator’s post?",
+  "answer": "Ask for the organic and paid breakdown. On YouTube, brand partner access lets an advertiser see both sets of metrics and promote a creator’s video. A public view count alone can’t tell you how much distribution the creator delivered.",
+  "url": "https://theadsn.com/answers/creator-partnership-ads/",
+  "published": "2026-12-24",
+  "topic": "Creators",
+  "source": {
+    "name": "YouTube Help · Brand partner access",
+    "url": "https://support.google.com/youtube/answer/15672082?hl=en"
+  },
+  "sources": [
+    {
+      "name": "YouTube Help · Brand partner access",
+      "url": "https://support.google.com/youtube/answer/15672082?hl=en"
+    }
+  ],
+  "caveat": "Check the date range and view definition for each report. One person can see both versions. Adding views won’t give you unique reach.",
+  "adsn_take": "If we paid for the last 300,000 views, we’d like them left out of the pitch for the next post.",
+  "related_guide": "https://theadsn.com/answers/creator-promo-codes/",
+  "example": "A brand pays $4,000 for a post that earns 80,000 organic views. It spends another $6,000 to buy 300,000 paid views. The organic fee works out to $50 per thousand organic views. The paid media cost is $20 per thousand paid views.",
+  "example_type": "hypothetical",
+  "example_title": "One post, two budgets",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Who paid for the views on a creator’s post?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/creator-partnership-ads/",
+    "answer": "https://theadsn.com/answers/creator-partnership-ads/#answer",
+    "sources": "https://theadsn.com/answers/creator-partnership-ads/#sources",
+    "analysis": "https://theadsn.com/answers/creator-partnership-ads/#analysis"
+  },
+  "json": "https://theadsn.com/answers/creator-partnership-ads/answer.json"
+}

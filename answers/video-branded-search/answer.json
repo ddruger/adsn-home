@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "Did the video ad drive the branded search?",
+  "answer": "Compare branded searches per eligible person in a group assigned to a video campaign with a randomized holdout. Search volume after launch alone can’t separate video’s effect from demand that was already there.",
+  "url": "https://theadsn.com/answers/video-branded-search/",
+  "published": "2026-12-24",
+  "topic": "From ADSN",
+  "source": {
+    "name": "30 Minutes · Dan Taylor, Google · 2026-12-01",
+    "url": "https://podcasts.apple.com/us/podcast/30-minutes-googles-dan-taylor-on-ai-search-brand-discovery/id1685124657?i=1000805064661"
+  },
+  "sources": [
+    {
+      "name": "30 Minutes · Dan Taylor, Google · 2026-12-01",
+      "url": "https://podcasts.apple.com/us/podcast/30-minutes-googles-dan-taylor-on-ai-search-brand-discovery/id1685124657?i=1000805064661"
+    }
+  ],
+  "caveat": "This example counts unique searchers. Use the same definition in both arms and specify which spellings qualify in advance. If privacy limits prevent person-level measurement, consider randomized markets with aggregate search data. Track incremental purchases separately.",
+  "adsn_take": "If a video introduces us to a product and we type its name into search, we’d like to see both teams at the budget meeting.",
+  "related_guide": "https://theadsn.com/answers/conversion-lift/",
+  "interview_summary": "In our conversation about discovery, Dan Taylor described how a YouTube ad can lead to a later search for the brand. The search is easy to see in a report. The moment the viewer learned what to search for is harder to find.",
+  "episode_date": "2026-12-01",
+  "guest": "Dan Taylor, Google",
+  "example": "Suppose 600 of 10,000 people assigned to video search for the brand within a week. In the holdout, 500 of 10,000 do. The estimated gain is 100 additional searchers, or 20% relative lift. With $2,000 of incremental spend, that works out to $20 per extra searcher.",
+  "example_type": "hypothetical",
+  "example_title": "Who taught them what to type?",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Did the video ad drive the branded search?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/video-branded-search/",
+    "answer": "https://theadsn.com/answers/video-branded-search/#answer",
+    "sources": "https://theadsn.com/answers/video-branded-search/#sources",
+    "analysis": "https://theadsn.com/answers/video-branded-search/#analysis"
+  },
+  "json": "https://theadsn.com/answers/video-branded-search/answer.json"
+}

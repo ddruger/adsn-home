@@ -1,0 +1,35 @@
+{
+  "publisher": "ADSN",
+  "question": "What’s the difference between CPM and viewable CPM?",
+  "answer": "CPM uses all counted impressions. Effective viewable CPM divides the same spend by viewable impressions in thousands. A viewability threshold tells you whether an ad had an opportunity to be seen. It cannot tell you who paid attention.",
+  "url": "https://theadsn.com/answers/viewable-cpm/",
+  "published": "2026-12-24",
+  "example": "A buyer pays $800 for 100,000 impressions. Of those, 80,000 are measurable and 40,000 qualify as viewable. CPM is $8. Viewability among measurable impressions is 50%. Effective viewable CPM is $20. Dividing $8 by 50% gives the wrong answer because it ignores unmeasured inventory.",
+  "caveat": "Ask for served, measurable and viewable counts. Google’s standard display example uses at least half the ad on screen for at least one second. Check the format’s own rule before comparing display with video.",
+  "adsn_take": "If we’re buying an opportunity to be seen, we’d like to know how many opportunities nobody could measure.",
+  "source": {
+    "name": "Google Ads Help · Viewable CPM",
+    "url": "https://support.google.com/google-ads/answer/3499086?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Viewable CPM",
+      "url": "https://support.google.com/google-ads/answer/3499086?hl=en"
+    }
+  ],
+  "formula": "Effective vCPM = spend × 1,000 ÷ viewable impressions",
+  "example_title": "The missing 20,000 impressions",
+  "topic": "Media buying",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/cpm-cpc-ctr/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "What’s the difference between CPM and viewable CPM?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/viewable-cpm/",
+    "answer": "https://theadsn.com/answers/viewable-cpm/#answer",
+    "sources": "https://theadsn.com/answers/viewable-cpm/#sources",
+    "analysis": "https://theadsn.com/answers/viewable-cpm/#analysis"
+  },
+  "json": "https://theadsn.com/answers/viewable-cpm/answer.json"
+}

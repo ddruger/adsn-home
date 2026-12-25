@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "Can an ad get credit for a sale without a click?",
+  "answer": "Yes. A view-through conversion is a conversion credited to an eligible ad impression when a person sees an ad, doesn’t click it and converts within the platform’s attribution window. The credit alone can’t tell you whether the ad caused the sale.",
+  "url": "https://theadsn.com/answers/view-through-conversions/",
+  "published": "2026-12-24",
+  "example": "You see an ad for headphones on Monday morning. You go straight to the retailer on Wednesday morning and buy them. Assume no other ad interactions and that the platform can match the purchase. With a 24-hour window, the purchase falls outside the window. With a seven-day window, that same purchase could count. The retailer sold one pair either way.",
+  "caveat": "Check the impression rules, the window and how clicks take priority. Compare the same settings over time. To estimate extra sales, test against a randomized holdout.",
+  "adsn_take": "We’d love to see a seven-day window in the budget meeting as long as somebody also brings the one-day number.",
+  "source": {
+    "name": "Google Ads Help • View-through conversion window",
+    "url": "https://support.google.com/google-ads/answer/7320922?hl=en"
+  },
+  "related_reporting": "https://theadsn.com/daily/2026-12-23/#story-1",
+  "topic": "Measurement and credit",
+  "example_type": "hypothetical",
+  "sources": [
+    {
+      "name": "Google Ads Help • View-through conversion window",
+      "url": "https://support.google.com/google-ads/answer/7320922?hl=en"
+    },
+    {
+      "name": "ADSN Daily · Related reporting",
+      "url": "https://theadsn.com/daily/2026-12-23/#story-1"
+    }
+  ],
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Can an ad get credit for a sale without a click?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/view-through-conversions/",
+    "answer": "https://theadsn.com/answers/view-through-conversions/#answer",
+    "sources": "https://theadsn.com/answers/view-through-conversions/#sources",
+    "analysis": "https://theadsn.com/answers/view-through-conversions/#analysis"
+  },
+  "json": "https://theadsn.com/answers/view-through-conversions/answer.json"
+}

@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "How do refunds change reported ROAS?",
+  "answer": "For revenue-based ROAS, subtract refunded sales from the original attributed revenue, then divide by the original ad spend. Use the same group of orders for both revenue figures.",
+  "url": "https://theadsn.com/answers/roas-after-returns/",
+  "published": "2026-12-24",
+  "example": "A retailer spends $5,000 in December and books $25,000 from the campaign. That’s 5x. Customers return $7,500 of those orders in January. The December campaign now has $17,500 in retained sales, or 3.5x. Subtracting those refunds from January’s new campaign would penalize the wrong ads.",
+  "caveat": "Match refunds by order ID. In Google Ads, a restatement changes the recorded value and a retraction removes the conversion from counts. Check whether your integration already sends adjustments. Return shipping still matters for profit.",
+  "adsn_take": "We’d give the holiday winner a trophy with a 30-day return policy.",
+  "source": {
+    "name": "Google Ads Help · Conversion adjustments",
+    "url": "https://support.google.com/google-ads/answer/7686447?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Conversion adjustments",
+      "url": "https://support.google.com/google-ads/answer/7686447?hl=en"
+    },
+    {
+      "name": "Google Ads Help · Target ROAS bidding",
+      "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+    }
+  ],
+  "formula": "Net revenue ROAS = (booked sales − refunds) ÷ spend",
+  "example_title": "A very good December and a very bad January",
+  "topic": "Campaign economics",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/break-even-roas/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "How do refunds change reported ROAS?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/roas-after-returns/",
+    "answer": "https://theadsn.com/answers/roas-after-returns/#answer",
+    "sources": "https://theadsn.com/answers/roas-after-returns/#sources",
+    "analysis": "https://theadsn.com/answers/roas-after-returns/#analysis"
+  },
+  "json": "https://theadsn.com/answers/roas-after-returns/answer.json"
+}

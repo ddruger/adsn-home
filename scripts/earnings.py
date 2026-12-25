@@ -121,9 +121,28 @@ def page(folder,title,desc,body,items):
         writer=csv.DictWriter(f,fieldnames=list(items[0]))
         writer.writeheader()
         writer.writerows(items)
+    card='answers-earnings'+('' if folder==out else '-'+folder.name)
+    if not Path('social',card+'.jpg').exists(): card='answers-earnings'
+    image='https://theadsn.com/social/'+card+'.jpg'
     (folder/'index.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | ADSN Answers</title><link rel="canonical" href="{url}"><meta name="description" content="{escape(desc)}">
-<meta property="og:title" content="{escape(title)} | ADSN"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{url}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ADSN">
+<meta property="og:title" content="{escape(title)} | ADSN">
+<meta property="og:description" content="{escape(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{image}">
+<meta property="og:image:secure_url" content="{image}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ADSN Earnings · {escape(title)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@The_ADSN">
+<meta name="twitter:title" content="{escape(title)} | ADSN">
+<meta name="twitter:description" content="{escape(desc)}">
+<meta name="twitter:image" content="{image}">
+<meta name="twitter:image:alt" content="ADSN Earnings · {escape(title)}">
 <link rel="alternate" type="application/json" href="data.json"><script type="application/ld+json">{dump(schema)}</script>
 <link rel="stylesheet" href="/answers/style.css"><link rel="stylesheet" href="/assets/masthead.css"><script defer src="/assets/masthead.js"></script><script defer src="/assets/traffic.js"></script>
 <style>body.guides{{margin:auto;width:100%}}main,footer{{width:min(90%,790px);margin:auto}}footer{{margin-top:42px}}table{{width:100%;border-collapse:collapse;font-size:clamp(12px,2.8vw,16px);font-variant-numeric:tabular-nums}}th,td{{padding:11px 0;text-align:right;border-bottom:1px solid #11254444}}th:first-child,td:first-child{{text-align:left}}tr:target{{background:#ffe1af}}small{{font-size:14px;display:block;margin:10px 0 22px}}.data{{border-block:2px solid;padding:12px 0;font-size:14px}}.data a:first-child{{margin-right:auto}}.tick{{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #11254455;text-decoration:none;align-items:center;line-height:1.25}}.tick span{{font-size:13px;text-align:right;font-weight:400}}.tick b{{display:block;font-size:20px}}.bar{{background:linear-gradient(90deg,#c316111a var(--w),transparent 0)}}.label a{{text-decoration:none}}.take a{{color:white}}h1{{letter-spacing:-.045em}}h2{{letter-spacing:-.035em}}</style></head>

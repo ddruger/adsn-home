@@ -1,0 +1,34 @@
+{
+  "publisher": "ADSN",
+  "question": "What’s a fair price for a sponsored video?",
+  "answer": "Start with the views you expect by a specific date. Divide the fee by those views and multiply by 1,000. Compare that cost with similar deals, then check how many new customers you’d need to break even.",
+  "url": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+  "published": "2026-12-24",
+  "topic": "Creators",
+  "source": {
+    "name": "YouTube Help · Audience retention",
+    "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+  },
+  "sources": [
+    {
+      "name": "YouTube Help · Audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+    }
+  ],
+  "caveat": "Use the median for recent comparable videos. If only 60% of viewers reach the read, the cost per thousand viewers who reach it rises to about $83. Ask what paid usage and exclusivity cost separately.",
+  "adsn_take": "We’d take the retention chart at the sponsor timestamp over a screenshot of the subscriber count.",
+  "related_guide": "https://theadsn.com/answers/creator-partnership-ads/",
+  "example": "A creator with a million subscribers expects 100,000 views in 30 days. A $5,000 sponsor read costs $50 per thousand video views. At $25 of contribution per new customer, you need 200 additional customers to cover the fee.",
+  "example_type": "hypothetical",
+  "example_title": "The $5,000 read",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "What’s a fair price for a sponsored video?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+    "answer": "https://theadsn.com/answers/creator-sponsorship-cpm/#answer",
+    "sources": "https://theadsn.com/answers/creator-sponsorship-cpm/#sources",
+    "analysis": "https://theadsn.com/answers/creator-sponsorship-cpm/#analysis"
+  },
+  "json": "https://theadsn.com/answers/creator-sponsorship-cpm/answer.json"
+}

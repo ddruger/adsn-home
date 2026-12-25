@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "How do you calculate incremental ROAS?",
+  "answer": "Incremental return on ad spend (iROAS) is the extra revenue caused by advertising divided by the extra ad spend. Compare revenue with a credible estimate of what would have happened without that spend.",
+  "url": "https://theadsn.com/answers/incremental-roas/",
+  "published": "2026-12-24",
+  "example": "A retailer spends $10,000. A dashboard credits $50,000 in sales to the campaign, for a reported ROAS of 5x. Now look at a randomized test with equal-sized groups and no campaign spend in the control group. The campaign group brings in $115,000 in total revenue. The control group brings in $100,000. Estimated extra revenue is $15,000. Divide that by $10,000 in extra spend and you get 1.5x iROAS.",
+  "caveat": "At a 40% contribution margin before ads, $15,000 in additional revenue leaves $6,000 to cover $10,000 in spend. That’s a $4,000 shortfall over this period. For unequal groups, compare revenue per eligible customer before scaling. Check uncertainty, returns and repeat orders.",
+  "adsn_take": "If you’re buying ads at 1.5x and need 2.5x to break even, the next slide better be about repeat purchases.",
+  "source": {
+    "name": "Google Ads Help • About Conversion Lift",
+    "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+  },
+  "related_reporting": "https://theadsn.com/daily/2026-12-24/#story-1",
+  "topic": "Campaign economics",
+  "example_type": "hypothetical",
+  "sources": [
+    {
+      "name": "Google Ads Help • About Conversion Lift",
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+    },
+    {
+      "name": "ADSN Daily · Related reporting",
+      "url": "https://theadsn.com/daily/2026-12-24/#story-1"
+    }
+  ],
+  "citation": {
+    "publisher": "ADSN",
+    "title": "How do you calculate incremental ROAS?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/incremental-roas/",
+    "answer": "https://theadsn.com/answers/incremental-roas/#answer",
+    "sources": "https://theadsn.com/answers/incremental-roas/#sources",
+    "analysis": "https://theadsn.com/answers/incremental-roas/#analysis"
+  },
+  "json": "https://theadsn.com/answers/incremental-roas/answer.json"
+}

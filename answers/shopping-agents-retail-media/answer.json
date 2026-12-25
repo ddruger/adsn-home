@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "question": "What happens to retail media when a shopping agent skips the shelf?",
+  "answer": "If a shopping agent builds a cart without visiting a retailer’s results page, there are fewer chances to sell sponsored placements there. A retailer can still earn from other surfaces. Measure the change in total contribution per shopping trip.",
+  "url": "https://theadsn.com/answers/shopping-agents-retail-media/",
+  "published": "2026-12-24",
+  "topic": "From ADSN",
+  "source": {
+    "name": "30 Minutes · Ari Paparo, Marketecture · 2026-10-22",
+    "url": "https://podcasts.apple.com/us/podcast/will-shopping-agents-break-retail-media-ft-ari-paparo/id1685124657?i=1000797618766"
+  },
+  "sources": [
+    {
+      "name": "30 Minutes · Ari Paparo, Marketecture · 2026-10-22",
+      "url": "https://podcasts.apple.com/us/podcast/will-shopping-agents-break-retail-media-ft-ari-paparo/id1685124657?i=1000797618766"
+    }
+  ],
+  "caveat": "Include abandoned trips. Deduct any agent fees, substitutions, extra fulfillment costs and refunds. Randomize access where feasible. People who choose an agent may already have a longer shopping list.",
+  "adsn_take": "We’d ask the agent to buy everything for a birthday party. See if it remembers the candles before you sell the candle company a placement.",
+  "related_guide": "https://theadsn.com/answers/offsite-retail-media/",
+  "interview_summary": "Ari Paparo, James Borow and Daniel Druger debated what happens when an agent bypasses browsing. Daniel raised the problem of getting a multi-item cart right. A cheaper item can still make the entire order worse if something else goes missing.",
+  "episode_date": "2026-10-22",
+  "guest": "Ari Paparo, Marketecture",
+  "example": "Across 1,000 eligible trips, suppose browsing earns $300 in net ad revenue and $2,500 in merchandise contribution. Agent-assisted trips earn $100 in ads and $2,750 in merchandise contribution. The agent is ahead by $50, or five cents per trip, before additional service costs.",
+  "example_type": "hypothetical",
+  "example_title": "The price of skipping the aisle",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "What happens to retail media when a shopping agent skips the shelf?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/shopping-agents-retail-media/",
+    "answer": "https://theadsn.com/answers/shopping-agents-retail-media/#answer",
+    "sources": "https://theadsn.com/answers/shopping-agents-retail-media/#sources",
+    "analysis": "https://theadsn.com/answers/shopping-agents-retail-media/#analysis"
+  },
+  "json": "https://theadsn.com/answers/shopping-agents-retail-media/answer.json"
+}

@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "Should you spend more if your average ROAS is strong?",
+  "answer": "Marginal ROAS estimates the revenue from the next dollar of advertising. Average ROAS divides total revenue credited to ads by total spend. The average can look great long after the next dollar stops paying for itself.",
+  "url": "https://theadsn.com/answers/marginal-roas/",
+  "published": "2026-12-24",
+  "example": "At $10,000 in spend, a campaign reports $50,000 in sales. At $12,000 it reports $53,000. Average ROAS is still 4.42x. The extra $2,000 bought a reported $3,000, or 1.5x. At a 40% contribution margin, even if all $3,000 were incremental, the increase would lose $800.",
+  "caveat": "A before-and-after comparison can pick up holiday demand, pricing or inventory changes. Test two spend levels in comparable randomized markets over the same dates. Measure total net revenue, normalize for market size and report uncertainty.",
+  "adsn_take": "When someone asks us to double a budget, we want to see the return on the second half.",
+  "source": {
+    "name": "Google Ads Help · Target ROAS bidding",
+    "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Target ROAS bidding",
+      "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+    },
+    {
+      "name": "Google Ads Help · Conversion Lift",
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+    }
+  ],
+  "formula": "Marginal ROAS ≈ change in revenue ÷ change in spend",
+  "example_title": "The last $2,000",
+  "topic": "Campaign economics",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/break-even-roas/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Should you spend more if your average ROAS is strong?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/marginal-roas/",
+    "answer": "https://theadsn.com/answers/marginal-roas/#answer",
+    "sources": "https://theadsn.com/answers/marginal-roas/#sources",
+    "analysis": "https://theadsn.com/answers/marginal-roas/#analysis"
+  },
+  "json": "https://theadsn.com/answers/marginal-roas/answer.json"
+}

@@ -1,0 +1,39 @@
+{
+  "publisher": "ADSN",
+  "question": "Can a conversion rate exceed 100%?",
+  "answer": "Yes. Google Ads divides conversions by eligible ad interactions. When an interaction can receive credit for several actions, that ratio can exceed 100%. The share of distinct visitors who bought something cannot.",
+  "url": "https://theadsn.com/answers/conversion-rate/",
+  "published": "2026-12-24",
+  "example": "A campaign gets 100 clicks from 100 people. Eighty sign up and 35 of those same people buy. If both actions count toward conversions, the campaign records 115 conversions per 100 clicks. Its purchase rate per visitor is 35%.",
+  "caveat": "Break out the report by action. Counting one conversion per interaction for each action can still count both a signup and a purchase. Check duplicate tags separately before changing bidding goals.",
+  "adsn_take": "We’d be thrilled with a 115% purchase rate. We’d also call whoever installed the pixel.",
+  "source": {
+    "name": "Google Ads Help · Conversion rate",
+    "url": "https://support.google.com/google-ads/answer/2684489?hl=en"
+  },
+  "sources": [
+    {
+      "name": "Google Ads Help · Conversion rate",
+      "url": "https://support.google.com/google-ads/answer/2684489?hl=en"
+    },
+    {
+      "name": "Google Ads Help · Counting conversions",
+      "url": "https://support.google.com/google-ads/answer/3438531?hl=en"
+    }
+  ],
+  "formula": "Conversion rate = counted conversions ÷ eligible interactions",
+  "example_title": "One click, two goals",
+  "topic": "Measurement and credit",
+  "example_type": "hypothetical",
+  "related_guide": "https://theadsn.com/answers/cpa-vs-cac/",
+  "citation": {
+    "publisher": "ADSN",
+    "title": "Can a conversion rate exceed 100%?",
+    "date": "2026-12-24",
+    "url": "https://theadsn.com/answers/conversion-rate/",
+    "answer": "https://theadsn.com/answers/conversion-rate/#answer",
+    "sources": "https://theadsn.com/answers/conversion-rate/#sources",
+    "analysis": "https://theadsn.com/answers/conversion-rate/#analysis"
+  },
+  "json": "https://theadsn.com/answers/conversion-rate/answer.json"
+}
