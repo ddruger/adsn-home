@@ -106,6 +106,10 @@ passages=read('answers/interviews/passages.json')
 editor=read('scripts/insights.json')
 types=read('scripts/episode-types.json')
 entries=[]; pending=[]; clips=0
+byid={ep['id']:ep for ep in archive['episodes']}
+for uid,target in types.items():
+    if target in byid and byid.get(uid,{}).get('platform')=='youtube':
+        byid[target]['video']=byid[uid]['source']
 def clock(t):return f'{t//60}:{t%60:02d}'
 for ep in archive['episodes']:
     uid=ep['id']
