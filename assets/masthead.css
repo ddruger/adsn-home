@@ -11,7 +11,7 @@
 .site-head .network .sub{background:var(--accent);color:#fff;white-space:nowrap;padding:0 20px;font-size:15px;font-style:italic;transform:skew(-5deg);border-radius:4px}
 .site-head .network .sub:hover{background:var(--navy);color:#fff}
 .site-head .network .menu{display:none}
-.site-head #guide a:is([href="/"],[href="/daily/"]){display:none}
+
 #guide{display:flex;justify-content:flex-end;gap:clamp(18px,2.1vw,34px)}
 #guide div{display:flex;gap:clamp(18px,2.1vw,34px);align-items:center}
 
@@ -26,7 +26,7 @@
 .site-head .network .menu[aria-expanded=true]{color:var(--accent)}
 .menu[aria-expanded=true] .bars,.menu[aria-expanded=false] .cross{display:none}
 #guide{grid-column:1/-1;grid-row:2;display:none;padding:0 16px 4px 4px}
-.site-head .network.open #guide{display:grid;grid-template-columns:1fr 1fr .65fr 1fr;gap:0;border-top:1px solid var(--hair);padding:0 12px 2px 0;font-size:clamp(14px,4vw,16px)}
+.site-head .network.open #guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--hair);padding:0 12px 2px 0;font-size:clamp(14px,4vw,16px)}
 #guide div{display:contents}
 
 #guide a{min-height:48px}
@@ -76,3 +76,7 @@ body.publication,body.guides{--ink:#112544;--paper:#f6eee2;--blue:#112544;--red:
 .publication article p{font-size:17px}
 }
 @media(min-width:921px){.site-head .network .sub{grid-column:3;grid-row:1}#guide{grid-column:2;grid-row:1}}
+
+.site-head .network #guide a{min-height:44px}
+@media(max-width:920px){.site-head .network.open #guide{padding:5px 0 10px}.site-head #guide a:nth-child(n){justify-content:flex-start}.site-head #guide a[aria-current]:after{display:none}}
+@media(prefers-reduced-motion:reduce){html:root{scroll-behavior:auto!important}}

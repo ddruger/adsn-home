@@ -8,7 +8,7 @@ knskHaCsY1E:['The Rundown','Meta’s play for the hardware crown'],
 ASEYVgCY1YM:['Ladies Who Launch','Run-on-ones, career advisors and unlimited PTO']};
 const local=new Set(Object.keys(names));
 const title=v=>names[v.id]||[/rundown/i.test(v.title)?'The Rundown':/ladies who launch/i.test(v.title)?'Ladies Who Launch':/30 minutes/i.test(v.title)?'30 Minutes':'ADSN',v.title];
-function image(v){const img=new Image();img.src=local.has(v.id)?'/assets/network/'+v.id+'.jpg':'https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';img.alt='';return img}
+function image(v,lazy=false){const img=new Image();if(lazy)img.loading="lazy";img.src=local.has(v.id)?'/assets/network/'+v.id+'.jpg':'https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';img.alt='';return img}
 const coverage = [[11,"https://www.linkedin.com/posts/theadsn_an-adsn-exclusive-airbnb-is-entering-activity-7528492920316874752-aaMd"],[25,"https://www.linkedin.com/posts/theadsn_breaking-news-adsn-can-confirm-that-samuel-activity-7525974817636999168-gN0j"],[46,"https://www.linkedin.com/posts/theadsn_boom-an-adsn-exclusive-elon-musk-has-activity-7520575717923958784-5yrS"],[55,"https://www.linkedin.com/posts/theadsn_breaking-kevel-just-raised-52-million-to-activity-7518723951955492865-w7eb"]];
 const news = {
 11:['People','Airbnb hires Per Sandell as VP of product'],
@@ -51,10 +51,10 @@ function select(v,user=false){
  poster.querySelector('img').replaceWith(image(v));
  poster.querySelector('span').textContent='Play episode';
  tv.classList.remove("manual","error");if(ready){screenBox.classList.add("native");poster.hidden=true}screenBox.classList.remove('ready','blocked');
- startTimer();
+ if(ready)startTimer();else screenBox.classList.add("blocked");
  $('#lineup').replaceChildren();
  for(const item of queue.filter(a=>a.id!==v.id)){
- const tile=document.createElement('button');tile.className='tile';tile.innerHTML='<figure><span class="smallplay"></span></figure><div class="show"></div><h3></h3>';tile.querySelector('figure').prepend(image(item));tile.querySelector('.show').textContent=title(item)[0];tile.querySelector('h3').textContent=title(item)[1];tile.onclick=()=>{engaged=true;select(item,true);tv.scrollIntoView()};$('#lineup').append(tile)}
+ const tile=document.createElement('button');tile.className='tile';tile.innerHTML='<figure><span class="smallplay"></span></figure><div class="show"></div><h3></h3>';tile.querySelector('figure').prepend(image(item,true));tile.querySelector('.show').textContent=title(item)[0];tile.querySelector('h3').textContent=title(item)[1];tile.onclick=()=>{engaged=true;select(item,true);if(!ready)handlePlay();tv.scrollIntoView()};$('#lineup').append(tile)}
  if(ready){player.loadVideoById(v.id);if(user)player.unMute();else player.mute();soundLabel(player.isMuted())}
 }
 function loadFeed(feed){
@@ -68,9 +68,15 @@ fetch('/latest.json',{cache:'no-store'}).then(r=>r.json()).then(loadFeed).catch(
 function unavailable(){poster.hidden=false;screenBox.classList.remove("native");
  tv.classList.add('error');screenBox.classList.remove('ready');blocked();poster.querySelector('span').textContent='Watch on YouTube'
 }
+let loading=false;
 function handlePlay(){
  engaged=true;
- if(!ready||tv.classList.contains('error')){window.open($('.yt').href,'_blank','noopener');return}
+ if(!ready&&!tv.classList.contains('error')){
+  if(!loading){loading=true;loadPlayer()}
+  poster.querySelector('span').textContent='Loading episode…';
+  return;
+ }
+ if(tv.classList.contains('error')){window.open($('.yt').href,'_blank','noopener');return}
  player.unMute();player.playVideo();soundLabel(false);screenBox.classList.remove('blocked');startTimer()
 }
 poster.onclick=handlePlay;
@@ -81,8 +87,8 @@ audio.onclick=()=>{
  player.mute();soundLabel(true)
 };
 window.onYouTubeIframeAPIReady=()=>{
- player=new YT.Player('player',{host:'https://www.youtube.com',width:'100%',height:'100%',videoId:current.id,playerVars:{autoplay:1,mute:1,playsinline:1,controls:1,rel:0,origin:location.origin},events:{
- onReady:()=>{ready=true;screenBox.classList.add("native");poster.hidden=true;player.mute();if(player.getVideoData()?.video_id&&player.getVideoData().video_id!==current.id)player.loadVideoById(current.id);player.playVideo();soundLabel(true)},
+ player=new YT.Player('player',{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',videoId:current.id,playerVars:{autoplay:1,mute:0,playsinline:1,controls:1,rel:0,origin:location.origin},events:{
+ onReady:()=>{ready=true;tv.classList.add("initialized");tv.classList.remove("error");screenBox.classList.add("native");poster.hidden=true;player.unMute();if(player.getVideoData()?.video_id&&player.getVideoData().video_id!==current.id)player.loadVideoById(current.id);player.playVideo();soundLabel(false)},
  onStateChange:e=>{
  if(e.data===1){clearTimeout(timer);tv.classList.remove("manual");screenBox.classList.add("ready");screenBox.classList.remove('blocked');tv.classList.remove('error');screenBox.classList.add('native');poster.hidden=true;soundLabel(player.isMuted());$('.now b').textContent='Now playing'}
  if(e.data===2){$('.now b').textContent='Paused'}
@@ -91,8 +97,10 @@ window.onYouTubeIframeAPIReady=()=>{
  onAutoplayBlocked:blocked,onError:unavailable
  }});
 };
+function loadPlayer(){
 let api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';api.onerror=unavailable;document.head.append(api);
 setTimeout(()=>{if(!ready)unavailable()},10000);
+}
 const daily=$('.daily'),items=Array.from(daily.querySelectorAll('.story')),reader=document.createElement('section');
 reader.className='reader';daily.insertBefore(reader,$('.invite'));
 function attach(issue){
