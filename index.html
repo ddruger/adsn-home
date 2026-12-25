@@ -34,7 +34,16 @@
 #follow a:after{content:' ↗';font-size:.8em;color:var(--red)}
 #clip-player{padding:0;border:0;background:#08182e;color:white;width:min(94vw,850px);max-height:94dvh}
 #clip-player::backdrop{background:#09182be6}
-#clip-player video{display:block;width:100%;max-height:76dvh;background:black}
+#clip-player.portrait{width:min(94vw,60dvh,720px)}
+#clip-player:not(.portrait){width:min(94vw,129dvh,850px)}
+#clip-player video{display:block;width:100%;height:auto;aspect-ratio:7/4;background:black;object-fit:contain}
+#clip-player.portrait video{aspect-ratio:4/5}
+#clip-player video[hidden],#clip-player a[hidden]{display:none}
+#clip-player footer{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;z-index:1;width:max-content;max-width:90%;background:#08182ee6;color:white;border:0;border-radius:6px;padding:10px 14px;margin:0;font-size:14px}
+#clip-player footer:has(output:empty){display:none}
+#clip-player footer a{color:white;text-decoration:underline;margin-left:6px}
+#clip-player button{flex-shrink:0}
+html:has(#clip-player[open]){overflow:hidden}
 #clip-player div{display:flex;align-items:center;padding:6px 14px;justify-content:space-between;gap:14px}
 #clip-player button{color:white;font-size:28px;width:44px;height:44px;text-align:center}
 @media(max-width:650px){
@@ -64,8 +73,8 @@
 <section class="block" id="clips" aria-label="ADSN clips">
 <div class="head"><h2>Clips</h2><div role="navigation" aria-label="More clips"><a href="https://www.instagram.com/adsnonig/reels/">Reels ↗</a><a href="https://www.youtube.com/@theadsn/shorts">Shorts ↗</a></div></div>
 <div class="clip-list">
-<a href="/adsys/opening.mp4" id="adsys-opening" aria-haspopup="dialog"><figure><img loading="lazy" src="/adsys/greg.jpg" alt=""></figure><small>ADSYs · AI musical</small><strong>Greg Lieber opens the ADSYs</strong></a>
-<a href="/unwrapped/assets/druger-theme.mp4" id="druger-bts" aria-haspopup="dialog"><figure><img loading="lazy" src="/unwrapped/assets/druger-theme.webp" alt=""></figure><small>Behind the scenes</small><strong>Daniel Druger has range</strong></a>
+<a href="/adsys/opening.mp4" id="adsys-opening" data-playback="/assets/clips/opening.mp4" aria-haspopup="dialog"><figure><img loading="lazy" src="/adsys/greg.jpg" alt=""></figure><small>ADSYs · AI musical</small><strong>Greg Lieber opens the ADSYs</strong></a>
+<a href="/unwrapped/assets/druger-theme.mp4" id="druger-bts" data-playback="/assets/clips/theme.mp4" aria-haspopup="dialog"><figure><img loading="lazy" src="/unwrapped/assets/druger-theme.webp" alt=""></figure><small>Behind the scenes</small><strong>Daniel Druger has range</strong></a>
 </div>
 <div role="navigation" id="follow" aria-label="Follow ADSN"><b>Follow ADSN</b><a rel="me" href="https://x.com/The_ADSN">X</a><a rel="me" href="https://www.linkedin.com/company/theadsn/">LinkedIn</a><a rel="me" href="https://www.instagram.com/adsnonig/">Instagram</a><a rel="me" href="https://www.youtube.com/@theadsn">YouTube</a></div>
 </section>
@@ -184,22 +193,83 @@
   };
 })();
 </script>
-<script src="/assets/network/app.js?v=header2"></script><dialog id="clip-player" aria-labelledby="clip-heading"><div><strong id="clip-heading"></strong><button aria-label="Close clip" type="button">×</button></div><video controls playsinline preload="none"></video></dialog>
+<script src="/assets/network/app.js?v=header2"></script><dialog id="clip-player" aria-labelledby="clip-heading"><div><strong id="clip-heading"></strong><button aria-label="Close clip" type="button">×</button></div><footer><output aria-live="polite"></output><a hidden target="_blank" rel="noopener">Open original</a></footer></dialog>
 <script>
 (()=>{
- const modal=document.getElementById('clip-player'),video=modal.querySelector('video');
+ const modal=document.getElementById('clip-player');
+ if(!modal.showModal) return;
+ const heading=document.getElementById('clip-heading'),status=modal.querySelector('output'),direct=modal.querySelector('a');
+ const connection=navigator.connection;
+ const conserve=connection?.saveData || /2g/.test(connection?.effectiveType||'');
+ let active=null,notice=0;
+ function message(text='',fallback=false){
+  clearTimeout(notice);
+  status.textContent=text;
+  direct.hidden=!fallback;
+ }
+ function waiting(v){
+  clearTimeout(notice);
+  notice=setTimeout(()=>{if(active===v && modal.open)message('Loading clip…',true)},350);
+ }
+ function stop(){
+  if(active){
+   const old=active;
+   active=null;
+   old.pause();
+   old.hidden=true;
+   if(old.readyState && old.currentTime)old.currentTime=0;
+   old.preload='metadata';
+  }
+  message();
+ }
  modal.querySelector('button').onclick=()=>modal.close();
  modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
- modal.addEventListener('close',()=>{video.pause();video.removeAttribute('src');video.load()});
+ modal.addEventListener('close',()=>{if(!modal.open)stop()});
+ const warm=new Map();
  for(const link of document.querySelectorAll('.clip-list a')){
+  const v=document.createElement('video');
+  v.controls=true;v.playsInline=true;v.hidden=true;
+  v.poster=link.querySelector('img').src;
+  v.setAttribute('aria-label',link.querySelector('strong').textContent);
+  modal.append(v);
+  function prepare(mode){
+   if(v.preload!=='auto'||!v.hasAttribute('src'))v.preload=mode;
+   if(!v.hasAttribute('src')) v.src=link.dataset.playback || link.href;
+  }
+  warm.set(link,()=>prepare('metadata'));
+  if(!conserve){
+   for(const evt of ['pointerenter','focus','touchstart']){
+    link.addEventListener(evt,()=>prepare('auto'),{passive:true,once:true});
+   }
+  }
+  v.addEventListener('waiting',()=>{if(active===v)waiting(v)});
+  v.addEventListener('playing',()=>{if(v===active&&modal.open)message();else v.pause()});
+  v.addEventListener('error',()=>{if(v===active)message('Unable to load clip.',true)});
   link.addEventListener('click',e=>{
-   if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||!modal.showModal)return;
+   if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
    e.preventDefault();
    if(typeof player!=='undefined' && player?.pauseVideo)player.pauseVideo();
-   document.getElementById('clip-heading').textContent=link.querySelector('strong').textContent;
-   video.poster=link.querySelector('img').src;
-   video.src=link.href;modal.showModal();video.play().catch(()=>{});
-  })
+   stop();
+   active=v;
+   heading.textContent=link.querySelector('strong').textContent;
+   direct.href=link.href;
+   modal.classList.toggle('portrait',link.id==='adsys-opening');
+   prepare('auto');
+   if(v.error)v.load();
+   v.hidden=false;
+   modal.showModal();
+   waiting(v);
+   v.play().catch(()=>{if(active===v && modal.open)message('Tap play or open the original.',true)});
+  });
+ }
+ if(!conserve && 'IntersectionObserver' in window){
+  const near=new IntersectionObserver(items=>{
+   for(const item of items)if(item.isIntersecting){
+    warm.get(item.target)();
+    near.unobserve(item.target);
+   }
+  },{rootMargin:'320px 0px'});
+  for(const link of warm.keys())near.observe(link);
  }
 })();
 </script></body></html>
