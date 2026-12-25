@@ -6,10 +6,36 @@
     icon.rel='icon';icon.href='/assets/favicon.png';document.head.append(icon);
   }
   const guide=bar.querySelector('#guide');
-  if(guide){const group=guide.querySelector('div');if(group){for(const [href,label] of [['/episodes/','Episodes'],['/news/','News'],['/about/','About']]){if(!guide.querySelector('a[href="'+href+'"]')){const link=document.createElement('a');link.href=href;link.textContent=label;group.append(link)}}}}
-  for(const link of bar.querySelectorAll('#guide a')){
-    if(link.pathname==='/'?location.pathname==='/':location.pathname.startsWith(link.pathname))link.setAttribute('aria-current',link.pathname===location.pathname?'page':'location');
-    else link.removeAttribute('aria-current');
+  const primary=[["/episodes/","Watch"],["/daily/","Daily"],["/news/","News"],["/research/","Research"],["/IRL/","IRL"],["/ventures/","Ventures"]];
+  const secondary=[['/about/','About'],['/sponsor/','Sponsor']];
+  const pagePath=location.pathname.replace(/index\.html$/,'');
+  const section=pagePath.startsWith('/answers/')?'/research/':pagePath;
+  if(guide){
+    const existing=[...guide.querySelectorAll('a')];
+    if(existing.length!==primary.length||primary.some(([href,label],i)=>existing[i]?.getAttribute('href')!==href||existing[i]?.textContent.trim()!==label)){
+      guide.replaceChildren();
+      for(const group of [primary.slice(0,4),primary.slice(4)]){
+        const div=document.createElement('div');
+        for(const [href,label] of group){const a=document.createElement('a');a.href=href;a.textContent=label;div.append(a);}
+        guide.append(div);
+      }
+    }
+    for(const a of guide.querySelectorAll('a')){
+      const href=a.getAttribute('href');
+      if(section===href)a.setAttribute('aria-current',pagePath===href?'page':'location');
+      else if(section.startsWith(href))a.setAttribute('aria-current','location');
+      else a.removeAttribute('aria-current');
+    }
+  }
+  const footer=document.querySelector('footer:not(dialog footer)');
+  const missing=secondary.filter(([href])=>!footer?.querySelector('a[href="'+href+'"]'));
+  if(missing.length){
+    const more=document.createElement(footer?'nav':'footer');
+    more.className='site-secondary';
+    if(footer)more.setAttribute('aria-label','More from ADSN');
+    for(const [href,label] of missing){const a=document.createElement('a');a.href=href;a.textContent=label;more.append(a);}
+    if(footer)footer.append(more);
+    else {const main=document.querySelector('main');if(main)main.after(more);else document.body.append(more);}
   }
   const button=bar.querySelector('.menu');
   if(!button)return;

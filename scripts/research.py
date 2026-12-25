@@ -32,7 +32,7 @@ def publish(path,title,desc,body,data,kind='Dataset'):
     ld=dump(schema).replace('<',r'\u003c')
     page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | ADSN Research</title><link rel="canonical" href="{url}"><meta name="description" content="{e(desc)}">{meta}
 <link rel="alternate" type="application/json" href="{url}data.json"><script type="application/ld+json">{ld}</script>
-<link rel="stylesheet" href="/answers/style.css"><link rel="stylesheet" href="/assets/masthead.css"><script defer src="/assets/masthead.js"></script><script defer src="/assets/traffic.js"></script>
+<link rel="stylesheet" href="/answers/style.css"><link rel="stylesheet" href="/assets/masthead.css?v=watch1"><script defer src="/assets/masthead.js?v=watch1"></script><script defer src="/assets/traffic.js"></script>
 <style>table{{width:100%;font-size:15px;border-collapse:collapse;font-variant-numeric:tabular-nums}}td,th{{text-align:right;padding:9px 4px;border-bottom:1px solid #11254444}}td:first-child,th:first-child{{text-align:left}}.scroll{{overflow-x:auto}}main nav{{display:flex;flex-wrap:wrap;gap:14px}}section{{scroll-margin-top:70px}}small{{font-size:15px}}.take a:hover{{color:white}}h3{{line-height:1.2}}.label a{{color:inherit}}</style></head>
 {header}<main><div class="label"><a href="/research/">ADSN Research</a> / <a href="/answers/{path.split('/')[0]}/">{path.split('/')[0]}</a></div>
 <h1>{e(title)}</h1><p id="answer" class="intro">{e(desc)}</p><nav><a href="data.json">Download JSON</a><a href="#method">Method</a><a href="#cite">Cite</a></nav>{body}

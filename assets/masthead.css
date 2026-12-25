@@ -12,7 +12,7 @@
 .site-head .network .sub:hover{background:var(--navy);color:#fff}
 .site-head .network .menu{display:none}
 
-.site-head .network #guide a:is([href="/"],[href="/daily/"]){display:none}
+.site-head .network #guide a[href="/"]{display:none}
 #guide{display:flex;justify-content:flex-end;gap:clamp(18px,2.1vw,34px)}
 #guide div{display:flex;gap:clamp(18px,2.1vw,34px);align-items:center}
 
@@ -85,4 +85,7 @@ body.publication,body.guides{--ink:#112544;--paper:#f6eee2;--blue:#112544;--red:
 
 /* Growth navigation */
 @media(min-width:921px){.site-head .network{gap:clamp(12px,1.8vw,30px)}.site-head #guide,.site-head #guide div{gap:clamp(11px,1.15vw,19px)}.site-head #guide a{font-size:clamp(13px,1.23vw,16px)}}
-@media(max-width:920px){.site-head .network.open #guide{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px}.site-head .network.open #guide a:is([href="/"],[href="/daily/"]){display:flex}.site-head #guide div:last-child a:last-child{justify-content:flex-start}}
+@media(max-width:920px){.site-head .network.open #guide{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px}.site-head #guide div:last-child a:last-child{justify-content:flex-start}}
+
+/* Secondary navigation lives at the bottom of the page. */
+.site-secondary{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 22px;font:700 14px/1.4 ADSN,Arial,sans-serif;color:inherit;text-align:center}.site-secondary a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}footer.site-secondary{padding:18px 4%;border-top:1px solid #11254438;margin-top:24px}.site-secondary a:focus-visible{outline:3px solid #2658d0;outline-offset:2px}
