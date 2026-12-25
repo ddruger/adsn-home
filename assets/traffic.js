@@ -2,6 +2,13 @@
   if (location.hostname !== 'theadsn.com' || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   const id = 'G-FTJBRD7TCP';
   if(document.getElementById('adsn-measurement')) return;
+    const providers = {
+      'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity',
+      'claude.ai':'claude','gemini.google.com':'gemini','copilot.microsoft.com':'copilot',
+      'grok.com':'grok','chat.deepseek.com':'deepseek','chat.mistral.ai':'mistral'
+    };
+  // Set both values only after applying scripts/aggregate.sql to the dedicated project.
+  const aggregateURL='',publishableKey='';
   const key='adsn-analytics-v1';
   const host=document.createElement('div');
   host.id='adsn-measurement';
@@ -68,6 +75,39 @@
   window.addEventListener('storage',e=>{if(e.key===key || e.key===null)apply(read())});
   window.addEventListener('pageshow',e=>{if(e.persisted)apply(read())});
   apply(read());
+  if(aggregateURL && publishableKey){
+    const parts=location.pathname.toLowerCase().split('/');
+    const area=parts[1],topic=parts[2]||'';
+    const section_name=!area?'home':area==='answers'?
+      (['benchmarks','interviews','earnings'].includes(topic)?topic:/^(creator-|youtube-rpm)/.test(topic)?'creators':'answers'):
+      (['daily','sponsor','irl','adsys','unwrapped','ventures'].includes(area)?area:'other');
+    let domain='';
+    try{domain=new URL(document.referrer).hostname.replace(/^www\./,'')}catch{}
+    const claim=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase().replace(/^www\./,'');
+    const provider=Object.hasOwn(providers,claim)?providers[claim]:Object.values(providers).includes(claim)?claim:'';
+    const source_name=Object.hasOwn(providers,domain)?'ref_'+providers[domain]:
+      !domain?(provider?'utm_'+provider:'direct'):domain===location.hostname?'internal':
+      /(^|\.)(google|bing|duckduckgo)\.com$/.test(domain)?'search':
+      /(^|\.)(linkedin\.com|x\.com|t\.co|instagram\.com|youtube\.com|facebook\.com)$/.test(domain)?'social':'other';
+    function count(metric){
+      if(read()==='no'||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
+      fetch(aggregateURL,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',
+        headers:{apikey:publishableKey,'Content-Type':'application/json'},keepalive:true,
+        body:JSON.stringify({section_name,source_name,metric})}).catch(()=>{});
+    }
+    if(document.prerendering)document.addEventListener('prerenderingchange',()=>count('view'),{once:true});
+    else count('view');
+    const playing=new WeakSet();
+    document.addEventListener('playing',e=>{
+      if(e.target.matches?.('#clip-player[open] video')&&!playing.has(e.target)){
+        playing.add(e.target);count('clip_start');
+      }
+    },true);
+    document.addEventListener('close',e=>{if(e.target.id==='clip-player')e.target.querySelectorAll('video').forEach(v=>playing.delete(v))},true);
+    document.addEventListener('click',e=>{if(e.target.closest?.('#sponsorMail'))count('sponsor_click')},true);
+    root.querySelector('dialog p:nth-of-type(2)').textContent='ADSN counts page loads, broad traffic sources, clip starts and sponsor clicks without cookies or visitor IDs. Hosting providers may log requests. Allow adds Google Analytics cookies. Decline stops both types of measurement on this browser.';
+    settings.addEventListener('click',()=>{root.querySelector('#status').textContent=enabled?'Google Analytics is on.':read()==='no'?'Measurement is off.':'Only cookieless counts are on.'});
+  }
 
   function start(){
     const page = new URL(location.pathname, location.origin);
@@ -91,11 +131,6 @@
     document.head.append(script);
     function event(name,params={}){if(enabled)tag('event',name,{send_to:id,...params})}
     // Count detectable arrivals, never infer AI traffic from direct visits or Google search.
-    const providers = {
-      'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity',
-      'claude.ai':'claude','gemini.google.com':'gemini','copilot.microsoft.com':'copilot',
-      'grok.com':'grok','chat.deepseek.com':'deepseek','chat.mistral.ai':'mistral'
-    };
     const origin = ref ? new URL(ref).hostname.replace(/^www\./,'') : '';
     const campaign = (query.get('utm_source') || '').toLowerCase().replace(/^www\./,'');
     const fromRef = Object.hasOwn(providers, origin) ? providers[origin] : '';
