@@ -1,0 +1,32 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/264b77d67a8b814f/",
+  "title": "Why do daily habits matter to an ad business?",
+  "answer": "Rob Wilk describes how Yahoo products such as mail, fantasy sports and finance give consumers reasons to return. Those recurring visits create repeated opportunities to monetize.",
+  "episode": "30 Minutes | Yahoo's Comeback and the Power of Daily Habits",
+  "date": "2026-12-08",
+  "id": "264b77d67a8b814f",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes--Yahoos-Comeback-and-the-Power-of-Daily-Habits-e3tph2h",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1YsKhzdnUqIAOsP1hEHyb9/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 799,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1509,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1714,
+      "topic": "Media economics"
+    }
+  ],
+  "guest": "Rob Wilk",
+  "question": "Why do daily habits matter to an ad business?",
+  "insight": "Rob Wilk describes how Yahoo products such as mail, fantasy sports and finance give consumers reasons to return. Those recurring visits create repeated opportunities to monetize.",
+  "take": "Measure ad revenue over a month per user assigned to a test. Include people who never return. Revenue per visit can rise while the product loses its most valuable habit.",
+  "basis": "episode notes"
+}

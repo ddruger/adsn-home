@@ -1,0 +1,33 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/89311532c1d1b8d5/",
+  "title": "Why can a single engagement metric mislead a Snapchat advertiser?",
+  "answer": "The Patrick Harris interview describes distinct uses of Snapchat, from chatting and opening the camera to following creators and looking at the map. A minute in each environment represents a different activity.",
+  "episode": "Snap’s President of Americas, Patrick Harris, from Meta to Snap and the changes driving its breakout",
+  "date": "2024-06-03",
+  "id": "89311532c1d1b8d5",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snaps-President-of-Americas--Patrick-Harris--from-Meta-to-Snap-and-the-changes-driving-its-breakout-e2ufq10",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/46vz18rBJP23xOdxjPOh7e/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 83,
+      "topic": "Building companies"
+    },
+    {
+      "seconds": 1215,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 2442,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Patrick Harris",
+  "question": "Why can a single engagement metric mislead a Snapchat advertiser?",
+  "insight": "The Patrick Harris interview describes distinct uses of Snapchat, from chatting and opening the camera to following creators and looking at the map. A minute in each environment represents a different activity.",
+  "take": "Break out results by placement and what the user was doing immediately beforehand. A change in the mix of those activities can move total performance even if every placement holds steady.",
+  "seconds": 1215,
+  "basis": "transcript"
+}

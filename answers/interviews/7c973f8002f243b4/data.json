@@ -1,0 +1,33 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/7c973f8002f243b4/",
+  "title": "Does self-service advertising have to start with small businesses?",
+  "answer": "The conversation with DanAds’ Jeffrey Mayer describes two uses of the same buying software. One publisher limits access to small advertisers with capped budgets. Another lets agencies book directly.",
+  "episode": "The rise of self-service and what it means for advertisers, publishers, and markets with Jeffrey Mayer, Managing Director, US at DanAds",
+  "date": "2024-07-29",
+  "id": "7c973f8002f243b4",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-rise-of-self-service-and-what-it-means-for-advertisers--publishers--and-markets-with-Jeffrey-Mayer--Managing-Director--US-at-DanAds-e2ufq1q",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5LEsVnIMWjkE0gX8q0riQ5/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 249,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1339,
+      "topic": "Retail and commerce"
+    },
+    {
+      "seconds": 1562,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Jeffrey Mayer",
+  "question": "Does self-service advertising have to start with small businesses?",
+  "insight": "The conversation with DanAds’ Jeffrey Mayer describes two uses of the same buying software. One publisher limits access to small advertisers with capped budgets. Another lets agencies book directly.",
+  "take": "Track new advertisers for the small-business product. For the agency product, track how much faster an existing buyer gets a campaign live. A single adoption metric can hide a win in either group.",
+  "seconds": 249,
+  "basis": "transcript"
+}

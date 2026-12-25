@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/06f8d5564905e189/",
+  "title": "Where else does the branded search problem show up?",
+  "answer": "The conversation with Haus’s Olivia Kory highlights a blind spot in lift testing. Branded search attracts scrutiny because the shopper has already shown intent. Other placements reach people just as far into a purchase, yet often escape the same test.",
+  "episode": "The New Marketing Playbook That's Leaving Most Brands Behind (ft. Olivia Kory, Haus)",
+  "date": "2026-03-22",
+  "id": "06f8d5564905e189",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-New-Marketing-Playbook-Thats-Leaving-Most-Brands-Behind-ft--Olivia-Kory--Haus-e3gpt0v",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3DXjniZBwwx0kd5KDJt9UH/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 278,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 776,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1118,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1428,
+      "topic": "Media economics"
+    }
+  ],
+  "guest": "Olivia Kory",
+  "question": "Where else does the branded search problem show up?",
+  "insight": "The conversation with Haus’s Olivia Kory highlights a blind spot in lift testing. Branded search attracts scrutiny because the shopper has already shown intent. Other placements reach people just as far into a purchase, yet often escape the same test.",
+  "take": "Rank campaigns by how much buying intent exists before the impression. Start the next holdout with a campaign that looks efficient and reaches people already close to buying.",
+  "seconds": 776,
+  "basis": "transcript"
+}

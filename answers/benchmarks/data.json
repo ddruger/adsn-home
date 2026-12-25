@@ -1,0 +1,26 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/benchmarks/",
+  "title": "ADSN Benchmarks",
+  "answer": "Follow the growth in ad sales, YouTube’s share of Google ads and advertising costs at 12 public companies.",
+  "series": [
+    {
+      "title": "Who captured the growth in ad revenue?",
+      "url": "https://theadsn.com/answers/benchmarks/ad-growth/",
+      "latest": "Q3 2026 · Meta accounted for 57.1% of the $22.743B year-over-year increase in combined Google, Meta and Amazon ad revenue.",
+      "json": "https://theadsn.com/answers/benchmarks/ad-growth/data.json"
+    },
+    {
+      "title": "How much of Google’s ad revenue comes from YouTube?",
+      "url": "https://theadsn.com/answers/benchmarks/youtube-share/",
+      "latest": "Q3 2026 · YouTube generated 13.67% of Google’s advertising revenue.",
+      "json": "https://theadsn.com/answers/benchmarks/youtube-share/data.json"
+    },
+    {
+      "title": "How much revenue goes to advertising?",
+      "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/",
+      "latest": "2025 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 4.11% of revenue.",
+      "json": "https://theadsn.com/answers/benchmarks/advertising-intensity/data.json"
+    }
+  ]
+}

@@ -1,0 +1,2459 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/",
+  "title": "How much revenue goes to advertising?",
+  "answer": "2025 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 4.11% of revenue.",
+  "method": "Unweighted median of advertising expense divided by total revenue. We use the same twelve companies with continuous calendar-year data from 2021 through 2025. Only complete years appear. We exclude broader marketing measures. Accounting policies vary. This selected panel does not estimate media spend or an industry norm.",
+  "observations": [
+    {
+      "period": "annual",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "median_pct": 4.1139,
+      "companies": [
+        {
+          "company": "Snap",
+          "share_pct": 0.39787930331333987,
+          "inputs": [
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 23600000,
+              "form": "10-K",
+              "filed": "2026-02-05",
+              "accession": "0001564408-26-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 5931447000,
+              "form": "10-K",
+              "filed": "2026-02-05",
+              "accession": "0001564408-26-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Roku",
+          "share_pct": 0.6079475206190257,
+          "inputs": [
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 28800000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001628280-26-008114",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 4737251000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001628280-26-008114",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Meta Platforms",
+          "share_pct": 1.0399769115173711,
+          "inputs": [
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 2090000000,
+              "form": "10-K",
+              "filed": "2026-01-29",
+              "accession": "0001628280-26-003942",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 200966000000,
+              "form": "10-K",
+              "filed": "2026-01-29",
+              "accession": "0001628280-26-003942",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Ford",
+          "share_pct": 1.441791666444168,
+          "inputs": [
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 2700000000,
+              "form": "10-K",
+              "filed": "2026-02-11",
+              "accession": "0000037996-26-000015",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 187267000000,
+              "form": "10-K",
+              "filed": "2026-02-11",
+              "accession": "0000037996-26-000015",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Amazon",
+          "share_pct": 3.2778927752453537,
+          "inputs": [
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 23500000000,
+              "form": "10-K",
+              "filed": "2026-02-06",
+              "accession": "0001018724-26-000004",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 716924000000,
+              "form": "10-K",
+              "filed": "2026-02-06",
+              "accession": "0001018724-26-000004",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Pinterest",
+          "share_pct": 3.998325819496907,
+          "inputs": [
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 168800000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001506293-26-000021",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 4221767000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001506293-26-000021",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Uber",
+          "share_pct": 4.229386546705885,
+          "inputs": [
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 2200000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001543151-26-000015",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 52017000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001543151-26-000015",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Netflix",
+          "share_pct": 4.428653267124414,
+          "inputs": [
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 2001000000,
+              "form": "10-K",
+              "filed": "2026-01-23",
+              "accession": "0001065280-26-000034",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 45183036000,
+              "form": "10-K",
+              "filed": "2026-01-23",
+              "accession": "0001065280-26-000034",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Airbnb",
+          "share_pct": 6.886692263703946,
+          "inputs": [
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 843000000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001559720-26-000004",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 12241000000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001559720-26-000004",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Coca-Cola",
+          "share_pct": 11.263845142988256,
+          "inputs": [
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 5400000000,
+              "form": "10-K",
+              "filed": "2026-02-20",
+              "accession": "0001628280-26-010047",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 47941000000,
+              "form": "10-K",
+              "filed": "2026-02-20",
+              "accession": "0001628280-26-010047",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "DoorDash",
+          "share_pct": 11.66435809579354,
+          "inputs": [
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 1600000000,
+              "form": "10-K",
+              "filed": "2026-02-18",
+              "accession": "0001792789-26-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 13717000000,
+              "form": "10-K",
+              "filed": "2026-02-18",
+              "accession": "0001792789-26-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#revenue-2025-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Expedia Group",
+          "share_pct": 26.471187130930563,
+          "inputs": [
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 3900000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001324424-26-000008",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#ad_expense-2025-12-31"
+            },
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "usd": 14733000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001324424-26-000008",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#revenue-2025-12-31"
+            }
+          ]
+        }
+      ],
+      "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/#annual-2025-12-31",
+      "answer": "2025 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 4.11% of revenue."
+    },
+    {
+      "period": "annual",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "median_pct": 4.3748,
+      "companies": [
+        {
+          "company": "Roku",
+          "share_pct": 0.23584343691479828,
+          "inputs": [
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 9700000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001628280-26-008114",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 4112898000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001628280-26-008114",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Snap",
+          "share_pct": 1.076211838777871,
+          "inputs": [
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 57700000,
+              "form": "10-K",
+              "filed": "2026-02-05",
+              "accession": "0001564408-26-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 5361398000,
+              "form": "10-K",
+              "filed": "2026-02-05",
+              "accession": "0001564408-26-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Meta Platforms",
+          "share_pct": 1.2522720226624762,
+          "inputs": [
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 2060000000,
+              "form": "10-K",
+              "filed": "2026-01-29",
+              "accession": "0001628280-26-003942",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 164501000000,
+              "form": "10-K",
+              "filed": "2026-01-29",
+              "accession": "0001628280-26-003942",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Ford",
+          "share_pct": 1.5135789655768899,
+          "inputs": [
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 2800000000,
+              "form": "10-K",
+              "filed": "2026-02-11",
+              "accession": "0000037996-26-000015",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 184992000000,
+              "form": "10-K",
+              "filed": "2026-02-11",
+              "accession": "0000037996-26-000015",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Amazon",
+          "share_pct": 3.3544475428671747,
+          "inputs": [
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 21400000000,
+              "form": "10-K",
+              "filed": "2026-02-06",
+              "accession": "0001018724-26-000004",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 637959000000,
+              "form": "10-K",
+              "filed": "2026-02-06",
+              "accession": "0001018724-26-000004",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Uber",
+          "share_pct": 4.3203419891764065,
+          "inputs": [
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 1900000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001543151-26-000015",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 43978000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001543151-26-000015",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Pinterest",
+          "share_pct": 4.429310130147668,
+          "inputs": [
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 161500000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001506293-26-000021",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 3646166000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001506293-26-000021",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Netflix",
+          "share_pct": 4.561425478538147,
+          "inputs": [
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 1779000000,
+              "form": "10-K",
+              "filed": "2026-01-23",
+              "accession": "0001065280-26-000034",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 39000966000,
+              "form": "10-K",
+              "filed": "2026-01-23",
+              "accession": "0001065280-26-000034",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Airbnb",
+          "share_pct": 9.908124662223022,
+          "inputs": [
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 1100000000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001559720-26-000004",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 11102000000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001559720-26-000004",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Coca-Cola",
+          "share_pct": 10.836998788806017,
+          "inputs": [
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 5100000000,
+              "form": "10-K",
+              "filed": "2026-02-20",
+              "accession": "0001628280-26-010047",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 47061000000,
+              "form": "10-K",
+              "filed": "2026-02-20",
+              "accession": "0001628280-26-010047",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "DoorDash",
+          "share_pct": 12.12460361872785,
+          "inputs": [
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 1300000000,
+              "form": "10-K",
+              "filed": "2026-02-18",
+              "accession": "0001792789-26-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 10722000000,
+              "form": "10-K",
+              "filed": "2026-02-18",
+              "accession": "0001792789-26-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#revenue-2024-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Expedia Group",
+          "share_pct": 29.216273464319627,
+          "inputs": [
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 4000000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001324424-26-000008",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#ad_expense-2024-12-31"
+            },
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "usd": 13691000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001324424-26-000008",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#revenue-2024-12-31"
+            }
+          ]
+        }
+      ],
+      "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/#annual-2024-12-31",
+      "answer": "2024 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 4.37% of revenue."
+    },
+    {
+      "period": "annual",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "median_pct": 4.6629,
+      "companies": [
+        {
+          "company": "Roku",
+          "share_pct": 0.10618090528691947,
+          "inputs": [
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 3700000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001628280-26-008114",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 3484619000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001628280-26-008114",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Snap",
+          "share_pct": 0.5405857213725667,
+          "inputs": [
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 24900000,
+              "form": "10-K",
+              "filed": "2026-02-05",
+              "accession": "0001564408-26-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 4606115000,
+              "form": "10-K",
+              "filed": "2026-02-05",
+              "accession": "0001564408-26-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Ford",
+          "share_pct": 1.4189147005238634,
+          "inputs": [
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 2500000000,
+              "form": "10-K",
+              "filed": "2026-02-11",
+              "accession": "0000037996-26-000015",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 176191000000,
+              "form": "10-K",
+              "filed": "2026-02-11",
+              "accession": "0000037996-26-000015",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Meta Platforms",
+          "share_pct": 1.4973832856443936,
+          "inputs": [
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 2020000000,
+              "form": "10-K",
+              "filed": "2026-01-29",
+              "accession": "0001628280-26-003942",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 134902000000,
+              "form": "10-K",
+              "filed": "2026-01-29",
+              "accession": "0001628280-26-003942",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Amazon",
+          "share_pct": 3.531755352001183,
+          "inputs": [
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 20300000000,
+              "form": "10-K",
+              "filed": "2026-02-06",
+              "accession": "0001018724-26-000004",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 574785000000,
+              "form": "10-K",
+              "filed": "2026-02-06",
+              "accession": "0001018724-26-000004",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Uber",
+          "share_pct": 4.559963520291838,
+          "inputs": [
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 1700000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001543151-26-000015",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 37281000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001543151-26-000015",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Pinterest",
+          "share_pct": 4.765846685723507,
+          "inputs": [
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 145600000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001506293-26-000021",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 3055071000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001506293-26-000021",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Netflix",
+          "share_pct": 5.135915388106922,
+          "inputs": [
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 1732000000,
+              "form": "10-K",
+              "filed": "2026-01-23",
+              "accession": "0001065280-26-000034",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 33723297000,
+              "form": "10-K",
+              "filed": "2026-01-23",
+              "accession": "0001065280-26-000034",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Airbnb",
+          "share_pct": 9.609761016436423,
+          "inputs": [
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 953000000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001559720-26-000004",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 9917000000,
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001559720-26-000004",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Coca-Cola",
+          "share_pct": 10.928006294531626,
+          "inputs": [
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 5000000000,
+              "form": "10-K",
+              "filed": "2026-02-20",
+              "accession": "0001628280-26-010047",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 45754000000,
+              "form": "10-K",
+              "filed": "2026-02-20",
+              "accession": "0001628280-26-010047",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "DoorDash",
+          "share_pct": 15.055008685581933,
+          "inputs": [
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 1300000000,
+              "form": "10-K",
+              "filed": "2026-02-18",
+              "accession": "0001792789-26-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 8635000000,
+              "form": "10-K",
+              "filed": "2026-02-18",
+              "accession": "0001792789-26-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#revenue-2023-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Expedia Group",
+          "share_pct": 29.597320663603085,
+          "inputs": [
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 3800000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001324424-26-000008",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#ad_expense-2023-12-31"
+            },
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "usd": 12839000000,
+              "form": "10-K",
+              "filed": "2026-02-13",
+              "accession": "0001324424-26-000008",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#revenue-2023-12-31"
+            }
+          ]
+        }
+      ],
+      "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/#annual-2023-12-31",
+      "answer": "2023 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 4.66% of revenue."
+    },
+    {
+      "period": "annual",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "median_pct": 5.0006,
+      "companies": [
+        {
+          "company": "Roku",
+          "share_pct": 0.3198429954703835,
+          "inputs": [
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 10000000,
+              "form": "10-K",
+              "filed": "2025-02-14",
+              "accession": "0001428439-25-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000142843925000013/0001428439-25-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 3126534000,
+              "form": "10-K",
+              "filed": "2025-02-14",
+              "accession": "0001428439-25-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000142843925000013/0001428439-25-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Snap",
+          "share_pct": 0.9278883022403831,
+          "inputs": [
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 42700000,
+              "form": "10-K",
+              "filed": "2025-02-05",
+              "accession": "0001564408-25-000019",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440825000019/0001564408-25-000019-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 4601847000,
+              "form": "10-K",
+              "filed": "2025-02-05",
+              "accession": "0001564408-25-000019",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440825000019/0001564408-25-000019-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Ford",
+          "share_pct": 1.3919029210980849,
+          "inputs": [
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 2200000000,
+              "form": "10-K",
+              "filed": "2025-02-06",
+              "accession": "0000037996-25-000013",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799625000013/0000037996-25-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 158057000000,
+              "form": "10-K",
+              "filed": "2025-02-06",
+              "accession": "0000037996-25-000013",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799625000013/0000037996-25-000013-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Meta Platforms",
+          "share_pct": 2.2725518613486093,
+          "inputs": [
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 2650000000,
+              "form": "10-K",
+              "filed": "2025-01-30",
+              "accession": "0001326801-25-000017",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/0001326801-25-000017-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 116609000000,
+              "form": "10-K",
+              "filed": "2025-01-30",
+              "accession": "0001326801-25-000017",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/0001326801-25-000017-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Amazon",
+          "share_pct": 4.007914658656025,
+          "inputs": [
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 20600000000,
+              "form": "10-K",
+              "filed": "2025-02-07",
+              "accession": "0001018724-25-000004",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 513983000000,
+              "form": "10-K",
+              "filed": "2025-02-07",
+              "accession": "0001018724-25-000004",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Pinterest",
+          "share_pct": 4.984703347708214,
+          "inputs": [
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 139700000,
+              "form": "10-K",
+              "filed": "2025-02-06",
+              "accession": "0001506293-25-000022",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629325000022/0001506293-25-000022-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 2802574000,
+              "form": "10-K",
+              "filed": "2025-02-06",
+              "accession": "0001506293-25-000022",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629325000022/0001506293-25-000022-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Netflix",
+          "share_pct": 5.016518770035631,
+          "inputs": [
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 1586000000,
+              "form": "10-K",
+              "filed": "2025-01-27",
+              "accession": "0001065280-25-000044",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/0001065280-25-000044-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 31615550000,
+              "form": "10-K",
+              "filed": "2025-01-27",
+              "accession": "0001065280-25-000044",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/0001065280-25-000044-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Uber",
+          "share_pct": 5.332998713806193,
+          "inputs": [
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 1700000000,
+              "form": "10-K",
+              "filed": "2025-02-14",
+              "accession": "0001543151-25-000008",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/0001543151-25-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 31877000000,
+              "form": "10-K",
+              "filed": "2025-02-14",
+              "accession": "0001543151-25-000008",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/0001543151-25-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Coca-Cola",
+          "share_pct": 9.301460329271695,
+          "inputs": [
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 4000000000,
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "accession": "0000021344-25-000011",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/0000021344-25-000011-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 43004000000,
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "accession": "0000021344-25-000011",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/0000021344-25-000011-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Airbnb",
+          "share_pct": 9.358256935349447,
+          "inputs": [
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 786000000,
+              "form": "10-K",
+              "filed": "2025-02-13",
+              "accession": "0001559720-25-000010",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000010/0001559720-25-000010-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 8399000000,
+              "form": "10-K",
+              "filed": "2025-02-13",
+              "accession": "0001559720-25-000010",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000010/0001559720-25-000010-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "DoorDash",
+          "share_pct": 16.709706820598512,
+          "inputs": [
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 1100000000,
+              "form": "10-K",
+              "filed": "2025-02-14",
+              "accession": "0001628280-25-005715",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000162828025005715/0001628280-25-005715-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 6583000000,
+              "form": "10-K",
+              "filed": "2025-02-14",
+              "accession": "0001628280-25-005715",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000162828025005715/0001628280-25-005715-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#revenue-2022-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Expedia Group",
+          "share_pct": 33.427616353818465,
+          "inputs": [
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 3900000000,
+              "form": "10-K",
+              "filed": "2025-02-07",
+              "accession": "0001324424-25-000008",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442425000008/0001324424-25-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#ad_expense-2022-12-31"
+            },
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2022-01-01",
+              "end": "2022-12-31",
+              "usd": 11667000000,
+              "form": "10-K",
+              "filed": "2025-02-07",
+              "accession": "0001324424-25-000008",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442425000008/0001324424-25-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#revenue-2022-12-31"
+            }
+          ]
+        }
+      ],
+      "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/#annual-2022-12-31",
+      "answer": "2022 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 5.00% of revenue."
+    },
+    {
+      "period": "annual",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "median_pct": 4.6466,
+      "companies": [
+        {
+          "company": "Roku",
+          "share_pct": 1.273247620618509,
+          "inputs": [
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 35200000,
+              "form": "10-K",
+              "filed": "2024-02-16",
+              "accession": "0001428439-24-000011",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000142843924000011/0001428439-24-000011-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Roku",
+              "ticker": "ROKU",
+              "cik": "1428439",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 2764584000,
+              "form": "10-K",
+              "filed": "2024-02-16",
+              "accession": "0001428439-24-000011",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1428439/000142843924000011/0001428439-24-000011-index.html",
+              "url": "https://theadsn.com/answers/earnings/roku/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Snap",
+          "share_pct": 1.515649076717104,
+          "inputs": [
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 62400000,
+              "form": "10-K",
+              "filed": "2024-02-07",
+              "accession": "0001564408-24-000019",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440824000019/0001564408-24-000019-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Snap",
+              "ticker": "SNAP",
+              "cik": "1564408",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 4117048000,
+              "form": "10-K",
+              "filed": "2024-02-07",
+              "accession": "0001564408-24-000019",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440824000019/0001564408-24-000019-index.html",
+              "url": "https://theadsn.com/answers/earnings/snap/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Ford",
+          "share_pct": 2.2737107693210405,
+          "inputs": [
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 3100000000,
+              "form": "10-K",
+              "filed": "2024-02-07",
+              "accession": "0000037996-24-000009",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799624000009/0000037996-24-000009-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Ford",
+              "ticker": "F",
+              "cik": "37996",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 136341000000,
+              "form": "10-K",
+              "filed": "2024-02-07",
+              "accession": "0000037996-24-000009",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/37996/000003799624000009/0000037996-24-000009-index.html",
+              "url": "https://theadsn.com/answers/earnings/f/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Meta Platforms",
+          "share_pct": 2.535423856727353,
+          "inputs": [
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 2990000000,
+              "form": "10-K",
+              "filed": "2024-02-02",
+              "accession": "0001326801-24-000012",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/0001326801-24-000012-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Meta Platforms",
+              "ticker": "META",
+              "cik": "1326801",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 117929000000,
+              "form": "10-K",
+              "filed": "2024-02-02",
+              "accession": "0001326801-24-000012",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/0001326801-24-000012-index.html",
+              "url": "https://theadsn.com/answers/earnings/meta/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Amazon",
+          "share_pct": 3.597106989455581,
+          "inputs": [
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 16900000000,
+              "form": "10-K",
+              "filed": "2024-02-02",
+              "accession": "0001018724-24-000008",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Amazon",
+              "ticker": "AMZN",
+              "cik": "1018724",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 469822000000,
+              "form": "10-K",
+              "filed": "2024-02-02",
+              "accession": "0001018724-24-000008",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008-index.html",
+              "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Pinterest",
+          "share_pct": 3.673351753104215,
+          "inputs": [
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 94700000,
+              "form": "10-K",
+              "filed": "2024-02-08",
+              "accession": "0001506293-24-000018",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629324000018/0001506293-24-000018-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Pinterest",
+              "ticker": "PINS",
+              "cik": "1506293",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 2578027000,
+              "form": "10-K",
+              "filed": "2024-02-08",
+              "accession": "0001506293-24-000018",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629324000018/0001506293-24-000018-index.html",
+              "url": "https://theadsn.com/answers/earnings/pins/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Netflix",
+          "share_pct": 5.6199365852955525,
+          "inputs": [
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 1669000000,
+              "form": "10-K",
+              "filed": "2024-01-26",
+              "accession": "0001065280-24-000030",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/0001065280-24-000030-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Netflix",
+              "ticker": "NFLX",
+              "cik": "1065280",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 29697844000,
+              "form": "10-K",
+              "filed": "2024-01-26",
+              "accession": "0001065280-24-000030",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/0001065280-24-000030-index.html",
+              "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Airbnb",
+          "share_pct": 9.04539385847797,
+          "inputs": [
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 542000000,
+              "form": "10-K",
+              "filed": "2024-02-16",
+              "accession": "0001559720-24-000006",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000006/0001559720-24-000006-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Airbnb",
+              "ticker": "ABNB",
+              "cik": "1559720",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 5992000000,
+              "form": "10-K",
+              "filed": "2024-02-16",
+              "accession": "0001559720-24-000006",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000006/0001559720-24-000006-index.html",
+              "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Uber",
+          "share_pct": 9.7393297049556,
+          "inputs": [
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 1700000000,
+              "form": "10-K",
+              "filed": "2024-02-15",
+              "accession": "0001543151-24-000012",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000012/0001543151-24-000012-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Uber",
+              "ticker": "UBER",
+              "cik": "1543151",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 17455000000,
+              "form": "10-K",
+              "filed": "2024-02-15",
+              "accession": "0001543151-24-000012",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000012/0001543151-24-000012-index.html",
+              "url": "https://theadsn.com/answers/earnings/uber/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Coca-Cola",
+          "share_pct": 10.34794981244341,
+          "inputs": [
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 4000000000,
+              "form": "10-K",
+              "filed": "2024-02-20",
+              "accession": "0000021344-24-000009",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/0000021344-24-000009-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Coca-Cola",
+              "ticker": "KO",
+              "cik": "21344",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 38655000000,
+              "form": "10-K",
+              "filed": "2024-02-20",
+              "accession": "0000021344-24-000009",
+              "tag": "us-gaap:Revenues",
+              "source": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/0000021344-24-000009-index.html",
+              "url": "https://theadsn.com/answers/earnings/ko/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "DoorDash",
+          "share_pct": 24.549918166939445,
+          "inputs": [
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 1200000000,
+              "form": "10-K",
+              "filed": "2024-02-20",
+              "accession": "0001628280-24-005600",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024005600/0001628280-24-005600-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "DoorDash",
+              "ticker": "DASH",
+              "cik": "1792789",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 4888000000,
+              "form": "10-K",
+              "filed": "2024-02-20",
+              "accession": "0001628280-24-005600",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024005600/0001628280-24-005600-index.html",
+              "url": "https://theadsn.com/answers/earnings/dash/#revenue-2021-12-31"
+            }
+          ]
+        },
+        {
+          "company": "Expedia Group",
+          "share_pct": 31.4026517794836,
+          "inputs": [
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "ad_expense",
+              "label": "Advertising expense",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 2700000000,
+              "form": "10-K",
+              "filed": "2024-02-09",
+              "accession": "0001324424-24-000007",
+              "tag": "us-gaap:AdvertisingExpense",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442424000007/0001324424-24-000007-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#ad_expense-2021-12-31"
+            },
+            {
+              "company": "Expedia Group",
+              "ticker": "EXPE",
+              "cik": "1324424",
+              "metric": "revenue",
+              "label": "Total revenue",
+              "period": "annual",
+              "start": "2021-01-01",
+              "end": "2021-12-31",
+              "usd": 8598000000,
+              "form": "10-K",
+              "filed": "2024-02-09",
+              "accession": "0001324424-24-000007",
+              "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442424000007/0001324424-24-000007-index.html",
+              "url": "https://theadsn.com/answers/earnings/expe/#revenue-2021-12-31"
+            }
+          ]
+        }
+      ],
+      "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/#annual-2021-12-31",
+      "answer": "2021 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 4.65% of revenue."
+    }
+  ]
+}

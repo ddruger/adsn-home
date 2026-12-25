@@ -1,0 +1,36 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/829bc970cbfe0cb1/",
+  "title": "What counts as a conversion when an AI ad does the work?",
+  "answer": "Andrea Tortella describes ads that help complete a task within a conversation. A travel placement, for example, could help execute a booking instead of sending someone to start over on a landing page.",
+  "episode": "30 Minutes: 95% of people don't pay for AI, Andrea Tortella is building Thrad so you never have to",
+  "date": "2026-12-14",
+  "id": "829bc970cbfe0cb1",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-95-of-people-dont-pay-for-AI--Andrea-Tortella-is-building-Thrad-so-you-never-have-to-e3u87tc",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3A8bAA46A3SJu4Qc2Vs4lL/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 359,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 998,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1410,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1606,
+      "topic": "Creators and distribution"
+    }
+  ],
+  "guest": "Andrea Tortella",
+  "question": "What counts as a conversion when an AI ad does the work?",
+  "insight": "Andrea Tortella describes ads that help complete a task within a conversation. A travel placement, for example, could help execute a booking instead of sending someone to start over on a landing page.",
+  "take": "Keep task starts, completed bookings and bookings still active after cancellations separate. Use a holdout to estimate how many additional bookings the ad created.",
+  "basis": "episode notes"
+}

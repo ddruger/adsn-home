@@ -1,0 +1,33 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/70e3ca8a7daf51ec/",
+  "title": "Can ads fix a fintech product that users will not pay for?",
+  "answer": "The conversation with Nik Milanović raises a risk for fintech companies that turn to advertising after struggling to earn subscription, lending or transaction revenue. The need for revenue alone says little about demand from advertisers.",
+  "episode": "Nik Milanović, founder of “This Week in Fintech” and The Fintech Fund, on current trends and the future of Fintech",
+  "date": "2024-06-17",
+  "id": "70e3ca8a7daf51ec",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Nik-Milanovi--founder-of-This-Week-in-Fintech-and-The-Fintech-Fund--on-current-trends-and-the-future-of-Fintech-e2ufq2c",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/2U7owttMacxmuMks5JzPIF/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 981,
+      "topic": "Building companies"
+    },
+    {
+      "seconds": 1864,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 2128,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Nik Milanović",
+  "question": "Can ads fix a fintech product that users will not pay for?",
+  "insight": "The conversation with Nik Milanović raises a risk for fintech companies that turn to advertising after struggling to earn subscription, lending or transaction revenue. The need for revenue alone says little about demand from advertisers.",
+  "take": "Before building an ad server, identify a repeat financial decision where a relevant offer would help the customer. Test whether buyers return after seeing the results.",
+  "seconds": 1864,
+  "basis": "transcript"
+}

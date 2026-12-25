@@ -1,0 +1,32 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/5398a30fa5af3722/",
+  "title": "What stops brands from handing ad budgets to an AI agent?",
+  "answer": "Lapis founder Varunram Ganesh describes a gap between what an agent can do and how much money a brand will let it spend. The system studies a brand and draws on previously graded creative before it starts optimizing campaigns.",
+  "episode": "30 Minutes: Imagination & Creativity 100x The Value Of Marketers In An AI World",
+  "date": "2026-12-17",
+  "id": "5398a30fa5af3722",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Imagination--Creativity-100x-The-Value-Of-Marketers-In-An-AI-World-e3ufmjl",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5FrM5cVg1PB7ns1hLNEmem/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 1108,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 1440,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1616,
+      "topic": "Creative and brand"
+    }
+  ],
+  "guest": "Varunram Ganesh",
+  "question": "What stops brands from handing ad budgets to an AI agent?",
+  "insight": "Lapis founder Varunram Ganesh describes a gap between what an agent can do and how much money a brand will let it spend. The system studies a brand and draws on previously graded creative before it starts optimizing campaigns.",
+  "take": "Track the share of spend that can run without a person approving each change. Pair it with the rate of reversals. Together they show whether better recommendations actually earn more autonomy.",
+  "basis": "episode notes"
+}

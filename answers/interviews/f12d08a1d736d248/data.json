@@ -1,0 +1,18 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/f12d08a1d736d248/",
+  "title": "Why does a dashcam network matter to physical AI?",
+  "answer": "Nexar’s Zach Greenberger discusses the difficulty of gathering real-world examples for systems operating on roads. A distributed camera network can observe situations that are hard to recreate on demand.",
+  "episode": "30 minutes: How 450K Dashcams Are Training the Future of Physical AI ft. Zach Greenberger",
+  "date": "2026-09-15",
+  "id": "f12d08a1d736d248",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-minutes-How-450K-Dashcams-Are-Training-the-Future-of-Physical-AI-ft--Zach-Greenberger-e3o1pfs"
+  ],
+  "timestamps": [],
+  "guest": "Zach Greenberger",
+  "question": "Why does a dashcam network matter to physical AI?",
+  "insight": "Nexar’s Zach Greenberger discusses the difficulty of gathering real-world examples for systems operating on roads. A distributed camera network can observe situations that are hard to recreate on demand.",
+  "take": "Ask how many distinct, useful scenarios the next thousand cameras add. A thousand more views of the same commute may be less useful than one new operating environment.",
+  "basis": "episode notes"
+}

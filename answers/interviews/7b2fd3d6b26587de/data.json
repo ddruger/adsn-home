@@ -1,0 +1,36 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/7b2fd3d6b26587de/",
+  "title": "How should a subscription service evaluate its ad business?",
+  "answer": "Per Sandell discusses managing Spotify’s subscription and advertising businesses together. That raises a question for any service with a free tier. How does an ad decision affect the path to a paid plan?",
+  "episode": "Spotify’s Per Sandell on the business of audio, building a $2B+ ads business, and embracing the hedged garden model",
+  "date": "2024-03-25",
+  "id": "7b2fd3d6b26587de",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Spotifys-Per-Sandell-on-the-business-of-audio--building-a-2B-ads-business--and-embracing-the-hedged-garden-model-e2ufq0l",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7My5nBjJV7LrhxCxTbdXD4/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 617,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 844,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 1546,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 2237,
+      "topic": "Market structure"
+    }
+  ],
+  "guest": "Per Sandell",
+  "question": "How should a subscription service evaluate its ad business?",
+  "insight": "Per Sandell discusses managing Spotify’s subscription and advertising businesses together. That raises a question for any service with a free tier. How does an ad decision affect the path to a paid plan?",
+  "take": "Compare total revenue per listener over a fixed period, including both ads and subscriptions. Check retention too. The best result for this week’s ad sales may change who is still listening next month.",
+  "basis": "episode notes"
+}

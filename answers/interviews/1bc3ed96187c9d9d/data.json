@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/1bc3ed96187c9d9d/",
+  "title": "Can an AI search introduce a brand that the buyer never queried?",
+  "answer": "Google’s Dan Taylor describes a car search that brought unfamiliar brands into consideration. The query that starts a purchase journey can describe a problem without naming any of the eventual finalists.",
+  "episode": "30 Minutes | Google's Dan Taylor on AI Search, Brand Discovery, and Measuring What Matters",
+  "date": "2026-12-01",
+  "id": "1bc3ed96187c9d9d",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes--Googles-Dan-Taylor-on-AI-Search--Brand-Discovery--and-Measuring-What-Matters-e3tagtt",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/73aBozbabNxDL4PSa5Ql1i/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 553,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 686,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 813,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1069,
+      "topic": "Attribution and measurement"
+    }
+  ],
+  "guest": "Dan Taylor",
+  "question": "Can an AI search introduce a brand that the buyer never queried?",
+  "insight": "Google’s Dan Taylor describes a car search that brought unfamiliar brands into consideration. The query that starts a purchase journey can describe a problem without naming any of the eventual finalists.",
+  "take": "Record the shortlist before and after discovery. Track which brands entered, which disappeared and which got a test drive. A final branded query leaves out most of that story.",
+  "seconds": 553,
+  "basis": "transcript"
+}

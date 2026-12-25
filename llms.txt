@@ -1,6 +1,31 @@
 # ADSN
 > ADSN covers the business of advertising, marketing and monetization. ADSN Daily is the weekday publication.
 
+## ADSN original research
+- [Interview index](https://theadsn.com/answers/interviews/data.json): Episode dates, source links and listening markers. Topic markers do not attribute remarks to speakers.
+- [Benchmarks](https://theadsn.com/answers/benchmarks/data.json): Calculations include source observations and SEC filing URLs.
+- [Who captured the growth in ad revenue?](https://theadsn.com/answers/benchmarks/ad-growth/)
+- [How much of Google’s ad revenue comes from YouTube?](https://theadsn.com/answers/benchmarks/youtube-share/)
+- [How much revenue goes to advertising?](https://theadsn.com/answers/benchmarks/advertising-intensity/)
+- [What stops brands from handing ad budgets to an AI agent?](https://theadsn.com/answers/interviews/5398a30fa5af3722/): Varunram Ganesh · episode notes
+- [What counts as a conversion when an AI ad does the work?](https://theadsn.com/answers/interviews/829bc970cbfe0cb1/): Andrea Tortella · episode notes
+- [Why do daily habits matter to an ad business?](https://theadsn.com/answers/interviews/264b77d67a8b814f/): Rob Wilk · episode notes
+- [Can an AI search introduce a brand that the buyer never queried?](https://theadsn.com/answers/interviews/1bc3ed96187c9d9d/): Dan Taylor · transcript
+- [What does a brand buy beyond a creator’s reach?](https://theadsn.com/answers/interviews/abbc935b498ef3cb/): Jenny Rothenberg · episode notes
+- [What happens to retail media when a shopping agent skips the shelf?](https://theadsn.com/answers/interviews/6269a4c013a08e07/): Ari Paparo · episode notes
+- [When can humor help a B2B advertiser stand out?](https://theadsn.com/answers/interviews/e5ccaba09a23651f/): Jason Levin · episode notes
+- [Why does a dashcam network matter to physical AI?](https://theadsn.com/answers/interviews/f12d08a1d736d248/): Zach Greenberger · episode notes
+- [Who buys ads when AI makes production cheaper?](https://theadsn.com/answers/interviews/8bb2265790bf0885/): Eric Seufert · episode notes
+- [How can a B2B newsletter prove it reached potential customers?](https://theadsn.com/answers/interviews/5a7e586c7bee8e1f/): Adam Ryan · episode notes
+- [Where else does the branded search problem show up?](https://theadsn.com/answers/interviews/06f8d5564905e189/): Olivia Kory · transcript
+- [Why would a B2B creator run an event?](https://theadsn.com/answers/interviews/5f60b08e31b0a088/): Sam Khoury · episode notes
+- [Does self-service advertising have to start with small businesses?](https://theadsn.com/answers/interviews/7c973f8002f243b4/): Jeffrey Mayer · transcript
+- [Why would an ad platform turn down direct revenue?](https://theadsn.com/answers/interviews/e77fd32f04ccd1df/): Gokul Rajaram · transcript
+- [Can ads fix a fintech product that users will not pay for?](https://theadsn.com/answers/interviews/70e3ca8a7daf51ec/): Nik Milanović · transcript
+- [Why can a single engagement metric mislead a Snapchat advertiser?](https://theadsn.com/answers/interviews/89311532c1d1b8d5/): Patrick Harris · transcript
+- [How should a subscription service evaluate its ad business?](https://theadsn.com/answers/interviews/7b2fd3d6b26587de/): Per Sandell · episode notes
+- [What can a founder give up by raising venture capital?](https://theadsn.com/answers/interviews/8c8017587e359820/): Jesse Pujji · transcript
+
 ## ADSN earnings and advertising data
 - [Company filings and methodology](https://theadsn.com/answers/earnings/)
 - [ADSN advertising revenue comparison](https://theadsn.com/answers/earnings/benchmark.json): Google, Meta and Amazon, including underlying source links. YouTube is included in Google.
