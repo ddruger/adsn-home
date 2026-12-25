@@ -44,3 +44,9 @@
 - [Latest shows](https://theadsn.com/latest.json): Video IDs, titles and publication timestamps. YouTube watch links use https://www.youtube.com/watch?v= followed by the ID.
 - [Sitemap](https://theadsn.com/sitemap.xml)
 
+
+## Creators
+- [Why can a creator earn $4 when advertisers pay a $20 CPM?](https://theadsn.com/answers/youtube-rpm-vs-cpm/)
+- [What’s a fair price for a sponsored video?](https://theadsn.com/answers/creator-sponsorship-cpm/)
+- [Who paid for the views on a creator’s post?](https://theadsn.com/answers/creator-partnership-ads/)
+- [Did the creator drive every sale that used their code?](https://theadsn.com/answers/creator-promo-codes/)

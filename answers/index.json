@@ -571,7 +571,98 @@
       "example": "Assign 1,000 users to each experience. Over a month, ads bring in $200. If the ad group generates $150 less in other contribution and costs $75 more to serve, the test is down $25 even though it sold every impression offered.",
       "example_type": "hypothetical",
       "example_title": "How much habit can you afford to lose?"
+    },
+    {
+      "question": "Why can a creator earn $4 when advertisers pay a $20 CPM?",
+      "answer": "YouTube CPM measures advertiser spend per 1,000 ad impressions before revenue sharing. For long-form video, RPM measures creator revenue per 1,000 views after the split. A view can carry several ads or none.",
+      "url": "https://theadsn.com/answers/youtube-rpm-vs-cpm/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "YouTube Help · Ad revenue insights",
+        "url": "https://support.google.com/youtube/answer/9314357?hl=en"
+      },
+      "sources": [
+        {
+          "name": "YouTube Help · Ad revenue insights",
+          "url": "https://support.google.com/youtube/answer/9314357?hl=en"
+        }
+      ],
+      "caveat": "RPM can include memberships and Premium revenue. Direct sponsorships can sit outside it. For Shorts, YouTube uses engaged views for RPM.",
+      "adsn_take": "The first question we’d ask a creator quoting a CPM is “A thousand of what?”",
+      "related_guide": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+      "example": "A video gets 100,000 views and serves 30,000 ad impressions at a $20 CPM. Advertisers spent $600. If the creator’s total reported revenue is $400, RPM is $4. Dividing $4 by $20 tells you nothing about the platform’s cut.",
+      "example_type": "hypothetical",
+      "example_title": "Two different denominators"
+    },
+    {
+      "question": "What’s a fair price for a sponsored video?",
+      "answer": "Start with the views you expect by a specific date. Divide the fee by those views and multiply by 1,000. Compare that cost with similar deals, then check how many new customers you’d need to break even.",
+      "url": "https://theadsn.com/answers/creator-sponsorship-cpm/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "YouTube Help · Audience retention",
+        "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+      },
+      "sources": [
+        {
+          "name": "YouTube Help · Audience retention",
+          "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+        }
+      ],
+      "caveat": "Use the median for recent comparable videos. If only 60% of viewers reach the read, the cost per thousand viewers who reach it rises to about $83. Ask what paid usage and exclusivity cost separately.",
+      "adsn_take": "We’d take the retention chart at the sponsor timestamp over a screenshot of the subscriber count.",
+      "related_guide": "https://theadsn.com/answers/creator-partnership-ads/",
+      "example": "A creator with a million subscribers expects 100,000 views in 30 days. A $5,000 sponsor read costs $50 per thousand video views. At $25 of contribution per new customer, you need 200 additional customers to cover the fee.",
+      "example_type": "hypothetical",
+      "example_title": "The $5,000 read"
+    },
+    {
+      "question": "Who paid for the views on a creator’s post?",
+      "answer": "Ask for the organic and paid breakdown. On YouTube, brand partner access lets an advertiser see both sets of metrics and promote a creator’s video. A public view count alone can’t tell you how much distribution the creator delivered.",
+      "url": "https://theadsn.com/answers/creator-partnership-ads/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "YouTube Help · Brand partner access",
+        "url": "https://support.google.com/youtube/answer/15672082?hl=en"
+      },
+      "sources": [
+        {
+          "name": "YouTube Help · Brand partner access",
+          "url": "https://support.google.com/youtube/answer/15672082?hl=en"
+        }
+      ],
+      "caveat": "Check the date range and view definition for each report. One person can see both versions. Adding views won’t give you unique reach.",
+      "adsn_take": "If we paid for the last 300,000 views, we’d like them left out of the pitch for the next post.",
+      "related_guide": "https://theadsn.com/answers/creator-promo-codes/",
+      "example": "A brand pays $4,000 for a post that earns 80,000 organic views. It spends another $6,000 to buy 300,000 paid views. The organic fee works out to $50 per thousand organic views. The paid media cost is $20 per thousand paid views.",
+      "example_type": "hypothetical",
+      "example_title": "One post, two budgets"
+    },
+    {
+      "question": "Did the creator drive every sale that used their code?",
+      "answer": "A promo code counts orders that used a discount. To estimate additional orders from a paid creator campaign, randomly hold back a group from the promotion and compare purchase rates across everyone assigned to each group.",
+      "url": "https://theadsn.com/answers/creator-promo-codes/",
+      "published": "2026-12-24",
+      "topic": "Creators",
+      "source": {
+        "name": "Google Ads Help · Conversion Lift",
+        "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+      },
+      "sources": [
+        {
+          "name": "Google Ads Help · Conversion Lift",
+          "url": "https://support.google.com/google-ads/answer/12003020?hl=en"
+        }
+      ],
+      "caveat": "Count purchases with and without the code. Check uncertainty and code leakage. If both groups could see the organic post, the test measures the added effect of promotion only.",
+      "adsn_take": "We’d pay the agreed commission on qualifying orders. We’d use lift to decide whether to renew.",
+      "related_guide": "https://theadsn.com/answers/youtube-rpm-vs-cpm/",
+      "example": "Of 10,000 shoppers assigned to receive the ad, 460 buy. Of 10,000 held out, 400 buy. Even if 300 buyers used the code, the estimated lift is 60 orders. At $3,000 in spend, that’s $50 per estimated extra order.",
+      "example_type": "hypothetical",
+      "example_title": "Three hundred codes, sixty extra orders"
     }
   ]
 }
-
