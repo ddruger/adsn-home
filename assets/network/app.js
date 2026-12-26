@@ -8,7 +8,18 @@ knskHaCsY1E:['The Rundown','Meta’s play for the hardware crown'],
 ASEYVgCY1YM:['Ladies Who Launch','Run-on-ones, career advisors and unlimited PTO']};
 const local=new Set(Object.keys(names));
 const title=v=>names[v.id]||[/rundown/i.test(v.title)?'The Rundown':/ladies who launch/i.test(v.title)?'Ladies Who Launch':/30 minutes/i.test(v.title)?'30 Minutes':'ADSN',v.title];
-function image(v,lazy=false){const img=new Image();if(lazy)img.loading="lazy";img.src=local.has(v.id)?'/assets/network/'+v.id+(v.id==='waS8fSQKn3k'?'.webp':'.jpg'):'https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';img.alt='';return img}
+function image(v,lazy=false){
+ const img=new Image();img.alt='';img.width=1280;img.height=720;img.decoding='async';
+ if(lazy){img.loading='lazy';img.fetchPriority='low'}else{img.fetchPriority='high'}
+ if(local.has(v.id)){
+  const base='/assets/network/thumbs/'+v.id, large=v.id==='waS8fSQKn3k'?'/assets/network/'+v.id+'.webp':base+'-1280.webp';
+  img.sizes=lazy?'(max-width: 560px) 74vw, (max-width: 900px) 45vw, 23vw':'(max-width: 880px) 94vw, (max-width: 1500px) 62vw, 930px';
+  img.srcset=base+'-640.webp 640w, '+large+' 1280w';
+  img.src=base+'-640.webp';
+ }else{img.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg'}
+ img.dataset.videoId=v.id;
+ return img
+}
 const coverage = [[11,"https://www.linkedin.com/posts/theadsn_an-adsn-exclusive-airbnb-is-entering-activity-7528492920316874752-aaMd"],[25,"https://www.linkedin.com/posts/theadsn_breaking-news-adsn-can-confirm-that-samuel-activity-7525974817636999168-gN0j"],[46,"https://www.linkedin.com/posts/theadsn_boom-an-adsn-exclusive-elon-musk-has-activity-7520575717923958784-5yrS"],[55,"https://www.linkedin.com/posts/theadsn_breaking-kevel-just-raised-52-million-to-activity-7518723951955492865-w7eb"]];
 const news = {
 11:['People','Airbnb hires Per Sandell as VP of product'],
@@ -20,7 +31,7 @@ const newsPages={"11":"/news/per-sandell-airbnb/","25":"/news/samuel-bevan-opena
 for (const [id,url] of coverage){
  const [label,headline]=news[id];
  const card=document.createElement('a');card.className='newsitem';card.href=newsPages[id]||url;if(!newsPages[id]){card.target='_blank';card.rel='noopener'}
- card.innerHTML='<figure><img loading="lazy" src="/assets/network/'+id+'.webp" alt=""></figure><div><span class="label">'+label+'</span><h3>'+headline+'</h3><span class="original">Read story</span></div>';
+ card.innerHTML='<figure><img loading="lazy" decoding="async" fetchpriority="low" src="/assets/network/thumbs/'+id+'-480.webp" srcset="/assets/network/thumbs/'+id+'-480.webp 480w, /assets/network/thumbs/'+id+'-800.webp 800w" sizes="(max-width: 560px) 27vw, (max-width: 1500px) 23vw, 340px" alt=""></figure><div><span class="label">'+label+'</span><h3>'+headline+'</h3><span class="original">Read story</span></div>';
  $('#cards').append(card)
 }
 const carousel=$('#lineup');const arrows=$('.barlinks');
@@ -49,10 +60,11 @@ function select(v,user=false){
  $('.now b').textContent=v.id===queue[0].id?'Latest upload':'Replay';
  $('h1').textContent=headline;
  $('.yt').href='https://www.youtube.com/watch?v='+v.id;
- poster.querySelector('img').replaceWith(image(v));
+ const existingPoster=poster.querySelector('img');
+ if(existingPoster.dataset.videoId!==v.id)existingPoster.replaceWith(image(v));
  poster.querySelector('span').textContent='Play episode';
  tv.classList.remove("manual","error");if(ready){screenBox.classList.add("native");poster.hidden=true}screenBox.classList.remove('ready','blocked');
- if(ready)startTimer();else if(manualStart)screenBox.classList.add("blocked");
+ if(ready)startTimer();else screenBox.classList.add("blocked");
  $('#lineup').replaceChildren();
  for(const item of queue.filter(a=>a.id!==v.id)){
  const tile=document.createElement('button');tile.className='tile';tile.innerHTML='<figure><span class="smallplay"></span></figure><div class="show"></div><h3></h3>';tile.querySelector('figure').prepend(image(item,true));tile.querySelector('.show').textContent=title(item)[0];tile.querySelector('h3').textContent=title(item)[1];tile.onclick=()=>{engaged=true;select(item,true);if(!ready)handlePlay();tv.scrollIntoView()};$('#lineup').append(tile)}
@@ -64,10 +76,10 @@ function loadFeed(feed){
  queue=[...feed.videos,...Object.values(feed.shows||{}),...fallback.videos,...Object.values(fallback.shows)].filter(v=>v&&/^[\w-]{11}$/.test(v.id)&&v.title&&Number.isFinite(Date.parse(v.published))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)).filter(v=>!seen.has(v.id)&&seen.add(v.id));
  if(!current||queue[0].id!==current.id)select(queue[0])
 }
-const manualStart=matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
+const manualStart=matchMedia('(prefers-reduced-motion: reduce), (max-width: 880px)').matches || navigator.connection?.saveData || /^(slow-2g|2g|3g)$/.test(navigator.connection?.effectiveType||'');
 const clipOpen=()=>!!document.querySelector('#clip-player[open]');
 loadFeed(fallback);
-fetch('/latest.json',{cache:'no-store'}).then(r=>r.json()).then(loadFeed).catch(()=>{});
+fetch('/latest.json',{cache:'default'}).then(r=>r.json()).then(loadFeed).catch(()=>{});
 function unavailable(){poster.hidden=false;screenBox.classList.remove("native");
  tv.classList.add('error');screenBox.classList.remove('ready');blocked();poster.querySelector('span').textContent='Watch on YouTube'
 }
@@ -110,10 +122,20 @@ function loadPlayer(){
 let api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';api.onerror=unavailable;document.head.append(api);
 setTimeout(()=>{if(!ready)unavailable()},10000);
 }
-// Start muted after the first paint, leaving the native player controls if autoplay is blocked.
-if(!manualStart)requestAnimationFrame(()=>requestAnimationFrame(()=>{
- if(!loading){loading=true;loadPlayer()}
-}));
+// Keep desktop autoplay, but never let the third-party player compete with the initial page.
+ // On mobile, slow connections and reduced-motion devices the poster stays click-to-play.
+function scheduleAutoplay(){
+ if(manualStart)return;
+ const launch=()=>{if(!loading&&!engaged&&!document.hidden&&!clipOpen()){loading=true;loadPlayer()}};
+ const observe=()=>{
+  if(!('IntersectionObserver' in window)){launch();return}
+  const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();launch()}},{threshold:.25});
+  observer.observe(screenBox)
+ };
+ const idle=()=>setTimeout(()=>{'requestIdleCallback' in window?requestIdleCallback(observe,{timeout:2000}):observe()},1200);
+ if(document.readyState==='complete')idle();else window.addEventListener('load',idle,{once:true})
+}
+scheduleAutoplay();
 const daily=$('.daily'),items=Array.from(daily.querySelectorAll('.story')),reader=document.createElement('section');
 reader.className='reader';daily.insertBefore(reader,$('.invite'));
 function attach(issue){
@@ -148,5 +170,5 @@ function attach(issue){
  }
  })
 }
-fetch('/daily/editions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Daily archive unavailable');return r.json()}).then(d=>{if(Array.isArray(d))attach(d[0])}).catch(()=>{});
+fetch('/daily/editions.json',{cache:'default'}).then(r=>{if(!r.ok)throw Error('Daily archive unavailable');return r.json()}).then(d=>{if(Array.isArray(d))attach(d[0])}).catch(()=>{});
 setInterval(()=>{if(ready&&player?.isMuted) soundLabel(player.isMuted())},800);
