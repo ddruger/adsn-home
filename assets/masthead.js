@@ -56,3 +56,9 @@
   });
   matchMedia('(max-width:920px)').addEventListener('change',()=>toggle(false));
 })();
+
+if (/^\/(?:daily|news|episodes|guests|clips)\//.test(location.pathname)) {
+  const script=document.createElement('script');
+  script.src='/assets/share.js?v=1';
+  document.head.append(script);
+}

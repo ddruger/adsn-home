@@ -133,6 +133,7 @@ function attach(issue){
  items.forEach(a=>a.style.display='none');$('.read').style.display='none';
  reader.innerHTML='<button class="back">All headlines</button><h2></h2>';
  reader.querySelector('h2').textContent=story.title;
+ window.adsnShare?.(reader,el.getAttribute('href'),story.title,'story');
  for(const part of doc.querySelectorAll('p:not(.tag),.sources')){
  let p=document.createElement('p');if(part.classList.contains('sources'))p.className='sources';
  for(const child of part.childNodes){

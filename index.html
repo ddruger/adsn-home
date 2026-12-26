@@ -80,17 +80,17 @@ html:has(#clip-player[open]){overflow:hidden}
 <a href="/answers/creator-sponsorship-cpm/"><span class="label">Creators</span>What’s a sponsorship worth per thousand views?</a>
 </div></section>
 <section class="block" id="clips" aria-label="ADSN clips">
-<div class="head"><h2>Clips</h2><div role="navigation" aria-label="More clips"><a href="https://www.instagram.com/adsnonig/reels/">Reels ↗</a><a href="https://www.youtube.com/@theadsn/shorts">Shorts ↗</a></div></div>
+<div class="head"><h2>Clips</h2><div role="navigation" aria-label="More clips"><a href="/clips/access-denied/">Drama ↗</a><a href="https://www.instagram.com/adsnonig/reels/">Reels ↗</a><a href="https://www.youtube.com/@theadsn/shorts">Shorts ↗</a></div></div>
 <div class="clip-list">
-<a href="/adsys/opening.mp4" id="adsys-opening" data-playback="/assets/clips/opening.mp4" aria-haspopup="dialog"><figure><img loading="lazy" src="/adsys/greg.jpg" alt=""></figure><small>ADSYs · AI musical</small><strong>Greg Lieber opens the ADSYs</strong></a>
-<a href="/unwrapped/assets/druger-theme.mp4" id="druger-bts" data-playback="/assets/clips/theme.mp4" aria-haspopup="dialog"><figure><img loading="lazy" src="/unwrapped/assets/druger-theme.webp" alt=""></figure><small>Behind the scenes</small><strong>Daniel Druger has range</strong></a>
+<a href="/adsys/opening.mp4" id="adsys-opening" data-page="/clips/adsys-opening/" data-playback="/assets/clips/opening.mp4" aria-haspopup="dialog"><figure><img loading="lazy" src="/adsys/greg.jpg" alt=""></figure><small>ADSYs · AI musical</small><strong>Greg Lieber opens the ADSYs</strong></a>
+<a href="/unwrapped/assets/druger-theme.mp4" id="druger-bts" data-page="/clips/druger-bts/" data-playback="/assets/clips/theme.mp4" aria-haspopup="dialog"><figure><img loading="lazy" src="/unwrapped/assets/druger-theme.webp" alt=""></figure><small>Behind the scenes</small><strong>Daniel Druger has range</strong></a>
 </div>
 <div role="navigation" id="follow" aria-label="Follow ADSN"><b>Follow ADSN</b><a rel="me" href="https://x.com/The_ADSN">X</a><a rel="me" href="https://www.linkedin.com/company/theadsn/">LinkedIn</a><a rel="me" href="https://www.instagram.com/adsnonig/">Instagram</a><a rel="me" href="https://www.youtube.com/@theadsn">YouTube</a></div>
 </section>
 <section class="block" id="news"><div class="head"><h2>News Desk</h2><a class="source" href="/news/">All stories →</a></div><div class="newsgrid" id="cards"></div><noscript><ul><li><a href="/news/per-sandell-airbnb/">Airbnb hires Per Sandell as VP of product</a></li><li><a href="/news/samuel-bevan-openai/">Sam Bevan leaves Spotify for OpenAI to lead scaled ad solutions</a></li><li><a href="/news/peter-sellis-x/">Peter Sellis takes the top product job at X</a></li><li><a href="/news/kevel-52m-retail-media/">Kevel raises $52 million to expand its retail media business</a></li></ul></noscript></section>
 <section class="block" id="shows"><div class="head"><h2><a href="/episodes/">On demand</a></h2><a class="source" href="/episodes/">Explore all episodes →</a><div class="barlinks"><button aria-label="Previous shows">‹</button><button aria-label="Next shows">›</button></div></div><div class="list" id="lineup"></div><noscript><ul><li><a href="https://www.youtube.com/watch?v=waS8fSQKn3k">30 Minutes: Imagination &amp; Creativity 100x The Value Of Marketers In An AI World</a></li><li><a href="https://www.youtube.com/watch?v=371zqhLL3DA">30 Minutes: 95% of people don&#x27;t pay for AI, Andrea Tortella put up $1.5M so you never have to</a></li><li><a href="https://www.youtube.com/watch?v=xGXLG3WE2HQ">30 Minutes | Yahoo&#x27;s Comeback and the Power of Daily Habits</a></li><li><a href="https://www.youtube.com/watch?v=knskHaCsY1E">ADSN Rundown | Meta&#x27;s Play for The Hardware Crown and New Media: Small TAM, Big Influence</a></li></ul></noscript></section>
 </main>
-<footer><p style="max-width:680px;margin:24px auto;padding:0 24px;text-align:center;font-size:16px;line-height:1.5">ADSN covers the business of advertising. Watch interviews with marketers and founders, follow industry moves and read ADSN Daily every weekday.</p><img src="/assets/network/banner.jpg" loading="lazy" alt="ADSN. Where monetization meets marketing."><div class="wrap head"><a href="https://theadsn.com/adsys/">ADSYs</a><a href="https://theadsn.com/daily/#archive">Daily archive</a><a href="https://www.youtube.com/@theadsn">Watch on YouTube</a><a href="/episodes/">Watch</a><a href="/news/">News</a><a href="/about/">About ADSN</a><a href="/llms.txt">For agents</a><a href="#home">Back to top</a><a href="/sponsor/">Sponsor</a></div></footer>
+<footer><p style="max-width:680px;margin:24px auto;padding:0 24px;text-align:center;font-size:16px;line-height:1.5">ADSN covers the business of advertising. Watch interviews with marketers and founders, follow industry moves and read ADSN Daily every weekday.</p><img src="/social/adsn-paper.jpg" loading="lazy" alt="ADSN. Where monetization meets marketing."><div class="wrap head"><a href="https://theadsn.com/adsys/">ADSYs</a><a href="https://theadsn.com/daily/#archive">Daily archive</a><a href="https://www.youtube.com/@theadsn">Watch on YouTube</a><a href="/episodes/">Watch</a><a href="/news/">News</a><a href="/about/">About ADSN</a><a href="/llms.txt">For agents</a><a href="#home">Back to top</a><a href="/sponsor/">Sponsor</a></div></footer>
 <script data-endpoint="https://adsn-signup.vercel.app/api/signup">(() => {
   const lists = {
     adsys: ['The ADSYs', 'Who takes home an ADSY?', 'Get the winners in your inbox as we reveal them.', 'Send me the winners'],
@@ -103,6 +103,7 @@ html:has(#clip-player[open]){overflow:hidden}
   const root = host.attachShadow({mode:'open'});
   root.innerHTML = `<style>
   *{box-sizing:border-box}
+  [hidden]{display:none!important}
   dialog{width:min(440px,calc(100vw - 28px));max-height:90dvh;padding:clamp(24px,6vw,38px);border:0;border-top:6px solid #c90912;border-radius:16px;background:#fff;color:#121212;font:16px/1.4 Inter,Arial,sans-serif;text-align:left;box-shadow:0 24px 100px #0004}
   dialog::backdrop{background:#09090cba}
   strong{display:block;letter-spacing:.12em;font-size:12px;text-transform:uppercase;color:#bd161c;padding-right:26px}
@@ -121,6 +122,11 @@ html:has(#clip-player[open]){overflow:hidden}
   #error:empty{display:none}
   @media(max-height:660px){dialog{padding:18px 22px}h2{font-size:25px;margin:10px 0}label{margin-top:8px}p{margin-bottom:10px}input{padding:9px}#submit{margin-top:14px}}
   #error{font-size:14px;color:#ad1319;margin:12px 0 0}
+  dialog.daily{background:#f6eee2;color:#112544;border:1px solid #11254445;border-top:5px solid #bc1917;border-radius:8px;font-family:ADSN,Arial,sans-serif}
+  .daily strong{font-weight:800;color:#bc1917}
+  .daily p{color:#112544}.daily #submit{background:#bc1917}
+  #read{display:block;text-align:center;padding:12px;background:#112544;color:white;text-decoration:none;border-radius:6px;font-weight:700}
+  #read[hidden],label[hidden]{display:none!important}
   </style><dialog aria-labelledby="title" aria-describedby="note">
   <button id="close" aria-label="Close">×</button><strong></strong>
   <h2 id="title" tabindex="-1"></h2><p id="note"></p>
@@ -130,7 +136,7 @@ html:has(#clip-player[open]){overflow:hidden}
     <label>Company<input name="company" maxlength="120" autocomplete="organization" pattern=".*\\S.*"></label>
     <input name="website" hidden tabindex="-1" autocomplete="off">
     <button id="submit">Sign up</button><small>Unsubscribe anytime.</small><p role="alert" id="error"></p>
-  </form></dialog>`;
+  </form><a hidden id="read" href="/daily/">Read the latest Daily →</a></dialog>`;
   document.body.append(host);
   const $ = selector => root.querySelector(selector);
   const dialog = $('dialog'), form = $('form'), submit = $('#submit');
@@ -154,6 +160,19 @@ html:has(#clip-player[open]){overflow:hidden}
       submit.textContent = action;
       $('#note').textContent = note;
       $('#error').textContent = '';
+      const daily = list === 'daily';
+      dialog.classList.toggle('daily', daily);
+      $('#read').hidden = true;
+      if (daily) {
+        $('#title').textContent = 'Both sides of the table.';
+        $('#note').textContent = 'Three minutes on the business of ads, every weekday. Free.';
+        submit.textContent = 'Get the Daily free';
+      }
+      for (const key of ['name', 'company']) {
+        const field = form.elements.namedItem(key);
+        field.disabled = field.parentElement.hidden = daily;
+      }
+      form.elements.namedItem('name').required = !daily;
       form.elements.company.required = list === 'irl';
       form.elements.company.parentElement.firstChild.textContent = list === 'irl' ? 'Company' : 'Company (optional)';
     }
@@ -193,16 +212,20 @@ html:has(#clip-player[open]){overflow:hidden}
       form.reset(); form.hidden = true;
       $('#title').textContent = 'Check your inbox';
       $('#note').textContent = 'If you receive a confirmation email, follow the link to finish signing up for ' + lists[list][0] + '.';
+      if (list === 'daily') {
+        $('#note').textContent = 'If you get a confirmation email, tap the link to finish signing up for ADSN Daily.';
+        $('#read').hidden = false;
+      }
       $('#title').focus();
     } catch {
       $('#error').textContent = 'We couldn’t confirm your signup. Please try again.';
     } finally {
-      pending = submit.disabled = false; submit.textContent = lists[list][3];
+      pending = submit.disabled = false; submit.textContent = list === 'daily' ? 'Get the Daily free' : lists[list][3];
     }
   };
 })();
 </script>
-<script src="/assets/network/app.js?v=growth1"></script><dialog id="clip-player" aria-labelledby="clip-heading"><div><strong id="clip-heading"></strong><button aria-label="Close clip" type="button">×</button></div><footer><output aria-live="polite"></output><a hidden target="_blank" rel="noopener">Open original</a></footer></dialog>
+<script src="/assets/share.js?v=1"></script><script src="/assets/network/app.js?v=sharing1"></script><dialog id="clip-player" aria-labelledby="clip-heading"><div><strong id="clip-heading"></strong><button aria-label="Close clip" type="button">×</button></div><footer><output aria-live="polite"></output><a hidden target="_blank" rel="noopener">Open original</a></footer></dialog>
 <script>
 (()=>{
  const modal=document.getElementById('clip-player');
@@ -262,6 +285,8 @@ html:has(#clip-player[open]){overflow:hidden}
    active=v;
    heading.textContent=link.querySelector('strong').textContent;
    direct.href=link.href;
+   modal.querySelector('.adsn-tools')?.remove();
+   window.adsnShare?.(modal,link.dataset.page,heading.textContent,'clip');
    modal.classList.toggle('portrait',link.id==='adsys-opening');
    prepare('auto');
    if(v.error)v.load();

@@ -38,6 +38,7 @@
   const root = host.attachShadow({mode:'open'});
   root.innerHTML = `<style>
   *{box-sizing:border-box}
+  [hidden]{display:none!important}
   dialog{width:min(440px,calc(100vw - 28px));max-height:90dvh;padding:clamp(24px,6vw,38px);border:0;border-top:6px solid #c90912;border-radius:16px;background:#fff;color:#121212;font:16px/1.4 Inter,Arial,sans-serif;text-align:left;box-shadow:0 24px 100px #0004}
   dialog::backdrop{background:#09090cba}
   strong{display:block;letter-spacing:.12em;font-size:12px;text-transform:uppercase;color:#bd161c;padding-right:26px}
@@ -56,6 +57,11 @@
   #error:empty{display:none}
   @media(max-height:660px){dialog{padding:18px 22px}h2{font-size:25px;margin:10px 0}label{margin-top:8px}p{margin-bottom:10px}input{padding:9px}#submit{margin-top:14px}}
   #error{font-size:14px;color:#ad1319;margin:12px 0 0}
+  dialog.daily{background:#f6eee2;color:#112544;border:1px solid #11254445;border-top:5px solid #bc1917;border-radius:8px;font-family:ADSN,Arial,sans-serif}
+  .daily strong{font-weight:800;color:#bc1917}
+  .daily p{color:#112544}.daily #submit{background:#bc1917}
+  #read{display:block;text-align:center;padding:12px;background:#112544;color:white;text-decoration:none;border-radius:6px;font-weight:700}
+  #read[hidden],label[hidden]{display:none!important}
   </style><dialog aria-labelledby="title" aria-describedby="note">
   <button id="close" aria-label="Close">×</button><strong></strong>
   <h2 id="title" tabindex="-1"></h2><p id="note"></p>
@@ -65,7 +71,7 @@
     <label>Company<input name="company" maxlength="120" autocomplete="organization" pattern=".*\\S.*"></label>
     <input name="website" hidden tabindex="-1" autocomplete="off">
     <button id="submit">Sign up</button><small>Unsubscribe anytime.</small><p role="alert" id="error"></p>
-  </form></dialog>`;
+  </form><a hidden id="read" href="/daily/">Read the latest Daily →</a></dialog>`;
   document.body.append(host);
   const $ = selector => root.querySelector(selector);
   const dialog = $('dialog'), form = $('form'), submit = $('#submit');
@@ -89,6 +95,19 @@
       submit.textContent = action;
       $('#note').textContent = note;
       $('#error').textContent = '';
+      const daily = list === 'daily';
+      dialog.classList.toggle('daily', daily);
+      $('#read').hidden = true;
+      if (daily) {
+        $('#title').textContent = 'Both sides of the table.';
+        $('#note').textContent = 'Three minutes on the business of ads, every weekday. Free.';
+        submit.textContent = 'Get the Daily free';
+      }
+      for (const key of ['name', 'company']) {
+        const field = form.elements.namedItem(key);
+        field.disabled = field.parentElement.hidden = daily;
+      }
+      form.elements.namedItem('name').required = !daily;
       form.elements.company.required = list === 'irl';
       form.elements.company.parentElement.firstChild.textContent = list === 'irl' ? 'Company' : 'Company (optional)';
     }
@@ -124,11 +143,15 @@
       form.reset(); form.hidden = true;
       $('#title').textContent = 'Check your inbox';
       $('#note').textContent = 'If you receive a confirmation email, follow the link to finish signing up for ' + lists[list][0] + '.';
+      if (list === 'daily') {
+        $('#note').textContent = 'If you get a confirmation email, tap the link to finish signing up for ADSN Daily.';
+        $('#read').hidden = false;
+      }
       $('#title').focus();
     } catch {
       $('#error').textContent = 'We couldn’t confirm your signup. Please try again.';
     } finally {
-      pending = submit.disabled = false; submit.textContent = lists[list][3];
+      pending = submit.disabled = false; submit.textContent = list === 'daily' ? 'Get the Daily free' : lists[list][3];
     }
   };
 })();

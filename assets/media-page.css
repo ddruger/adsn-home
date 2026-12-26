@@ -1,0 +1,32 @@
+.media-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto 1fr;gap:28px clamp(32px,6vw,84px);max-width:1060px;margin:auto;align-items:start}
+.media-layout .intro{grid-column:2;grid-row:1}
+.media-layout .growth-title{font-size:clamp(40px,5.4vw,70px)}
+.media-layout p:not(.growth-kicker){font-size:clamp(17px,1.5vw,20px);line-height:1.5}
+.media-layout .art{grid-area:1/1/3/2;text-align:center}
+.media-layout img,.media-layout video{display:block;width:100%;height:auto;max-height:76svh;object-fit:contain;margin:auto}
+.media-layout video{background:#101010;border-radius:6px}
+.media-layout .posts{grid-area:2/2;min-width:0}
+.media-layout .posts h2{font-size:26px;letter-spacing:-.045em}
+.media-layout .action-row,.platforms,.downloads{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0 0}
+.media-layout .action-row a{flex:1 0 auto;padding:12px 15px;font-size:15px}
+.media-layout .outline,.platforms button{font:700 15px ADSN,Arial,sans-serif;background:none;text-align:center;border:1px solid var(--rule);border-radius:4px;padding:12px 16px;min-height:46px;display:grid;place-items:center}
+.platforms{margin:12px 0}
+.platforms button[aria-pressed=true]{color:white;background:#112544}
+.posts textarea:not([hidden]){display:block;width:100%;border:1px solid var(--rule);background:#fffdf7;border-radius:5px;font:16px/1.48 ADSN,Arial,sans-serif;padding:15px;resize:vertical;color:#112544}
+.posts textarea[hidden]{display:none}
+.downloads{justify-content:space-evenly;margin-top:8px}
+.downloads a,details summary,.clip .posts>a{font-weight:700;cursor:pointer;font-size:15px;padding:12px 0}
+details summary{border-top:1px solid var(--rule);list-style:none}
+details video{max-width:300px}
+.media-layout details p{font-size:14px;margin-top:10px}
+.clip .more-clip{display:block;border-block:1px solid var(--rule);margin:22px 0;padding:20px 0}
+.more-clip strong{display:block;font-size:23px;line-height:1.24;letter-spacing:-.04em;margin:6px 0}
+.clip .adsn-tools{margin:0}
+@media(max-width:760px){
+ .media-layout{display:flex;flex-direction:column;gap:22px}
+ .media-layout>*{width:100%}
+ .media-layout .art{max-width:390px;align-self:center}
+ .media-layout .growth-title{margin:8px 0 12px}
+ .media-layout .action-row a{font-size:14px;padding:12px 10px}
+ .clip video{max-height:57svh}
+}
