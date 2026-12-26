@@ -168,5 +168,67 @@
     "insight": "The segment with restaurant owner Dante DiCicco describes how a platform embedded in a restaurant’s operations can learn what operators need and turn that feedback into new features.",
     "take": "Compare an integrated feature with a specialist tool on time to first use, repeat use by staff and the manual work each removes during a busy shift.",
     "seconds": 2612
+  },
+  "e419333523da92fc": {
+    "guest": "Harry Campbell",
+    "question": "What does fleet size miss when comparing robotaxi operators?",
+    "insight": "Driverless Digest founder Harry Campbell contrasts Waymo’s operating experience with Tesla’s larger vehicle fleet. For Tesla, that scale matters to the robotaxi comparison only if it can translate into fully autonomous service.",
+    "take": "Compare completed driverless trips per active vehicle across comparable service areas. Include the hours each service actually runs so vehicle count does not stand in for availability."
+  },
+  "a6bd7355b966afc6": {
+    "guest": "Julia Knight",
+    "question": "What should a brand have before it builds a creator distribution program?",
+    "insight": "In Julia Knight’s interview, Citizen’s flow of user-submitted videos provided a steady supply of material to distribute with local creator accounts. The discussion highlights how much harder that approach is for brands without a comparable source of content.",
+    "take": "Before recruiting creators, spend two weeks counting how many usable stories your team can reliably source from customers or the product itself. Build the program around that cadence.",
+    "seconds": 1098
+  },
+  "13a3ff905a88448f": {
+    "guest": "George Zhou",
+    "question": "Which parts of founder-led marketing are easiest to hand to AI?",
+    "insight": "In the March interview with BUFFS co-founder George Zhou, drafting scripts, planning and scheduling content are examples of work AI can assist. The founder stays involved where the work depends on personal relationships and how he comes across on social media.",
+    "take": "Use AI to prepare the calendar and a first draft. Have the founder supply the actual product story and handle the replies, then compare time saved and the quality of customer conversations.",
+    "seconds": 791
+  },
+  "d9b92e21e41b6c08": {
+    "guest": "Bryan Kim",
+    "question": "Where can a brand influence a purchase before a shopping agent acts?",
+    "insight": "The Bryan Kim segment considers an agent that acts on preferences the customer already holds. In that scenario, brand advertising can influence a purchase by shaping the preferences a person brings to the agent.",
+    "take": "Measure how often buyers name or save a brand before delegating a purchase. Compare exposed and unexposed groups to see whether a campaign changes those starting preferences.",
+    "seconds": 1615
+  },
+  "bc4e50e6c88a12cb": {
+    "guest": "Ben Putley",
+    "question": "When is a creator better off sending viewers to a site they own?",
+    "insight": "The Ben Putley segment explores a model where creators use large platforms for discovery and sell ads on their own sites. Automated negotiations could make those direct sales easier for a small publisher to run.",
+    "take": "Compare net ad revenue per thousand people reached on the discovery platform. Account for how many click through and what it costs to host and sell the inventory on your own site.",
+    "seconds": 2930
+  },
+  "fef031869d0349df": {
+    "guest": "Steven Liss",
+    "question": "What could an AI conversation add to contextual advertising?",
+    "insight": "The Steven Liss segment describes AI answer engines intercepting some visits to the open web while creating a new place for contextual ads. A conversation gives advertisers context they can use to tailor both targeting and creative.",
+    "take": "Run the same offer as a fixed message and as copy tailored to the task. Compare incremental completions and track how often the tailored version introduces an unsupported claim.",
+    "seconds": 2480
+  },
+  "7ce4cd6446607cb4": {
+    "guest": "Eric Seufert",
+    "question": "Why might retailers prefer to run shopping agents inside their own stores?",
+    "insight": "The Eric Seufert segment makes a case for agent-assisted purchases happening on retailers’ own platforms. It points to the pressure that outside agents’ transaction fees can put on retailer margins.",
+    "take": "Pilot an outside agent on a subset of products. Measure contribution after fees and returns, then compare with a holdout to see how many orders the agent actually added.",
+    "seconds": 2786
+  },
+  "aa178d0b01008cbf": {
+    "guest": "Mike Khristo",
+    "question": "How can a founder use an AI coding tool before writing code?",
+    "insight": "The Mike Khristo segment describes using Claude Code’s planning mode to interview a founder about an idea. The tool asks questions to clarify what the founder wants to build before putting together a plan.",
+    "take": "Have the tool ask for the intended user, the smallest useful workflow and how success will be checked. Use those answers to agree on a prototype that one user can try.",
+    "seconds": 2169
+  },
+  "d2f9d3830fd607bb": {
+    "guest": "Ari Paparo",
+    "question": "Why might an independent ad exchange need new publisher tools?",
+    "insight": "The Ari Paparo interview considers a scenario where Google Ads demand can flow through multiple exchanges. An independent AdX would then need to compete for publishers using rival ad servers, where it had little reason to build tools before.",
+    "take": "When weighing a new exchange, measure incremental bids and net yield after fees and latency. Check whether its integration is worth maintaining once buyers can access the same demand elsewhere.",
+    "seconds": 746
   }
 }
