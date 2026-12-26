@@ -10,6 +10,8 @@ class TestCharts(unittest.TestCase):
         out=render([batch]+old)
         for p in pages:
             self.assertIn('Sample &amp; test',out[p])
+            self.assertIn('href="/research/graphics/test-1.png"',out[p])
+            self.assertIn('srcset="/research/graphics/test-1-400.webp 1x, /research/graphics/test-1-720.webp 2x"',out[p])
             self.assertEqual(out[p].count('class="chart-art"'),4 if p!=pages[-1] else sum(len(b['cards']) for b in old)+1)
         fourth=[c for b in old for c in b['cards']][3]['src']
         self.assertNotIn(fourth,out[pages[0]])

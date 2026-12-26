@@ -10,7 +10,7 @@
     touch.rel='apple-touch-icon';touch.href='/assets/apple-touch-icon.png?v=red1';document.head.append(touch);
   }
   const guide=bar.querySelector('#guide');
-  const primary=[["/episodes/","Watch"],["/daily/","Daily"],["/news/","News"],["/research/","Research"],["/IRL/","IRL"],["/ventures/","Ventures"]];
+  const primary=[["/episodes/","Watch"],["/daily/","Daily"],["/news/","News"],["/research/","Research"],["/IRL/","IRL"],["/ventures/","Ventures"],["/sponsor/","Sponsor"]];
   const secondary=[['/about/','About'],['/sponsor/','Sponsor']];
   const pagePath=location.pathname.replace(/index\.html$/,'');
   const section=pagePath.startsWith('/answers/')?'/research/':pagePath;
@@ -62,3 +62,4 @@ if (/^\/(?:daily|news|episodes|guests|clips)\//.test(location.pathname)) {
   script.src='/assets/share.js?v=1';
   document.head.append(script);
 }
+
