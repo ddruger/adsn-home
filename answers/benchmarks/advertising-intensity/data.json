@@ -3,7 +3,7 @@
   "url": "https://theadsn.com/answers/benchmarks/advertising-intensity/",
   "title": "How much revenue goes to advertising?",
   "answer": "2025 · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to 4.11% of revenue.",
-  "method": "Unweighted median of advertising expense divided by total revenue. We use the same twelve companies with continuous calendar-year data from 2021 through 2025. Only complete years appear. We exclude broader marketing measures. Accounting policies vary. This selected panel does not estimate media spend or an industry norm.",
+  "method": "Unweighted median of advertising expense divided by total revenue. We use the same twelve companies with continuous calendar-year data since 2021. Only complete years appear. We exclude broader marketing measures. Accounting policies vary. This selected panel does not estimate media spend or an industry norm.",
   "observations": [
     {
       "period": "annual",
