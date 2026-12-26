@@ -8,7 +8,7 @@ knskHaCsY1E:['The Rundown','Meta’s play for the hardware crown'],
 ASEYVgCY1YM:['Ladies Who Launch','Run-on-ones, career advisors and unlimited PTO']};
 const local=new Set(Object.keys(names));
 const title=v=>names[v.id]||[/rundown/i.test(v.title)?'The Rundown':/ladies who launch/i.test(v.title)?'Ladies Who Launch':/30 minutes/i.test(v.title)?'30 Minutes':'ADSN',v.title];
-function image(v,lazy=false){const img=new Image();if(lazy)img.loading="lazy";img.src=local.has(v.id)?'/assets/network/'+v.id+'.jpg':'https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';img.alt='';return img}
+function image(v,lazy=false){const img=new Image();if(lazy)img.loading="lazy";img.src=local.has(v.id)?'/assets/network/'+v.id+(v.id==='waS8fSQKn3k'?'.webp':'.jpg'):'https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';img.alt='';return img}
 const coverage = [[11,"https://www.linkedin.com/posts/theadsn_an-adsn-exclusive-airbnb-is-entering-activity-7528492920316874752-aaMd"],[25,"https://www.linkedin.com/posts/theadsn_breaking-news-adsn-can-confirm-that-samuel-activity-7525974817636999168-gN0j"],[46,"https://www.linkedin.com/posts/theadsn_boom-an-adsn-exclusive-elon-musk-has-activity-7520575717923958784-5yrS"],[55,"https://www.linkedin.com/posts/theadsn_breaking-kevel-just-raised-52-million-to-activity-7518723951955492865-w7eb"]];
 const news = {
 11:['People','Airbnb hires Per Sandell as VP of product'],

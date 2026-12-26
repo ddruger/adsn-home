@@ -18,7 +18,7 @@ def grid(cards, archive=False):
         if not title.strip() or not alt.strip():
             raise ValueError("Missing caption")
         stem = src.rsplit(".", 1)[0]
-        rows.append(f'<figure><a class="chart-art" href="{src}"><img loading="{"lazy" if archive else "eager"}" width="1080" height="1350" decoding="async" srcset="{stem}-400.webp 1x, {stem}-720.webp 2x" src="{stem}-400.webp" alt="{escape(alt)}"></a><figcaption><a href="{escape(link)}">{escape(title)} ↗</a></figcaption></figure>')
+        rows.append(f'<figure><a class="chart-art" href="{escape(link)}"><img loading="{"lazy" if archive else "eager"}" width="1080" height="1350" decoding="async" fetchpriority="{"high" if not rows and not archive else "auto"}" srcset="{stem}-400.webp 1x, {stem}-720.webp 2x" src="{stem}-400.webp" alt="{escape(alt)}"></a><figcaption><a href="{escape(link)}">{escape(title)} ↗</a><a class="chart-original" href="{src}" aria-label="Full-size image for {escape(title)}">Full-size image</a></figcaption></figure>')
     return '<div class="chart-grid'+(' archive' if archive else '')+'">\n'+'\n'.join(rows)+'\n</div>'
 
 def render(batches):
