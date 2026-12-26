@@ -48,7 +48,7 @@ def with_charts(html, route, batches):
             pos = html.index('</h1>')+5
         block = '<!-- data-charts -->'
         if route.endswith('/advertising-intensity/') and anchor.startswith('annual-'):
-            block += '<p class="annual-note"><strong>Full calendar year.</strong> We add a year once all 12 companies report both advertising expense and revenue for January through December.</p>'
+            block += '<p class="annual-note"><strong>Full calendar year.</strong> We add a year once all 12 companies report both advertising expense and revenue for January through December. <a href="/answers/benchmarks/trailing-12-months/#ad-expense">See trailing 12-month rankings →</a></p>'
         block += '<div class="period-charts">'
         for c in cards:
             stem = c['src'].rsplit('.',1)[0]

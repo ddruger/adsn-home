@@ -1,4 +1,5 @@
 """Build ADSN original research from archived public evidence. No network access."""
+import trailing
 import json, re, statistics, math
 from pathlib import Path
 from html import escape as e
@@ -79,9 +80,19 @@ for y in sorted({int(x['end'][:4]) for x in obs if x['period']=='annual'},revers
     group.sort(key=lambda x:x['share_pct'])
     intensity.append(dict(period='annual',start=annual(y)[1],end=annual(y)[2],median_pct=round(statistics.median(x['share_pct'] for x in group),4),companies=group))
 def label(r): return r['end'][:4] if r['period']=='annual' else 'Q'+str(int(r['end'][5:7])//3)+' '+r['end'][:4]
+rolling=trailing.build(obs)
+rolling_body,rolling_method=trailing.render(rolling)
+rolling_title="Trailing 12-month rankings"
+rolling_intro="Compare ad revenue and spending across companies with matching reporting dates. Each ranking shows its latest comparable period."
+publish('benchmarks/trailing-12-months',rolling_title,rolling_intro,rolling_body,dict(method=rolling_method,observations=rolling))
 def benchmark(slug,title,method,rows,render):
     assert rows
     body='<section id="method"><h2>How ADSN calculated it</h2><p>'+e(method)+'</p><small>Dollar amounts are in billions. Select any amount for the filing. Percentages use unrounded inputs.</small></section>'
+    category={'ad-growth':'ad_revenue','advertising-intensity':'ad_expense','youtube-share':'youtube_ads'}[slug]
+    latest=next((v for v in rolling if v['metric']==category),None)
+    if latest:
+        notice='<p class="take" style="padding:18px 22px"><a href="'+latest['url']+'"><b>Trailing 12 months through '+date.fromisoformat(latest['end']).strftime('%B %Y')+' →</b></a><br>'+e(latest['answer'])+'</p>'
+        body=notice+body
     for r in rows:
         anchor=r['period']+'-'+r['end']
         r['url']=base+'benchmarks/'+slug+'/#'+anchor
@@ -97,7 +108,7 @@ def mix(r):
     return (f"{label(r)} · YouTube generated {r['share_pct']:.2f}% of Google’s advertising revenue.",table(['YouTube ads','Google ads'],[[cell(yt),cell(google)]]))
 def ratio(r):
     return (f"{label(r)} · The median company in ADSN’s fixed panel of 12 reported advertising expense equal to {r['median_pct']:.2f}% of revenue.",table(['Company','Ad expense','Revenue','Ratio'],[[e(x['company']),*map(cell,x['inputs']),f"{x['share_pct']:.2f}%"] for x in r['companies']]))
-bench=[
+bench=[dict(title=rolling_title,url=trailing.URL,latest=rolling_intro,json=trailing.URL+'data.json'),
 benchmark('ad-growth','Who captured the growth in ad revenue?','Each company’s change in advertising revenue divided by the combined change for Google, Meta and Amazon. We compare identical calendar periods a year apart and show periods of positive net growth only. A decline can produce a negative share. YouTube is already in Google. This measures growth within the three companies, not global market share.',growth,dollars),
 benchmark('youtube-share','How much of Google’s ad revenue comes from YouTube?','YouTube advertising revenue divided by Google advertising revenue for the same reporting period. Excludes YouTube subscriptions and other non-ad sales. The denominator includes YouTube.',video,mix),
 benchmark('advertising-intensity','How much revenue goes to advertising?','Unweighted median of advertising expense divided by total revenue. We use the same twelve companies with continuous calendar-year data since 2021. Only complete years appear. We exclude broader marketing measures. Accounting policies vary. This selected panel does not estimate media spend or an industry norm.',intensity,ratio)]

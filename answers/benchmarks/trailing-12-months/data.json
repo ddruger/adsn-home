@@ -1,0 +1,2441 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/benchmarks/trailing-12-months/",
+  "title": "Trailing 12-month rankings",
+  "answer": "Compare ad revenue and spending across companies with matching reporting dates. Each ranking shows its latest comparable period.",
+  "method": "We add four consecutive quarters or use the last full fiscal year plus the new quarters minus the same quarters a year earlier. At year-end we use the annual result. We accept 12 calendar months or 52 weeks and exclude 53-week totals. Only companies with matching start and end dates enter the same ranking. Expense rankings use total expense divided by total revenue over that period. Coverage can change as filings arrive. Sales and marketing can include payroll and other costs beyond advertising.",
+  "observations": [
+    {
+      "period": "ttm",
+      "metric": "ad_revenue",
+      "label": "Ad revenue",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "companies": [
+        {
+          "ticker": "GOOGL",
+          "company": "Alphabet",
+          "amount": {
+            "usd": 323178000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 294691000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 66885000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 77253000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 71340000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 81629000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 74182000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 82012000000
+              }
+            ]
+          },
+          "base": null,
+          "rank": 1
+        },
+        {
+          "ticker": "META",
+          "company": "Meta Platforms",
+          "amount": {
+            "usd": 235586000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#ad_revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 196175000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#ad_revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 41392000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#ad_revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 55024000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#ad_revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 46563000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#ad_revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 59363000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#ad_revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 50082000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#ad_revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 63061000000
+              }
+            ]
+          },
+          "base": null,
+          "rank": 2
+        },
+        {
+          "ticker": "AMZN",
+          "company": "Amazon",
+          "amount": {
+            "usd": 78006000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#ad_revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 68635000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#ad_revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 13921000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#ad_revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 17243000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#ad_revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 15694000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#ad_revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 19809000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#ad_revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 17703000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#ad_revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 19637000000
+              }
+            ]
+          },
+          "base": null,
+          "rank": 3
+        }
+      ],
+      "answer": "Alphabet led the 3 platforms with $323.18B in ad revenue.",
+      "url": "https://theadsn.com/answers/benchmarks/trailing-12-months/#ad-revenue"
+    },
+    {
+      "period": "ttm",
+      "metric": "ad_expense",
+      "label": "Advertising expense",
+      "start": "2025-07-01",
+      "end": "2026-06-30",
+      "companies": [
+        {
+          "ticker": "PG",
+          "company": "Procter & Gamble",
+          "amount": {
+            "usd": 10200000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pg/#ad_expense-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/0000080424-26-000103-index.html",
+                "start": "2025-07-01",
+                "end": "2026-06-30",
+                "usd": 10200000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 87032000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pg/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/0000080424-26-000103-index.html",
+                "start": "2025-07-01",
+                "end": "2026-06-30",
+                "usd": 87032000000
+              }
+            ]
+          },
+          "rank": 1,
+          "share_pct": 11.71983
+        },
+        {
+          "ticker": "MSFT",
+          "company": "Microsoft",
+          "amount": {
+            "usd": 2700000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/msft/#ad_expense-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.html",
+                "start": "2025-07-01",
+                "end": "2026-06-30",
+                "usd": 2700000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 331839000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/msft/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.html",
+                "start": "2025-07-01",
+                "end": "2026-06-30",
+                "usd": 331839000000
+              }
+            ]
+          },
+          "rank": 2,
+          "share_pct": 0.81365
+        }
+      ],
+      "answer": "Procter & Gamble ranked first among 2 companies at 11.72% of revenue.",
+      "url": "https://theadsn.com/answers/benchmarks/trailing-12-months/#ad-expense"
+    },
+    {
+      "period": "ttm",
+      "metric": "sales_marketing",
+      "label": "Sales and marketing",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "companies": [
+        {
+          "ticker": "EXPE",
+          "company": "Expedia Group",
+          "amount": {
+            "usd": 7855000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 7349000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/expe/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000035/0001324424-26-000035-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 1757000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000035/0001324424-26-000035-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 1856000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/expe/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000053/0001324424-26-000053-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 1920000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000053/0001324424-26-000053-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 2119000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/expe/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000062/0001324424-26-000062-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 1976000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000062/0001324424-26-000062-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 2184000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 16226000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 14733000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/expe/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000035/0001324424-26-000035-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 2988000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000035/0001324424-26-000035-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 3426000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/expe/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000053/0001324424-26-000053-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 3786000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000053/0001324424-26-000053-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 4315000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/expe/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000062/0001324424-26-000062-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 4412000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/expe/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000062/0001324424-26-000062-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 4938000000
+              }
+            ]
+          },
+          "rank": 1,
+          "share_pct": 48.40996
+        },
+        {
+          "ticker": "PINS",
+          "company": "Pinterest",
+          "amount": {
+            "usd": 1332152000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 1166705000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/pins/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000068/0001506293-26-000068-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 253920000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000068/0001506293-26-000068-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 317851000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/pins/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000104/0001506293-26-000104-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 313075000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000104/0001506293-26-000104-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 374273000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/pins/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000153/0001506293-26-000153-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 296679000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000153/0001506293-26-000153-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 336997000
+              }
+            ]
+          },
+          "base": {
+            "usd": 4680444000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000021/0001506293-26-000021-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 4221767000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/pins/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000068/0001506293-26-000068-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 854988000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000068/0001506293-26-000068-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 1007514000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/pins/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000104/0001506293-26-000104-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 998227000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000104/0001506293-26-000104-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 1179654000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/pins/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000153/0001506293-26-000153-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 1049205000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/pins/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000153/0001506293-26-000153-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 1173929000
+              }
+            ]
+          },
+          "rank": 2,
+          "share_pct": 28.46209
+        },
+        {
+          "ticker": "RDDT",
+          "company": "Reddit",
+          "amount": {
+            "usd": 720612000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000022/0001713445-26-000022-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 503863000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000069/0001713445-26-000069-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 90685000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000069/0001713445-26-000069-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 151472000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000100/0001713445-26-000100-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 120619000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000100/0001713445-26-000100-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 195897000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/0001713445-26-000116-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 128707000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/0001713445-26-000116-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 209391000
+              }
+            ]
+          },
+          "base": {
+            "usd": 3088880000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000022/0001713445-26-000022-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 2202506000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000069/0001713445-26-000069-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 392361000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000069/0001713445-26-000069-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 663411000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000100/0001713445-26-000100-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 499627000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000100/0001713445-26-000100-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 804905000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/0001713445-26-000116-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 584911000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/rddt/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/0001713445-26-000116-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 894957000
+              }
+            ]
+          },
+          "rank": 3,
+          "share_pct": 23.32923
+        },
+        {
+          "ticker": "TTD",
+          "company": "The Trade Desk",
+          "amount": {
+            "usd": 690986000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000014/0001671933-26-000014-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 644300000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000054/0001671933-26-000054-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 152743000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000054/0001671933-26-000054-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 172179000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000086/0001671933-26-000086-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 161131000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000086/0001671933-26-000086-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 174404000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000116/0001671933-26-000116-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 156830000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000116/0001671933-26-000116-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 170807000
+              }
+            ]
+          },
+          "base": {
+            "usd": 2986670000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000014/0001671933-26-000014-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 2896284000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000054/0001671933-26-000054-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 616021000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000054/0001671933-26-000054-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 688857000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000086/0001671933-26-000086-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 694039000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000086/0001671933-26-000086-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 715057000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000116/0001671933-26-000116-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 739433000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/ttd/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000116/0001671933-26-000116-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 735965000
+              }
+            ]
+          },
+          "rank": 4,
+          "share_pct": 23.13567
+        },
+        {
+          "ticker": "ABNB",
+          "company": "Airbnb",
+          "amount": {
+            "usd": 3083000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 2588000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000014/0001559720-26-000014-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 563000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000014/0001559720-26-000014-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 751000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000027/0001559720-26-000027-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 691000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000027/0001559720-26-000027-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 875000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/0001559720-26-000032-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 639000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/0001559720-26-000032-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 762000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 13933000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 12241000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000014/0001559720-26-000014-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 2272000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000014/0001559720-26-000014-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 2678000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000027/0001559720-26-000027-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 3096000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000027/0001559720-26-000027-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 3608000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/0001559720-26-000032-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 4095000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/abnb/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/0001559720-26-000032-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 4869000000
+              }
+            ]
+          },
+          "rank": 5,
+          "share_pct": 22.12732
+        },
+        {
+          "ticker": "DASH",
+          "company": "DoorDash",
+          "amount": {
+            "usd": 3039000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 2476000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/dash/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000037/0001792789-26-000037-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 586000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000037/0001792789-26-000037-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 746000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/dash/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000050/0001792789-26-000050-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 607000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000050/0001792789-26-000050-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 821000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/dash/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 576000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 765000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 17061000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 13717000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/dash/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000037/0001792789-26-000037-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 3032000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000037/0001792789-26-000037-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 4036000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/dash/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000050/0001792789-26-000050-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 3284000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000050/0001792789-26-000050-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 4454000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/dash/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 3446000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/dash/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 4616000000
+              }
+            ]
+          },
+          "rank": 6,
+          "share_pct": 17.81255
+        },
+        {
+          "ticker": "SNAP",
+          "company": "Snap",
+          "amount": {
+            "usd": 1084726000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 1021305000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/snap/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000027/0001564408-26-000027-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 257957000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000027/0001564408-26-000027-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 239011000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/snap/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000052/0001564408-26-000052-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 257853000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000052/0001564408-26-000052-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 298399000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/snap/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000067/0001564408-26-000067-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 256215000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000067/0001564408-26-000067-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 298036000
+              }
+            ]
+          },
+          "base": {
+            "usd": 6566716000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/0001564408-26-000013-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 5931447000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/snap/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000027/0001564408-26-000027-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 1363217000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000027/0001564408-26-000027-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 1528791000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/snap/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000052/0001564408-26-000052-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 1344930000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000052/0001564408-26-000052-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 1598993000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/snap/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000067/0001564408-26-000067-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 1506839000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/snap/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000067/0001564408-26-000067-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 1722471000
+              }
+            ]
+          },
+          "rank": 7,
+          "share_pct": 16.51855
+        },
+        {
+          "ticker": "ROKU",
+          "company": "Roku",
+          "amount": {
+            "usd": 890651000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 964355000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/roku/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026029310/0001628280-26-029310-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 223693000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026029310/0001628280-26-029310-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 221221000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/roku/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026054335/0001628280-26-054335-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 243256000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026054335/0001628280-26-054335-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 223223000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/roku/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026068887/0001628280-26-068887-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 242077000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026068887/0001628280-26-068887-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 190878000
+              }
+            ]
+          },
+          "base": {
+            "usd": 5500494000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026008114/0001628280-26-008114-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 4737251000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/roku/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026029310/0001628280-26-029310-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 1020672000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026029310/0001628280-26-029310-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 1248879000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/roku/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026054335/0001628280-26-054335-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 1111038000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026054335/0001628280-26-054335-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 1354690000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/roku/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026068887/0001628280-26-068887-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 1210638000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/roku/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1428439/000162828026068887/0001628280-26-068887-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 1502022000
+              }
+            ]
+          },
+          "rank": 8,
+          "share_pct": 16.1922
+        },
+        {
+          "ticker": "UBER",
+          "company": "Uber",
+          "amount": {
+            "usd": 5758000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 4898000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/uber/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000022/0001543151-26-000022-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 1057000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000022/0001543151-26-000022-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 1326000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/uber/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000032/0001543151-26-000032-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 1210000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000032/0001543151-26-000032-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 1515000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/uber/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/0001543151-26-000041-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 1277000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/0001543151-26-000041-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 1563000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 56526000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 52017000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/uber/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000022/0001543151-26-000022-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 11533000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000022/0001543151-26-000022-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 13203000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/uber/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000032/0001543151-26-000032-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 12651000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000032/0001543151-26-000032-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 14191000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/uber/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/0001543151-26-000041-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 13467000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/uber/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/0001543151-26-000041-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 14766000000
+              }
+            ]
+          },
+          "rank": 9,
+          "share_pct": 10.18646
+        },
+        {
+          "ticker": "MSFT",
+          "company": "Microsoft",
+          "amount": {
+            "usd": 26709000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/msft/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.html",
+                "start": "2025-07-01",
+                "end": "2026-06-30",
+                "usd": 26710000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/msft/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 5717000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/msft/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 5716000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 346445000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/msft/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.html",
+                "start": "2025-07-01",
+                "end": "2026-06-30",
+                "usd": 331839000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/msft/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 77673000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/msft/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 92279000000
+              }
+            ]
+          },
+          "rank": 10,
+          "share_pct": 7.70945
+        },
+        {
+          "ticker": "NFLX",
+          "company": "Netflix",
+          "amount": {
+            "usd": 3616482000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 3301306000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000138/0001065280-26-000138-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 688370000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000138/0001065280-26-000138-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 842217000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000212/0001065280-26-000212-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 713265000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000212/0001065280-26-000212-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 823838000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 786295000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 837051000
+              }
+            ]
+          },
+          "base": {
+            "usd": 49734633000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 45183036000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000138/0001065280-26-000138-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 10542801000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000138/0001065280-26-000138-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 12249757000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000212/0001065280-26-000212-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 11079166000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000212/0001065280-26-000212-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 12559938000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 11510307000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/nflx/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 12874176000
+              }
+            ]
+          },
+          "rank": 11,
+          "share_pct": 7.27156
+        },
+        {
+          "ticker": "GOOGL",
+          "company": "Alphabet",
+          "amount": {
+            "usd": 33028000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 28693000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/0001652044-26-000048-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 6172000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/0001652044-26-000048-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 7606000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/0001652044-26-000071-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 7101000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/0001652044-26-000071-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 8403000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 7205000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 8804000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 471097000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 402836000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/0001652044-26-000048-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 90234000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/0001652044-26-000048-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 109896000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/0001652044-26-000071-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 96428000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/0001652044-26-000071-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 119796000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 102346000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 127577000000
+              }
+            ]
+          },
+          "rank": 12,
+          "share_pct": 7.01087
+        },
+        {
+          "ticker": "META",
+          "company": "Meta Platforms",
+          "amount": {
+            "usd": 13082000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 11991000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/0001628280-26-028526-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 2757000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/0001628280-26-028526-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 2908000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/0001628280-26-050705-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 2979000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/0001628280-26-050705-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 3431000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 2845000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 3333000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 241607000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 200966000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/0001628280-26-028526-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 42314000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/0001628280-26-028526-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 56311000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/0001628280-26-050705-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 47516000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/0001628280-26-050705-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 60801000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/meta/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 51242000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/meta/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 64601000000
+              }
+            ]
+          },
+          "rank": 13,
+          "share_pct": 5.41458
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin",
+          "amount": {
+            "usd": 241724000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#sales_marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/0001751008-26-000010-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 203651000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/app/#sales_marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000044/0001751008-26-000044-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 59383000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#sales_marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000044/0001751008-26-000044-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 60751000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/app/#sales_marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000059/0001751008-26-000059-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 46917000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#sales_marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000059/0001751008-26-000059-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 63394000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/app/#sales_marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/0001751008-26-000069-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 48575000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#sales_marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/0001751008-26-000069-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 68803000
+              }
+            ]
+          },
+          "base": {
+            "usd": 7608894000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/0001751008-26-000010-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 5480717000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/app/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000044/0001751008-26-000044-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 1158974000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000044/0001751008-26-000044-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 1842449000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/app/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000059/0001751008-26-000059-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 1258754000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000059/0001751008-26-000059-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 1923686000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/app/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/0001751008-26-000069-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 1405045000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/app/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/0001751008-26-000069-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 2184815000
+              }
+            ]
+          },
+          "rank": 14,
+          "share_pct": 3.17686
+        }
+      ],
+      "answer": "Expedia Group ranked first among 14 companies at 48.41% of revenue.",
+      "url": "https://theadsn.com/answers/benchmarks/trailing-12-months/#sales-marketing"
+    },
+    {
+      "period": "ttm",
+      "metric": "marketing",
+      "label": "Marketing expense",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "companies": [
+        {
+          "ticker": "BKNG",
+          "company": "Booking Holdings",
+          "amount": {
+            "usd": 8957000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/0001075531-26-000009-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 8186000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000025/0001075531-26-000025-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 1777000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000025/0001075531-26-000025-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 2068000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000037/0001075531-26-000037-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 2139000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000037/0001075531-26-000037-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 2371000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/0001075531-26-000045-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 2340000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/0001075531-26-000045-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 2588000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 28126000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/0001075531-26-000009-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 26917000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000025/0001075531-26-000025-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 4762000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000025/0001075531-26-000025-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 5532000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000037/0001075531-26-000037-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 6798000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000037/0001075531-26-000037-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 7352000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/0001075531-26-000045-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 9008000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/bkng/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/0001075531-26-000045-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 8893000000
+              }
+            ]
+          },
+          "rank": 1,
+          "share_pct": 31.84598
+        },
+        {
+          "ticker": "AMZN",
+          "company": "Amazon",
+          "amount": {
+            "usd": 47925000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#marketing-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 47129000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#marketing-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/0001018724-26-000014-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 9763000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#marketing-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/0001018724-26-000014-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 10314000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#marketing-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/0001018724-26-000026-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 11416000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#marketing-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/0001018724-26-000026-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 11698000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#marketing-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 11686000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#marketing-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 11649000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 797455000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 716924000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/0001018724-26-000014-index.html",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 155667000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/0001018724-26-000014-index.html",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 181519000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/0001018724-26-000026-index.html",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 167702000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/0001018724-26-000026-index.html",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 200606000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 180169000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/amzn/#revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 201944000000
+              }
+            ]
+          },
+          "rank": 2,
+          "share_pct": 6.00974
+        }
+      ],
+      "answer": "Booking Holdings ranked first among 2 companies at 31.85% of revenue.",
+      "url": "https://theadsn.com/answers/benchmarks/trailing-12-months/#marketing"
+    },
+    {
+      "period": "ttm",
+      "metric": "youtube_ads",
+      "label": "YouTube’s share of Google ads",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "companies": [
+        {
+          "ticker": "GOOGL",
+          "company": "Alphabet",
+          "amount": {
+            "usd": 43528000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#youtube_ads-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 40367000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#youtube_ads-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 8927000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#youtube_ads-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 9883000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#youtube_ads-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 9796000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#youtube_ads-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 11055000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#youtube_ads-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 10261000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#youtube_ads-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 11207000000
+              }
+            ]
+          },
+          "base": {
+            "usd": 323178000000,
+            "inputs": [
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-12-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "usd": 294691000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "usd": 66885000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2026-03-31",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "usd": 77253000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "usd": 71340000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2026-06-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "usd": 81629000000
+              },
+              {
+                "sign": -1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2025-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "usd": 74182000000
+              },
+              {
+                "sign": 1,
+                "url": "https://theadsn.com/answers/earnings/googl/#ad_revenue-2026-09-30",
+                "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "usd": 82012000000
+              }
+            ]
+          },
+          "rank": 1,
+          "share_pct": 13.46874
+        }
+      ],
+      "answer": "YouTube accounted for 13.47% of Google’s ad revenue.",
+      "url": "https://theadsn.com/answers/benchmarks/trailing-12-months/#youtube-ads"
+    }
+  ]
+}
