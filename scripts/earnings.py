@@ -124,7 +124,7 @@ def page(folder,title,desc,body,items):
     card='research-earnings'+('' if folder==out else '-'+folder.name)
     if not Path('social',card+'.jpg').exists(): card='research-earnings'
     image='https://theadsn.com/social/'+card+'.jpg'
-    (folder/'index.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    (folder/'index.html').write_text(f'''<!doctype html><html lang="en"><head><link rel="icon" type="image/png" sizes="96x96" href="/assets/red-a-v2.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/red-a-touch-v2.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | ADSN Research</title><link rel="canonical" href="{url}"><meta name="description" content="{escape(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="ADSN">
