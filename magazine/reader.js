@@ -18,8 +18,6 @@ for(const b of $$('nav [data-panel]')){let n=b.getAttribute('aria-label');b.titl
 $('#full').innerHTML=ico('full');$('#close').innerHTML=ico('close');
 for(const b of $$('[data-step]'))b.innerHTML=ico(b.dataset.step==='1'?'next':'prev');
 $('#openBook').innerHTML=ico('book')+' Open magazine';
-let golden=read('golden26',-1);
-if(!Number.isInteger(golden)||!nominees[golden])golden=-1;
 const quarters=coverStories;
 const replayTitles=[
  'Mike Khristo on launching with AI',
@@ -107,24 +105,26 @@ function tracks(k){
 
 const thumb=(n,desc='',lazy=false)=>episodes[n]?.yt?'<img class="art" '+(lazy?'loading="lazy" ':'')+'alt="'+safe(desc)+'" src="shows/'+n+'.jpg">':'';
 const art=i=>{let n=i===0?7:articles[i]?.n;return episodes[n]?'<button class="still" data-ep="'+n+'" aria-label="Open episode — '+safe(episodes[n].title)+'">'+ink(n)+'</button>':''};
-const edition='<img class="mark" src="logo.webp" alt="ADSN">';
+const homeLink=(content,cls='home')=>'<a class="'+cls+'" href="https://theadsn.com/" aria-label="ADSN home">'+content+'</a>';
+const edition=homeLink('<img class="mark" src="logo.webp" alt="ADSN">');
+const adsysLink=(content,cls='')=>'<a class="'+cls+'" href="https://theadsn.com/adsys/" aria-label="The 2026 ADSYs">'+content+'</a>';
 const epNums=m=>episodes.map((e,i)=>mon(e)===m?i:-1).filter(i=>i>=0);
 const postNums=m=>feed.map((p,i)=>mon(p)===m?i:-1).filter(i=>i>=0);
 const meta=t=>'<div class="micro">'+t+'</div>';
 function paper(n,content,kind='',title=''){
  let q=quarters[Math.floor(n/2)-1],inside=n>1&&n<10;
  return '<section aria-label="Page '+n+' '+title+'" class="page '+kind+'"><div class="print">'+(inside?
- '<div class="folio top">'+edition+'<span>Q'+Math.floor(n/2)+' &nbsp; / &nbsp; '+q.span+' 2026</span></div>'+content+'<div class="folio bottom">'+(n%2?'<span>'+credits[Math.floor(n/2)-1]+'</span>':'<button class="awardLink" data-panel="prize">'+trophy+' Vote for the Golden Click</button>')+'<b>'+pad(n)+'</b></div>':content)+'</div></section>'
+ '<div class="folio top">'+edition+'<span>Q'+Math.floor(n/2)+' &nbsp; / &nbsp; '+q.span+' 2026</span></div>'+content+'<div class="folio bottom">'+(n%2?'<span>'+credits[Math.floor(n/2)-1]+'</span>':adsysLink(trophy+' The 2026 ADSYs','awardLink'))+'<b>'+pad(n)+'</b></div>':content)+'</div></section>'
 }
 function renderPage(n){
- if(n===1)return paper(n,'<button class="jacket" data-step="1" aria-label="Open the 2026 annual"><img src="ink/rundown.webp" alt="ADSN, The Ads Network. James Borow and Daniel Druger ride a shopping cart off a stock chart on the cover of The Year in Ads 2026."></button><button class="seal" data-panel="prize" aria-label="Vote for the Golden Click">'+trophy+'<b>Golden<br>Click</b><span>Vote now</span></button>','front','Cover');
+ if(n===1)return paper(n,'<button class="jacket" data-step="1" aria-label="Open the 2026 annual"><img src="ink/rundown.webp" alt="ADSN, The Ads Network. James Borow and Daniel Druger ride a shopping cart off a stock chart on the cover of The Year in Ads 2026."></button>'+homeLink('','coverLogo')+adsysLink(trophy+'<b>ADSYs</b><span>2026</span>','seal'),'front','Cover');
  if(n===10)return paper(n,backPage(),'back','Back cover');
  let q=quarters[Math.floor(n/2)-1],s=articles[q.story];
  if(n%2===0)return paper(n,'<button class="heroThumb" data-ep="'+q.visual+'" aria-label="Play episode — '+safe(episodes[q.visual].title)+'">'+ink(q.visual)+'</button><button data-story="'+q.story+'" class="feature"><h1>'+q.headline+'</h1><p>'+q.pitch+'</p></button><div class="calls"><button data-story="'+q.story+'">Read story '+ico('next')+'</button><button data-ep="'+q.visual+'">'+ico('play')+' Episode</button></div>','opener',s.section);
  return paper(n,'<button class="socialTake" data-post="'+q.post+'"><span class="source">'+ico('feed')+' From LinkedIn &nbsp; / &nbsp; '+when(feed[q.post])+'<strong>Open post '+ico('next')+'</strong></span><h2>'+q.caption+'</h2><p>'+q.text+'</p></button><div class="rack">'+tracks(Math.floor(n/2)-1)+'</div>','cut','On replay');
 }
 function contents(){
- return '<h2>The Year in Ads</h2><div class="toc"><button data-page="1"><span>2026</span><strong>Cover</strong><b>01</b></button>'+quarters.map((q,i)=>'<button data-page="'+(2+i*2)+'"><span>Q'+(i+1)+'</span><strong>'+q.name+'</strong><b>'+pad(2+i*2)+'</b></button>').join('')+'<button data-page="10"><span>End</span><strong>Bill the client</strong><b>10</b></button></div><div class="platforms"><button data-panel="prize">The Golden Click</button><button data-panel="search">All stories</button><button data-panel="episodes">Episodes</button><button data-panel="feed">LinkedIn</button></div>'
+ return '<h2>The Year in Ads</h2><div class="toc"><button data-page="1"><span>2026</span><strong>Cover</strong><b>01</b></button>'+quarters.map((q,i)=>'<button data-page="'+(2+i*2)+'"><span>Q'+(i+1)+'</span><strong>'+q.name+'</strong><b>'+pad(2+i*2)+'</b></button>').join('')+'<button data-page="10"><span>End</span><strong>Bill the client</strong><b>10</b></button></div><div class="platforms">'+adsysLink('The 2026 ADSYs')+'<button data-panel="search">All stories</button><button data-panel="episodes">Episodes</button><button data-panel="feed">LinkedIn</button></div>'
 }
 
 const slot=(n,side)=>n>0&&n<=10?'<div class="slot '+side+'">'+renderPage(n)+'</div>':'';
@@ -166,12 +166,12 @@ function postLine(i){let p=feed[i];return '<button class="row" data-post="'+i+'"
 function storyLine(i){let s=articles[i];return '<button class="row storyRow" data-story="'+i+'">'+ink(i===0?7:s.n)+'<div><small>'+months[s.month]+' / '+s.section+'</small><b>'+s.title+'</b></div>'+ico('book')+'</button>'}
 function article(i){
  let s=articles[i],m=s.month,related=({0:[2],3:[5],7:[13,14],9:[26,30,33],10:[35,36,37],11:[42,44,45],12:[41],13:[48],14:[49,52]})[i]||postNums(m).slice(0,3);
- return '<article class="story">'+meta(months[m]+' 2026 &nbsp; / &nbsp; '+s.section)+'<h1>'+s.title+'</h1><p class="deck">'+s.deck+'</p><div class="storyMeta"><span>ADSN &nbsp; · &nbsp; '+s.minutes+' min read</span>'+saveButton(i)+'</div>'+art(i)+'<div class="copy">'+s.copy.map(p=>p.startsWith('##')?'<h2>'+p.slice(2)+'</h2>':p.startsWith('>')?'<blockquote>“'+p.slice(1).split('|')[0]+'”<cite>'+p.split('|')[1]+'</cite></blockquote>':p.startsWith('@')?interactive(p.slice(1)):'<p>'+p+'</p>').join('')+'</div>'+(s.n!=null?'<h3>Listen back</h3>'+epLine(s.n)+(i===0?epLine(7):''):'')+(related.length?'<h3>From LinkedIn</h3>'+related.map(postLine).join(''):'')+'<button class="dark" data-dismiss>Return to the magazine</button></article>'
+ return '<article class="story">'+meta(months[m]+' 2026 &nbsp; / &nbsp; '+s.section)+'<h1>'+s.title+'</h1><p class="deck">'+s.deck+'</p><div class="storyMeta"><span>'+homeLink('ADSN')+' &nbsp; · &nbsp; '+s.minutes+' min read</span>'+saveButton(i)+'</div>'+art(i)+'<div class="copy">'+s.copy.map(p=>p.startsWith('##')?'<h2>'+p.slice(2)+'</h2>':p.startsWith('>')?'<blockquote>“'+p.slice(1).split('|')[0]+'”<cite>'+p.split('|')[1]+'</cite></blockquote>':p.startsWith('@')?interactive(p.slice(1)):'<p>'+p+'</p>').join('')+'</div>'+(s.n!=null?'<h3>Listen back</h3>'+epLine(s.n)+(i===0?epLine(7):''):'')+(related.length?'<h3>From LinkedIn</h3>'+related.map(postLine).join(''):'')+'<button class="dark" data-dismiss>Return to the magazine</button></article>'
 }
 function episode(i){let e=episodes[i],m=mon(e),related=articles.findIndex(s=>s.n===i),note=notes[m];
- return meta(when(e)+' 2026 &nbsp; / &nbsp; ADSN')+'<figure class="episodeArt">'+ink(i)+'<figcaption>'+safe(cast[i]||'James Borow & Daniel Druger')+'</figcaption></figure>'+'<h2>'+safe(e.title)+'</h2><p class="deck">'+(related>=0?articles[related].deck:note[2]===i?note[1]:blurbs[i]||'')+'</p><div class="platforms">'+(e.sp?link('https://open.spotify.com/episode/'+e.sp,'Spotify'):'')+(e.yt?link('https://www.youtube.com/watch?v='+e.yt,'YouTube'):'')+(e.apple?link(e.apple,'Apple Podcasts'):'')+(e.other?link(e.other,'Episode page'):'')+(e.index?link(e.index,'Podcast listing')+link(e.find,'Find on Spotify'):'')+(e.recap?link(e.recap,'ADSN recap'):'')+'</div>'+(e.sp?'<iframe title="Spotify episode player" height="152" src="https://open.spotify.com/embed/episode/'+e.sp+'?theme=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>':e.yt?'<iframe title="YouTube episode player" class="video" src="https://www.youtube-nocookie.com/embed/'+e.yt+'" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>':'')+'<h3>'+(related>=0?'Read the story':'Also in '+months[m])+'</h3>'+storyLine(related>=0?related:m)+'<button class="dark" data-page="'+firstPage(m)+'">Turn to Q'+(1+Math.floor(m/3))+'</button>'
+ return meta(when(e)+' 2026 &nbsp; / &nbsp; '+homeLink('ADSN'))+'<figure class="episodeArt">'+ink(i)+'<figcaption>'+safe(cast[i]||'James Borow & Daniel Druger')+'</figcaption></figure>'+'<h2>'+safe(e.title)+'</h2><p class="deck">'+(related>=0?articles[related].deck:note[2]===i?note[1]:blurbs[i]||'')+'</p><div class="platforms">'+(e.sp?link('https://open.spotify.com/episode/'+e.sp,'Spotify'):'')+(e.yt?link('https://www.youtube.com/watch?v='+e.yt,'YouTube'):'')+(e.apple?link(e.apple,'Apple Podcasts'):'')+(e.other?link(e.other,'Episode page'):'')+(e.index?link(e.index,'Podcast listing')+link(e.find,'Find on Spotify'):'')+(e.recap?link(e.recap,'ADSN recap'):'')+'</div>'+(e.sp?'<iframe title="Spotify episode player" height="152" src="https://open.spotify.com/embed/episode/'+e.sp+'?theme=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>':e.yt?'<iframe title="YouTube episode player" class="video" src="https://www.youtube-nocookie.com/embed/'+e.yt+'" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>':'')+'<h3>'+(related>=0?'Read the story':'Also in '+months[m])+'</h3>'+storyLine(related>=0?related:m)+'<button class="dark" data-page="'+firstPage(m)+'">Turn to Q'+(1+Math.floor(m/3))+'</button>'
 }
-function post(i){let p=feed[i],m=mon(p);return meta('ADSN on LinkedIn &nbsp; / &nbsp; '+when(p)+' 2026')+'<h2>'+(p.summary?'Post recap':'From the feed')+'</h2><p class="postText">'+safe(p.text)+'</p><div class="platforms">'+link(p.url,'View on LinkedIn')+'</div><h3>From the magazine</h3>'+storyLine(({0:0,10:3,19:8,41:12,48:13,49:14,52:14,33:9,30:9})[i]??m)}
+function post(i){let p=feed[i],m=mon(p);return meta(homeLink('ADSN')+' on LinkedIn &nbsp; / &nbsp; '+when(p)+' 2026')+'<h2>'+(p.summary?'Post recap':'From the feed')+'</h2><p class="postText">'+safe(p.text)+'</p><div class="platforms">'+link(p.url,'View on LinkedIn')+'</div><h3>From the magazine</h3>'+storyLine(({0:0,10:3,19:8,41:12,48:13,49:14,52:14,33:9,30:9})[i]??m)}
 function catalog(which,m){
  let ep=which==='episodes',data=ep?episodes:feed;return '<h2>'+(ep?'Episode index':'LinkedIn archive')+'</h2><p>'+(ep?'61 releases on the ADSN feed':'53 selected posts, including recaps')+' through December 26, 2026.</p><select id="month" aria-label="Filter by month"><option value="-1">All months</option>'+months.map((x,i)=>data.some(p=>mon(p)===i)?'<option '+(i===m?'selected':'')+' value="'+i+'">'+x+'</option>':'').join('')+'</select><div id="matches">'+catalogRows(which,m)+'</div>'
 }
@@ -183,10 +183,9 @@ function searchResults(q){
 function panel(k,i=-1,back=false){
  if(!modal.open)historyStack=[];
  if(!back){let top=historyStack.at(-1);if(top)top.scroll=body.scrollTop;historyStack.push({k,i,scroll:0})}
- let entry=historyStack.at(-1);let names={prize:'The awards',episodes:'Episodes',feed:'LinkedIn',contents:'Contents',story:'Feature',post:'LinkedIn',ep:'Episode',search:'Search',saved:'Saved stories'};
+ let entry=historyStack.at(-1);let names={episodes:'Episodes',feed:'LinkedIn',contents:'Contents',story:'Feature',post:'LinkedIn',ep:'Episode',search:'Search',saved:'Saved stories'};
  $('#caption').textContent=names[k];$('#return').innerHTML=ico('prev')+(historyStack.length>1?'Back':'Magazine');modal.setAttribute('aria-label',names[k]);modal.className=k;
  let html='';
- if(k==='prize')html=prize();
  if(k==='story')html=article(i);
  if(k==='ep')html=episode(i);
  if(k==='post')html=post(i);
@@ -202,11 +201,6 @@ document.addEventListener('click',e=>{
  if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}
  let el=e.target.closest('button');if(!el)return;let d=el.dataset;
  if(el.closest('#book')&&anim)return;
- if('win' in d){
-  golden=+d.win;write('golden26',golden);
-  body.innerHTML=prize();body.scrollTop=0;
-  body.querySelector(golden<0?'[data-win]':'[data-ep]').focus({preventScroll:true});return
- }
  if('bank' in d){
   const k=+d.bank,len=replaySets[k].length,dir=+d.dir;
   positions[k]=(positions[k]+dir+len)%len;

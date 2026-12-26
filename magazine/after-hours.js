@@ -62,19 +62,7 @@ const credits=[
  'This impression has a 4E width.',
  'Last click takes credit for this page.'
 ];
-const nominees=[
- {title:'The bot with a Visa',pitch:'Passed the credit check. Still working on the crosswalks.',line:'The card is in the mail. The bot is refreshing the tracking page 900 times a second.',ep:7},
- {title:'Your email security scanner',pitch:'Opened the newsletter. Clicked every link. Bought absolutely nothing.',line:'A historic night for click-through rates. Sales has requested a recount.',ep:24},
- {title:'Buttox Ads',pitch:'For bravely asking if there’s any inventory left back there.',line:'A standing ovation. For viewability reasons, please remain standing.',ep:39},
- {title:'Orion’s Harry Gestetner',pitch:'Got Daniel to buy the product and then talk about it on his own show.',line:'We’d like to thank Harry for the pitch and Daniel for supplying the conversion.',ep:56}
-];
 const trophy='<svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M17 11h30c0 16-2 26-15 29-13-3-15-13-15-29ZM17 16H7q1 16 15 16m25-16h10Q56 32 42 32M32 40v10l-11 4v3h22v-3l-11-4M10 7 7 4m47 3 3-3M32 5V2"/><path fill="currentColor" stroke="none" d="m26 16 14 8-6 1 3 6-4 2-3-6-4 4Z"/></svg>';
-function prize(){
- const chosen=nominees[golden];
- const title='<div class="showbiz">'+trophy+' ADSN &nbsp; ★ &nbsp; CLASS OF 2026</div>';
- if(!chosen)return title+'<h2>The Golden Click</h2><p class="introVote">Who did the most for advertising this year? You’re the entire jury. We blew the budget on the trophy.</p><div class="ballot">'+nominees.map((n,i)=>'<button data-win="'+i+'">'+ink(['card',24,39,56][i])+'<span><b>'+n.title+'</b><small>'+n.pitch+'</small></span><span class="circle"></span></button>').join('')+'</div><p class="localNote">Pick one to award the trophy. Your vote stays on this device.</p>';
- return '<section class="winner"><div class="prizeIcon">'+ink('cup')+'</div><div class="mono">Your Golden Click goes to</div><h2>'+chosen.title+'</h2><p>'+chosen.line+'</p><button class="dark" data-ep="'+chosen.ep+'">'+ico('play')+' Open the episode</button><button class="redo" data-win="-1">Demand a recount</button></section>';
-}
 function backPage(){
- return '<div class="outro"><div class="signTop">'+edition+'<span>2026 &nbsp; // &nbsp; OUT OF OFFICE</span></div><h1>You made it.<br><em>Bill the client.</em></h1><div class="receipt"><div><b>ADSN</b><span>Expense report #061</span></div><p>Strategic research <i></i> 61 episodes</p><p>Thought leadership <i></i> 53 posts</p><p>Meetings avoided <i></i> Priceless</p><strong>Approved by &nbsp; <em>James &amp; Daniel</em></strong></div><button class="givePrize" data-panel="prize">'+ink('finish')+'<span>The Golden Click<small>Pick the year’s most ridiculous win</small></span>'+ico('next')+'</button><p>Thanks for listening. See you in 2027.</p><button data-story="14">We also started a fund '+ico('next')+'</button><div class="archives"><button data-panel="episodes">61 episodes</button><button data-panel="feed">53 LinkedIn posts</button></div></div>'
+ return '<div class="outro"><div class="signTop">'+edition+'<span>2026 &nbsp; // &nbsp; OUT OF OFFICE</span></div><h1>You made it.<br><em>Bill the client.</em></h1><div class="receipt"><div><b>'+homeLink('ADSN')+'</b><span>Expense report #061</span></div><p>Strategic research <i></i> 61 episodes</p><p>Thought leadership <i></i> 53 posts</p><p>Meetings avoided <i></i> Priceless</p><strong>Approved by &nbsp; <em>James &amp; Daniel</em></strong></div>'+adsysLink(ink('finish')+'<span>The 2026 ADSYs<small>Who takes home an ADSY?</small></span>'+ico('next'),'givePrize')+'<p>Thanks for listening. See you in 2027.</p><button data-story="14">We also started a fund '+ico('next')+'</button><div class="archives"><button data-panel="episodes">61 episodes</button><button data-panel="feed">53 LinkedIn posts</button></div></div>'
 }

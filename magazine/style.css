@@ -131,13 +131,18 @@ mark{color:var(--red);background:none}
 #body .platforms>*,#body .dark{background:var(--red);color:var(--paper)}
 #body .platforms>*:hover,#body .dark:hover{background:var(--ink)}
 @media (prefers-reduced-motion:reduce){.heroThumb img,.outPhoto img{transition:none}}
-/* The Golden Click */
+/* ADSN home and the annual ADSYs */
+.coverLogo{position:absolute;inset:1.2% 3% auto;height:21%;display:block}
+.seal,.awardLink,.givePrize{display:inline-flex;align-items:center}
+.opener a:focus-visible,.back a:focus-visible{outline-color:var(--cream)}
+.home:hover,.edition:hover,.givePrize:hover>span:nth-child(2){text-decoration:underline;text-underline-offset:.15em}
+.home:hover .mark,.brand:hover img{opacity:.82}
 .seal{position:absolute;left:36.3cqw;top:69.9cqw;width:22cqw;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;gap:.5cqw;transform:rotate(-11deg);isolation:isolate;color:#381707;filter:drop-shadow(.35cqw .6cqw .18cqw #39150887);transition:transform .18s}
 .seal:before,.seal:after{content:"";position:absolute;inset:0;z-index:-1}
 .seal:before{background:#ffcf65;clip-path:polygon(50% 0,57% 5%,66% 2%,71% 10%,81% 9%,83% 18%,93% 22%,91% 31%,99% 37%,95% 45%,100% 53%,94% 60%,97% 69%,88% 73%,87% 83%,77% 84%,73% 93%,64% 91%,57% 99%,50% 95%,42% 100%,36% 92%,27% 94%,22% 86%,12% 85%,11% 75%,3% 71%,6% 61%,0 54%,5% 46%,1% 37%,9% 32%,7% 22%,17% 19%,19% 9%,29% 10%,34% 2%,43% 6%)}
 .seal:after{inset:7.5%;border:.4cqw solid #8b290c;border-radius:50%;outline:.14cqw solid #8b290c;outline-offset:.44cqw}
-.seal svg{width:4.2cqw;height:4.2cqw;color:#a40606}.seal b{font:700 3.75cqw/.95 Headline;letter-spacing:-.034em;text-transform:uppercase;text-align:center;transform:skew(-6deg)}
-.seal span{display:block;text-transform:uppercase;font:700 1.88cqw/1.3 Inter;letter-spacing:.02em;color:#920a0a}
+.seal svg{width:4.2cqw;height:4.2cqw;color:#a40606}.seal b{font:700 4.35cqw/.95 Headline;letter-spacing:-.034em;text-transform:uppercase;text-align:center;transform:skew(-6deg)}
+.seal span{display:block;text-transform:uppercase;font:700 2.45cqw/1.3 Inter;letter-spacing:.02em;color:#920a0a}
 .seal:hover:not(:disabled){transform:rotate(3deg) scale(1.07);color:#6f0809}
 .opener .bottom{padding-top:.5cqw}
 .awardLink{font:2.48cqw Mono;text-transform:uppercase;gap:1cqw;position:relative;letter-spacing:.04em}
@@ -160,22 +165,6 @@ mark{color:var(--red);background:none}
 .givePrize svg:first-child{height:12cqw;width:12cqw;color:#ffcf65;border-radius:50%;border:.4cqw solid;padding:1.4cqw}.givePrize svg:last-child{height:6cqw;width:6cqw;margin-left:auto}
 .givePrize small{font:3.18cqw/1.12 Inter;display:block;text-transform:none;margin:1.4cqw 0 0}
 .outro>p{margin-top:auto;border-top:1px solid #fff9;padding:3.2cqw 0 0;width:100%}.outro>button[data-story]{margin-top:2.8cqw}
-.prize{width:min(94vw,620px)}.prize #body{padding:clamp(20px,4.2vw,40px)}
-.showbiz{font:14px Mono;letter-spacing:.04em;display:flex;align-items:center;gap:12px;color:var(--red)}.showbiz svg{width:36px;height:36px}
-.prize #body>h2{margin:8px 0 12px 3px}.introVote,.winner p{font:18px/1.37 SerifText,Georgia;letter-spacing:-.02em}
-.ballot{margin:20px 0 14px;border-block:2px solid var(--red)}
-.ballot button{padding:15px 0;width:100%;display:grid;grid-template-columns:36px 1fr 24px;gap:16px;text-align:left;line-height:1.22}
-.ballot button+button{border-top:1px dashed #ab8168}.quarter{font:700 23px Headline;transform:skew(-8deg);color:var(--red)}
-.ballot b{font-size:18px;letter-spacing:-.04em}.ballot small{display:block;font-size:15px;margin:4px 0 0;line-height:1.28}
-.circle{border:1.5px solid var(--red);border-radius:100%;width:21px;height:21px}
-.ballot button:hover .circle{background:var(--red);box-shadow:inset 0 0 0 3px var(--paper)}
-.localNote{font:12px/1.4 Mono;color:#64472f}.winner{text-align:center;padding:1.5em 0;border:4px double var(--red)}
-.prize #body .winner h2{font:700 clamp(30px,4vw,50px)/1.06 Headline;text-transform:uppercase;transform:skew(-7deg);margin:12px 6%;letter-spacing:-.035em;color:var(--red)}
-.winner p{padding:0 7%;text-wrap:pretty}.winner .redo{margin:18px auto 0;display:block;font-size:14px;text-decoration:underline;text-underline-offset:4px}
-.prizeIcon{width:112px;aspect-ratio:1;border:5px double var(--red);background:#ffd178;color:var(--red);border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;transform:rotate(-9deg)}
-.prizeIcon svg{width:66%;height:auto}
-@media(prefers-reduced-motion:no-preference){.prizeIcon{animation:stampIn .48s cubic-bezier(.22,.76,.28,1.35)}@keyframes stampIn{0%{opacity:0;transform:translateY(-20px) rotate(25deg) scale(1.55)}100%{opacity:1;transform:rotate(-9deg)}}}
-@media(max-width:620px){.prize{width:100vw}.ballot button{gap:10px;grid-template-columns:28px 1fr 22px}.quarter{font-size:19px}.ballot b{font-size:17px}.ballot small{font-size:14px}.introVote{font-size:16px}}
 .outro .mark{width:23cqw}
 .outro h1{margin-top:3cqw;font-size:10.5cqw;line-height:1}
 .outro .receipt{margin-top:5cqw;padding-block:3cqw 3.4cqw}
@@ -196,13 +185,8 @@ mark{color:var(--red);background:none}
 .track .spot{box-shadow:.35cqw .35cqw #3b110d18}
 .track:hover .spot{transform:rotate(-2.5deg) scale(1.035)}
 .row>.ink{width:108px}.still .ink{margin:auto;max-width:560px}.still .spot{max-width:307px;aspect-ratio:1.52}
-.ballot button{grid-template-columns:76px 1fr 24px}
-.ballot .ink{width:76px;aspect-ratio:1.45;border:1px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
-.ballot button:nth-child(odd) .ink{transform:rotate(-4deg)}.ballot button:nth-child(even) .ink{transform:rotate(3deg)}
-.prizeIcon{width:178px;aspect-ratio:1.5;overflow:hidden;border-radius:4px;box-shadow:4px 4px 0 var(--red);border:2px solid var(--red)}
-.prizeIcon .ink{height:100%;aspect-ratio:auto}
 .givePrize .ink{width:17cqw;aspect-ratio:1.5;border:.4cqw solid var(--ink);transform:rotate(-5deg);box-shadow:.5cqw .5cqw var(--ink)}
-@media(max-width:620px){.row>.ink{width:82px}.epRow>.ink{width:112px}.ballot button{grid-template-columns:58px 1fr 22px;gap:12px}.ballot .ink{width:58px}}
+@media(max-width:620px){.row>.ink{width:82px}.epRow>.ink{width:112px}}
 @media(prefers-reduced-motion:no-preference){.track .ink{transition:transform .16s}}
 .episodeArt{margin:16px auto 22px;max-width:518px}
 .episodeArt .ink,.still .ink{outline:2px solid var(--ink);outline-offset:-1px;box-shadow:4px 4px var(--red)}
