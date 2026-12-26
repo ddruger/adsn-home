@@ -1,0 +1,25 @@
+import json, unittest
+from publish_charts import render, manifest, pages
+
+class TestCharts(unittest.TestCase):
+    def test_rotation(self):
+        old=json.loads(manifest.read_text())
+        first=old[0]["cards"][0]
+        new=dict(first,src='/research/graphics/test-1.png',title='Sample & test')
+        batch=dict(id='test-1',cards=[new])
+        out=render([batch]+old)
+        for p in pages:
+            self.assertIn('Sample &amp; test',out[p])
+            self.assertEqual(out[p].count('class="chart-art"'),4 if p!=pages[-1] else sum(len(b['cards']) for b in old)+1)
+        fourth=[c for b in old for c in b['cards']][3]['src']
+        self.assertNotIn(fourth,out[pages[0]])
+        self.assertIn(fourth,out[pages[-1]])
+        with self.assertRaises(ValueError):
+            render([batch,batch]+old)
+        with self.assertRaises(ValueError):
+            render([dict(id='test-2',cards=[first])]+old)
+        for p,html in render(old).items():
+            self.assertEqual(html,p.read_text())
+
+if __name__=="__main__":
+    unittest.main()

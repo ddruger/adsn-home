@@ -1,0 +1,14 @@
+.chart-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px;margin:0 0 24px}
+.chart-grid figure{margin:0;min-width:0}
+.chart-grid .chart-art{display:block;border:1px solid #11254430;cursor:zoom-in;background:#f6eee2}
+.chart-grid .chart-art:is(:hover,:focus-visible){outline:3px solid #bc1917;outline-offset:1px}
+.chart-grid .chart-art img{display:block;width:100%;height:auto;aspect-ratio:4/5;margin:0}
+.chart-grid figcaption{margin:10px 0 0;font-size:15px;font-weight:700;line-height:1.25;letter-spacing:-.02em}
+.chart-grid figcaption a,.chart-bar a{color:inherit;text-decoration:none}
+.chart-grid figcaption a:hover,.chart-bar a:hover{color:#bc1917;text-decoration:underline}
+.chart-bar{display:flex;align-items:center;justify-content:space-between;border-top:4px solid #112544;padding:13px 0;gap:12px;margin-top:22px}
+.guides .catalog .chart-bar h2{margin:0;padding:0;border:0}
+.chart-bar a{font-weight:700;font-size:14px}
+.guides .catalog .intro{max-width:64ch}
+@media(max-width:850px){.chart-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.chart-grid figcaption{font-size:14px}.chart-bar a{font-size:13px}}
+@media(max-width:520px){.chart-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 10px;margin-inline:-4px}.chart-grid figure{flex:0 0 82%;scroll-snap-align:start}.chart-bar{flex-wrap:wrap}.catalog .chart-grid.archive{display:grid;grid-template-columns:1fr;overflow:visible}}
