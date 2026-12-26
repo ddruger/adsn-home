@@ -7,7 +7,7 @@ manifest = Path("research/charts.json")
 pages = [Path(p) for p in ("index.html","research/index.html","research/archive/index.html")]
 start, end = "<!-- chart-feed -->", "<!-- /chart-feed -->"
 
-def grid(cards, archive=False):
+def grid(cards, archive=False, home=False):
     rows = []
     for card in cards:
         src, title, alt, link = [card[k] for k in ("src","title","alt","source")]
@@ -20,7 +20,13 @@ def grid(cards, archive=False):
         stem = src.rsplit(".", 1)[0]
         if link.startswith("/answers/benchmarks/advertising-intensity/#annual-"):
             title += " · " + link.split("#annual-")[1][:4]
-        rows.append(f'<figure><a class="chart-art" href="{escape(link)}"><img loading="{"lazy" if archive else "eager"}" width="1080" height="1350" decoding="async" fetchpriority="{"high" if not rows and not archive else "auto"}" srcset="{stem}-400.webp 1x, {stem}-720.webp 2x" src="{stem}-400.webp" alt="{escape(alt)}"></a><figcaption><a href="{escape(link)}">{escape(title)} ↗</a></figcaption></figure>')
+        # Use actual slot widths: mobile carousel, tablet two-column, desktop four-column.
+        sizes = "(max-width: 520px) 82vw, (max-width: 850px) 47vw, (max-width: 1500px) 23vw, 340px"
+        if archive:
+            sizes = "(max-width: 520px) 92vw, (max-width: 850px) 47vw, (max-width: 1500px) 23vw, 340px"
+        loading = "lazy" if home or archive or rows else "eager"
+        priority = "auto" if not home and not archive and not rows else "low"
+        rows.append(f'<figure><a class="chart-art" href="{escape(link)}"><img loading="{loading}" width="1080" height="1350" decoding="async" fetchpriority="{priority}" srcset="{stem}-400.webp 400w, {stem}-720.webp 720w" sizes="{sizes}" src="{stem}-400.webp" alt="{escape(alt)}"></a><figcaption><a href="{escape(link)}">{escape(title)} ↗</a></figcaption></figure>')
     return '<div class="chart-grid'+(' archive' if archive else '')+'">\n'+'\n'.join(rows)+'\n</div>'
 
 def with_charts(html, route, batches):
@@ -74,9 +80,8 @@ def render(batches):
             cards.append(card)
     if not cards:
         raise ValueError("Empty feed")
-    featured = grid(cards[:4])
     result = {}
-    for page, markup in zip(pages, [featured, featured, grid(cards, True)]):
+    for page, markup in zip(pages, [grid(cards[:4], home=True), grid(cards[:4]), grid(cards, True)]):
         html = page.read_text()
         if html.count(start)!=1 or html.count(end)!=1 or html.index(start)>html.index(end):
             raise ValueError(page)
