@@ -1,14 +1,13 @@
 (() => {
+  for (const [rel,href,size] of [['icon','/assets/red-a-v2.png',96],['apple-touch-icon','/assets/red-a-touch-v2.png',180]]) {
+    const link=document.querySelector('link[rel~="'+rel+'"]') || document.createElement('link');
+    if(link.getAttribute('href')!==href){
+      link.rel=rel;link.type='image/png';link.sizes=size+'x'+size;link.href=href;
+      if(!link.isConnected)document.head.append(link);
+    }
+  }
   const bar=document.querySelector('.site-head .network');
   if(!bar)return;
-  if(!document.querySelector('link[rel~="icon"]')){
-    const icon=document.createElement('link');
-    icon.rel='icon';icon.href='/assets/favicon.png?v=red1';document.head.append(icon);
-  }
-  if(!document.querySelector('link[rel="apple-touch-icon"]')){
-    const touch=document.createElement('link');
-    touch.rel='apple-touch-icon';touch.href='/assets/apple-touch-icon.png?v=red1';document.head.append(touch);
-  }
   const guide=bar.querySelector('#guide');
   const primary=[["/episodes/","Watch"],["/daily/","Daily"],["/news/","News"],["/research/","Research"],["/IRL/","IRL"],["/ventures/","Ventures"],["/sponsor/","Sponsor"]];
   const secondary=[['/about/','About'],['/sponsor/','Sponsor']];
