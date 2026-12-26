@@ -18,8 +18,47 @@ def grid(cards, archive=False):
         if not title.strip() or not alt.strip():
             raise ValueError("Missing caption")
         stem = src.rsplit(".", 1)[0]
-        rows.append(f'<figure><a class="chart-art" href="{escape(link)}"><img loading="{"lazy" if archive else "eager"}" width="1080" height="1350" decoding="async" fetchpriority="{"high" if not rows and not archive else "auto"}" srcset="{stem}-400.webp 1x, {stem}-720.webp 2x" src="{stem}-400.webp" alt="{escape(alt)}"></a><figcaption><a href="{escape(link)}">{escape(title)} ↗</a><a class="chart-original" href="{src}" aria-label="Full-size image for {escape(title)}">Full-size image</a></figcaption></figure>')
+        if link.startswith("/answers/benchmarks/advertising-intensity/#annual-"):
+            title += " · " + link.split("#annual-")[1][:4]
+        rows.append(f'<figure><a class="chart-art" href="{escape(link)}"><img loading="{"lazy" if archive else "eager"}" width="1080" height="1350" decoding="async" fetchpriority="{"high" if not rows and not archive else "auto"}" srcset="{stem}-400.webp 1x, {stem}-720.webp 2x" src="{stem}-400.webp" alt="{escape(alt)}"></a><figcaption><a href="{escape(link)}">{escape(title)} ↗</a></figcaption></figure>')
     return '<div class="chart-grid'+(' archive' if archive else '')+'">\n'+'\n'.join(rows)+'\n</div>'
+
+def with_charts(html, route, batches):
+    """Place each approved chart at its cited reporting period."""
+    html = re.sub(r'<!-- data-charts -->.*?<!-- /data-charts -->', '', html, flags=re.S)
+    groups = {}
+    for batch in batches:
+        for card in batch['cards']:
+            path, _, anchor = card['source'].partition('#')
+            if path == route:
+                groups.setdefault(anchor, []).append(card)
+    for anchor, cards in groups.items():
+        grid(cards)  # same path and metadata validation as the feeds
+        if anchor:
+            match = re.search(r'<[^>]+\bid="'+re.escape(anchor)+r'"[^>]*>', html)
+            if not match:
+                raise ValueError('Missing chart anchor '+route+'#'+anchor)
+            pos = match.end()
+            if match[0].startswith('<section'):
+                intro = re.match(r'\s*<h2.*?</h2>\s*(?:<p>.*?</p>)?',html[pos:],re.S)
+                if intro: pos += intro.end()
+            else:
+                pos = match.start()
+        else:
+            pos = html.index('</h1>')+5
+        block = '<!-- data-charts -->'
+        if route.endswith('/advertising-intensity/') and anchor.startswith('annual-'):
+            block += '<p class="annual-note"><strong>Full calendar year.</strong> We add a year once all 12 companies report both advertising expense and revenue for January through December.</p>'
+        block += '<div class="period-charts">'
+        for c in cards:
+            stem = c['src'].rsplit('.',1)[0]
+            block += f'<img loading="lazy" decoding="async" width="1080" height="1350" src="{stem}-720.webp" srcset="{stem}-400.webp 400w, {stem}-720.webp 720w, {c["src"]} 1080w" sizes="(max-width: 540px) 90vw, {"360px" if len(cards)==1 else "238px"}" alt="{escape(c["alt"])}">'
+        block += '</div><!-- /data-charts -->'
+        html = html[:pos]+block+html[pos:]
+    style = '<link rel="stylesheet" href="/assets/research-cards.css?v=3">'
+    if groups and style not in html:
+        html=html.replace('</head>',style+'</head>')
+    return html
 
 def render(batches):
     ids, paths, cards = set(), set(), []
@@ -42,6 +81,11 @@ def render(batches):
         if html.count(start)!=1 or html.count(end)!=1 or html.index(start)>html.index(end):
             raise ValueError(page)
         result[page] = html.split(start)[0]+start+'\n'+markup+'\n'+end+html.split(end)[1]
+    for route in sorted({card['source'].split('#')[0] for card in cards}):
+        if not route.endswith('/') or route in ('/research/', '/research/archive/'):
+            raise ValueError('Use a specific research page: '+route)
+        page = Path(route.lstrip('/'))/'index.html'
+        result[page] = with_charts(page.read_text(),route,batches)
     return result
 
 if __name__ == "__main__":

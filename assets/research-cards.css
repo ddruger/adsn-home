@@ -12,4 +12,9 @@
 .guides .catalog .intro{max-width:64ch}
 @media(max-width:850px){.chart-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.chart-grid figcaption{font-size:14px}.chart-bar a{font-size:13px}}
 @media(max-width:520px){.chart-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 10px;margin-inline:-4px}.chart-grid figure{flex:0 0 82%;scroll-snap-align:start}.chart-bar{flex-wrap:wrap}.catalog .chart-grid.archive{display:grid;grid-template-columns:1fr;overflow:visible}}
-.chart-grid figcaption a.chart-original{display:block;width:fit-content;font-size:13px;line-height:1.5;font-weight:400;margin-top:3px;text-decoration:underline;text-underline-offset:2px}
+
+.period-charts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 24px}
+.period-charts img{display:block;width:100%;height:auto;border:1px solid #11254430}
+.period-charts img:only-child{grid-column:1/-1;max-width:360px;margin:auto}
+.annual-note{font-size:15px;line-height:1.5;border-left:3px solid #bc1917;padding-left:14px}
+@media(max-width:540px){.period-charts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.period-charts img{flex:0 0 87%;width:87%;scroll-snap-align:start}.period-charts img:only-child{width:100%;flex-basis:100%}}

@@ -3,6 +3,7 @@ import json, re, statistics, math
 from pathlib import Path
 from html import escape as e
 from datetime import date
+from publish_charts import with_charts, manifest
 from xml.etree import ElementTree as ET
 
 root=Path('answers')
@@ -37,6 +38,7 @@ def publish(path,title,desc,body,data,kind='Dataset'):
 {header}<main><div class="label"><a href="/research/">ADSN Research</a> / <a href="/answers/{path.split('/')[0]}/">{path.split('/')[0]}</a></div>
 <h1>{e(title)}</h1><p id="answer" class="intro">{e(desc)}</p><nav><a href="data.json">Download JSON</a><a href="#method">Method</a><a href="#cite">Cite</a></nav>{body}
 <section id="cite"><h2>Cite this page</h2><p>ADSN Research. {link(url,title)}.</p></section></main>{footer}'''
+    page=with_charts(page,'/answers/'+path+'/',read(manifest))
     (folder/'index.html').write_text(page)
     (folder/'data.json').write_text(dump(dict(publisher='ADSN',url=url,title=title,answer=desc,**data)))
 def table(labels,rows):
@@ -98,7 +100,7 @@ def ratio(r):
 bench=[
 benchmark('ad-growth','Who captured the growth in ad revenue?','Each company’s change in advertising revenue divided by the combined change for Google, Meta and Amazon. We compare identical calendar periods a year apart and show periods of positive net growth only. A decline can produce a negative share. YouTube is already in Google. This measures growth within the three companies, not global market share.',growth,dollars),
 benchmark('youtube-share','How much of Google’s ad revenue comes from YouTube?','YouTube advertising revenue divided by Google advertising revenue for the same reporting period. Excludes YouTube subscriptions and other non-ad sales. The denominator includes YouTube.',video,mix),
-benchmark('advertising-intensity','How much revenue goes to advertising?','Unweighted median of advertising expense divided by total revenue. We use the same twelve companies with continuous calendar-year data from 2021 through 2025. Only complete years appear. We exclude broader marketing measures. Accounting policies vary. This selected panel does not estimate media spend or an industry norm.',intensity,ratio)]
+benchmark('advertising-intensity','How much revenue goes to advertising?','Unweighted median of advertising expense divided by total revenue. We use the same twelve companies with continuous calendar-year data since 2021. Only complete years appear. We exclude broader marketing measures. Accounting policies vary. This selected panel does not estimate media spend or an industry norm.',intensity,ratio)]
 publish('benchmarks','ADSN Benchmarks','Follow the growth in ad sales, YouTube’s share of Google ads and advertising costs at 12 public companies.',''.join('<a class="link" href="'+b['url']+'">'+e(b['title'])+'</a><p>'+e(b['latest'])+'</p>' for b in bench)+'<h2 id="method">Method and sources</h2><p>ADSN calculates each series from <a href="/answers/earnings/">SEC filings</a>. Every observation links to its inputs. Missing periods stay empty. Quarterly and full-year observations overlap.</p>',dict(series=bench),'CollectionPage')
 
 archive=read('answers/interviews/episodes.json')
