@@ -17,22 +17,23 @@ def dump(x): return json.dumps(x,ensure_ascii=False,indent=2,allow_nan=False)+'\
 def link(url,label):
     assert url.startswith(('https://','/','#'))
     return f'<a href="{e(url)}">{e(label)}</a>'
+share_images=read('social/preview-index.json')
 pages=[]
 def publish(path,title,desc,body,data,kind='Dataset'):
     folder=root/path
     folder.mkdir(exist_ok=True,parents=True)
     url=base+path+'/'
     pages.append(url)
-    img='https://theadsn.com/social/'+'adsn-paper'+'.jpg'
+    img='https://theadsn.com'+share_images.get('/answers/'+path+'/', '/social/research.jpg')
     schema={'@context':'https://schema.org','@type':kind,'name':title,'url':url,'description':desc,'publisher':{'@type':'Organization','name':'ADSN','url':'https://theadsn.com/'},'image':img}
     if kind=='Dataset':
         schema.update(distribution={'@type':'DataDownload','encodingFormat':'application/json','contentUrl':url+'data.json'},citation='https://theadsn.com/answers/earnings/')
     if kind=='Article':
         schema.update(headline=title,author=schema['publisher'],citation=data['sources'],about={'@type':'PodcastEpisode','name':data['episode'],'datePublished':data['date'],'url':data['sources'][0]})
-    tags={'og:title':title+' | ADSN','og:url':url,'og:type':'article' if kind=='Article' else 'website','og:site_name':'ADSN','og:image':img,'og:image:width':'1200','og:image:height':'630','og:image:type':'image/jpeg','og:description':desc,'twitter:card':'summary_large_image','twitter:image':img,'twitter:title':title+' | ADSN','twitter:description':desc}
+    tags={'og:title':title+' | ADSN','og:url':url,'og:type':'article' if kind=='Article' else 'website','og:site_name':'ADSN','og:image':img,'og:image:width':'1200','og:image:height':'630','og:image:type':'image/png' if img.endswith('.png') else 'image/jpeg','og:image:alt':title,'og:image:secure_url':img,'twitter:image:alt':title,'og:description':desc,'twitter:card':'summary_large_image','twitter:image':img,'twitter:title':title+' | ADSN','twitter:description':desc}
     meta=''.join('<meta '+('property' if k.startswith('og:') else 'name')+'="'+k+'" content="'+e(v)+'">' for k,v in tags.items())
     ld=dump(schema).replace('<',r'\u003c')
-    page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | ADSN Research</title><link rel="canonical" href="{url}"><meta name="description" content="{e(desc)}">{meta}
+    page=f'''<!doctype html><html lang="en"><head><link rel="icon" type="image/png" sizes="96x96" href="/assets/red-a-v2.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/red-a-touch-v2.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | ADSN Research</title><link rel="canonical" href="{url}"><meta name="description" content="{e(desc)}">{meta}
 <link rel="alternate" type="application/json" href="{url}data.json"><script type="application/ld+json">{ld}</script>
 <link rel="stylesheet" href="/answers/style.css"><link rel="stylesheet" href="/assets/masthead.css?v=watch1"><script defer src="/assets/masthead.js?v=watch1"></script><script defer src="/assets/traffic.js"></script>
 <style>table{{width:100%;font-size:15px;border-collapse:collapse;font-variant-numeric:tabular-nums}}td,th{{text-align:right;padding:9px 4px;border-bottom:1px solid #11254444}}td:first-child,th:first-child{{text-align:left}}.scroll{{overflow-x:auto}}main nav{{display:flex;flex-wrap:wrap;gap:14px}}section{{scroll-margin-top:70px}}small{{font-size:15px}}.take a:hover{{color:white}}h3{{line-height:1.2}}.label a{{color:inherit}}</style></head>
