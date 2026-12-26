@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en"><head><link rel="icon" type="image/png" sizes="96x96" href="/assets/red-a-v2.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/red-a-touch-v2.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="/assets/network/BarlowCondensed-BoldItalic.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/network/network.css?v=fast4">
 <title>ADSN | Advertising News, Interviews and ADSN Daily</title><link rel="canonical" href="https://theadsn.com/"><meta name="description" content="ADSN covers the business of advertising. Watch interviews with marketers and founders, follow industry moves and read ADSN Daily every weekday.">
 <meta property="og:type" content="website">
@@ -34,18 +35,21 @@
 #follow p{font-size:14px;font-weight:400;line-height:1.45;text-wrap:balance}
 #follow .follow-links{display:flex;align-items:center;gap:clamp(14px,2vw,32px);white-space:nowrap}
 #follow a{display:inline-flex;align-items:center;gap:4px;min-height:44px}
-#home .growth-home-intro{display:block;text-align:center;padding:0 0 24px;margin-bottom:24px}
-#home .growth-home-title,#home .growth-home-dek{text-wrap:balance}
+@font-face{font-family:"ADSN Editorial";src:url("/assets/network/BarlowCondensed-BoldItalic.woff") format("woff");font-style:italic;font-weight:700;font-display:swap;unicode-range:U+0020,U+002E,U+0041-005A}
+#home .growth-home-intro{display:block;text-align:center;padding:7px 0 10px;margin:0 0 20px;border:0;border-block:2px solid var(--ink)}
+#home .growth-home-title{font-family:"ADSN Editorial","Arial Narrow",Arial,sans-serif;font-size:clamp(34px,4.4vw,62px);font-weight:700;font-style:italic;line-height:1.04;letter-spacing:-.015em;text-transform:uppercase;color:var(--ink);margin-bottom:4px!important;text-wrap:balance}
+#home .growth-home-dek{font-size:clamp(15px,1.35vw,18px);font-weight:700;line-height:1.35;color:var(--ink);text-wrap:balance}
 @media(max-width:960px){
  #follow{flex-direction:column;text-align:center;gap:6px;padding-bottom:10px}
 }
 @media(max-width:880px){
- #home .growth-home-intro{margin-bottom:0;border:0;padding:22px 0}
+ #home .growth-home-intro{padding:7px 0 9px;margin:12px 0 14px}
+ #home .growth-home-title{font-size:clamp(30px,5.4vw,44px)}
 }
 @media(max-width:600px){
- #home .growth-home-intro{padding:19px 0 20px}
- #home .growth-home-title{font-size:clamp(26px,7vw,32px);margin-bottom:7px!important}
- #home .growth-home-dek{font-size:15px}
+ #home .growth-home-intro{padding:6px 0 8px;margin:10px 0 12px}
+ #home .growth-home-title{font-size:clamp(19px,6.35vw,34px);line-height:1.08;margin-bottom:4px!important}
+ #home .growth-home-dek{font-size:clamp(11px,3.05vw,14px);line-height:1.3}
  #follow p{font-size:13px}
  #follow .follow-links{gap:clamp(8px,3.3vw,17px);flex-wrap:wrap;justify-content:center;row-gap:0}
 }
