@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/bc4e50e6c88a12cb/",
+  "title": "When is a creator better off sending viewers to a site they own?",
+  "answer": "The Ben Putley segment explores a model where creators use large platforms for discovery and sell ads on their own sites. Automated negotiations could make those direct sales easier for a small publisher to run.",
+  "episode": "The Agent Era: OpenAI Scoops OpenClaw, Manus Meets Ads Manager & Ben Putley on AI-Crypto Convergence",
+  "date": "2026-02-18",
+  "id": "bc4e50e6c88a12cb",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Agent-Era-OpenAI-Scoops-OpenClaw--Manus-Meets-Ads-Manager--Ben-Putley-on-AI-Crypto-Convergence-e3f7shn",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6MQy0SI1jMdjOj51HGtFRc/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 305,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 960,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 1325,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2930,
+      "topic": "Media economics"
+    }
+  ],
+  "guest": "Ben Putley",
+  "question": "When is a creator better off sending viewers to a site they own?",
+  "insight": "The Ben Putley segment explores a model where creators use large platforms for discovery and sell ads on their own sites. Automated negotiations could make those direct sales easier for a small publisher to run.",
+  "take": "Compare net ad revenue per thousand people reached on the discovery platform. Account for how many click through and what it costs to host and sell the inventory on your own site.",
+  "seconds": 2930,
+  "basis": "transcript"
+}

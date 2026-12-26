@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/aa178d0b01008cbf/",
+  "title": "How can a founder use an AI coding tool before writing code?",
+  "answer": "The Mike Khristo segment describes using Claude Code’s planning mode to interview a founder about an idea. The tool asks questions to clarify what the founder wants to build before putting together a plan.",
+  "episode": "ADSN is back! Agentic Commerce, Converging Media, and Mike Khristo on going from idea to launch with AI",
+  "date": "2026-01-20",
+  "id": "aa178d0b01008cbf",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN-is-back--Agentic-Commerce--Converging-Media--and-Mike-Khristo-on-going-from-idea-to-launch-with-AI-e3dti1s",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1H1QhCdzQu3zOR4SskIurZ/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 325,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 1167,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2169,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 2520,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Mike Khristo",
+  "question": "How can a founder use an AI coding tool before writing code?",
+  "insight": "The Mike Khristo segment describes using Claude Code’s planning mode to interview a founder about an idea. The tool asks questions to clarify what the founder wants to build before putting together a plan.",
+  "take": "Have the tool ask for the intended user, the smallest useful workflow and how success will be checked. Use those answers to agree on a prototype that one user can try.",
+  "seconds": 2169,
+  "basis": "transcript"
+}

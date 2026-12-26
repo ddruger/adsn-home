@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/d2f9d3830fd607bb/",
+  "title": "Why might an independent ad exchange need new publisher tools?",
+  "answer": "The Ari Paparo interview considers a scenario where Google Ads demand can flow through multiple exchanges. An independent AdX would then need to compete for publishers using rival ad servers, where it had little reason to build tools before.",
+  "episode": "ADSN | Ari Paparo on Google's path to ad tech dominance and stories along the way",
+  "date": "2025-08-29",
+  "id": "d2f9d3830fd607bb",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Ari-Paparo-on-Googles-path-to-ad-tech-dominance-and-stories-along-the-way-e37gbe8",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3XY0EsHDQoPEpD2DKpvhhB/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 746,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1203,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 1310,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1526,
+      "topic": "Retail and commerce"
+    }
+  ],
+  "guest": "Ari Paparo",
+  "question": "Why might an independent ad exchange need new publisher tools?",
+  "insight": "The Ari Paparo interview considers a scenario where Google Ads demand can flow through multiple exchanges. An independent AdX would then need to compete for publishers using rival ad servers, where it had little reason to build tools before.",
+  "take": "When weighing a new exchange, measure incremental bids and net yield after fees and latency. Check whether its integration is worth maintaining once buyers can access the same demand elsewhere.",
+  "seconds": 746,
+  "basis": "transcript"
+}

@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/7ce4cd6446607cb4/",
+  "title": "Why might retailers prefer to run shopping agents inside their own stores?",
+  "answer": "The Eric Seufert segment makes a case for agent-assisted purchases happening on retailers’ own platforms. It points to the pressure that outside agents’ transaction fees can put on retailer margins.",
+  "episode": "AI ad wars with Eric Seufert, Netflix (social) media battle, and OpenAI’s ecomm money grab.",
+  "date": "2026-01-26",
+  "id": "7ce4cd6446607cb4",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/AI-ad-wars-with-Eric-Seufert--Netflix-social-media-battle--and-OpenAIs-ecomm-money-grab-e3e89h0",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/17pf7xlAkA8lT3xb5kto0D/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 587,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 1754,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1847,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 2786,
+      "topic": "Retail and commerce"
+    }
+  ],
+  "guest": "Eric Seufert",
+  "question": "Why might retailers prefer to run shopping agents inside their own stores?",
+  "insight": "The Eric Seufert segment makes a case for agent-assisted purchases happening on retailers’ own platforms. It points to the pressure that outside agents’ transaction fees can put on retailer margins.",
+  "take": "Pilot an outside agent on a subset of products. Measure contribution after fees and returns, then compare with a holdout to see how many orders the agent actually added.",
+  "seconds": 2786,
+  "basis": "transcript"
+}

@@ -2,7 +2,7 @@
   "publisher": "ADSN",
   "url": "https://theadsn.com/answers/interviews/",
   "title": "ADSN Interview Insights",
-  "answer": "27 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
+  "answer": "36 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
   "interviews": [
     {
       "episode": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
@@ -334,8 +334,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/30-Minutes-Self-Driving-Cars-Are-Here-And-What-It-Means-for-You-ft--Harry-Campbell-e3n845u"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-e419333523da92fc",
-      "basis": "episode listing"
+      "guest": "Harry Campbell",
+      "question": "What does fleet size miss when comparing robotaxi operators?",
+      "insight": "Driverless Digest founder Harry Campbell contrasts Waymo’s operating experience with Tesla’s larger vehicle fleet. For Tesla, that scale matters to the robotaxi comparison only if it can translate into fully autonomous service.",
+      "take": "Compare completed driverless trips per active vehicle across comparable service areas. Include the hours each service actually runs so vehicle count does not stand in for availability.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/e419333523da92fc/",
+      "json": "https://theadsn.com/answers/interviews/e419333523da92fc/data.json"
     },
     {
       "episode": "No Permission Episode 1: Tackling the 67% GenZ Loneliness Epidemic ft. Carter Munk",
@@ -423,8 +428,14 @@
           "topic": "Building companies"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-a6bd7355b966afc6",
-      "basis": "topic index"
+      "guest": "Julia Knight",
+      "question": "What should a brand have before it builds a creator distribution program?",
+      "insight": "In Julia Knight’s interview, Citizen’s flow of user-submitted videos provided a steady supply of material to distribute with local creator accounts. The discussion highlights how much harder that approach is for brands without a comparable source of content.",
+      "take": "Before recruiting creators, spend two weeks counting how many usable stories your team can reliably source from customers or the product itself. Build the program around that cadence.",
+      "seconds": 1098,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/a6bd7355b966afc6/",
+      "json": "https://theadsn.com/answers/interviews/a6bd7355b966afc6/data.json"
     },
     {
       "episode": "The New Marketing Playbook That's Leaving Most Brands Behind (ft. Olivia Kory, Haus)",
@@ -487,8 +498,14 @@
           "topic": "Media economics"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-13a3ff905a88448f",
-      "basis": "topic index"
+      "guest": "George Zhou",
+      "question": "Which parts of founder-led marketing are easiest to hand to AI?",
+      "insight": "In the March interview with BUFFS co-founder George Zhou, drafting scripts, planning and scheduling content are examples of work AI can assist. The founder stays involved where the work depends on personal relationships and how he comes across on social media.",
+      "take": "Use AI to prepare the calendar and a first draft. Have the founder supply the actual product story and handle the replies, then compare time saved and the quality of customer conversations.",
+      "seconds": 791,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/13a3ff905a88448f/",
+      "json": "https://theadsn.com/answers/interviews/13a3ff905a88448f/data.json"
     },
     {
       "episode": "Block Cuts 40%, Data Centers vs Offices, and Bots on Bots on Bots | Ft. Bock Exec Dante DiCicco",
@@ -551,8 +568,14 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-d9b92e21e41b6c08",
-      "basis": "topic index"
+      "guest": "Bryan Kim",
+      "question": "Where can a brand influence a purchase before a shopping agent acts?",
+      "insight": "The Bryan Kim segment considers an agent that acts on preferences the customer already holds. In that scenario, brand advertising can influence a purchase by shaping the preferences a person brings to the agent.",
+      "take": "Measure how often buyers name or save a brand before delegating a purchase. Compare exposed and unexposed groups to see whether a campaign changes those starting preferences.",
+      "seconds": 1615,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/d9b92e21e41b6c08/",
+      "json": "https://theadsn.com/answers/interviews/d9b92e21e41b6c08/data.json"
     },
     {
       "episode": "The Agent Era: OpenAI Scoops OpenClaw, Manus Meets Ads Manager & Ben Putley on AI-Crypto Convergence",
@@ -580,8 +603,14 @@
           "topic": "Media economics"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-bc4e50e6c88a12cb",
-      "basis": "topic index"
+      "guest": "Ben Putley",
+      "question": "When is a creator better off sending viewers to a site they own?",
+      "insight": "The Ben Putley segment explores a model where creators use large platforms for discovery and sell ads on their own sites. Automated negotiations could make those direct sales easier for a small publisher to run.",
+      "take": "Compare net ad revenue per thousand people reached on the discovery platform. Account for how many click through and what it costs to host and sell the inventory on your own site.",
+      "seconds": 2930,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/bc4e50e6c88a12cb/",
+      "json": "https://theadsn.com/answers/interviews/bc4e50e6c88a12cb/data.json"
     },
     {
       "episode": "From Moltbook to Mars, ADSN Heading to the Olympics, Netflix Meets the Senate",
@@ -609,8 +638,14 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-fef031869d0349df",
-      "basis": "topic index"
+      "guest": "Steven Liss",
+      "question": "What could an AI conversation add to contextual advertising?",
+      "insight": "The Steven Liss segment describes AI answer engines intercepting some visits to the open web while creating a new place for contextual ads. A conversation gives advertisers context they can use to tailor both targeting and creative.",
+      "take": "Run the same offer as a fixed message and as copy tailored to the task. Compare incremental completions and track how often the tailored version introduces an unsupported claim.",
+      "seconds": 2480,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/fef031869d0349df/",
+      "json": "https://theadsn.com/answers/interviews/fef031869d0349df/data.json"
     },
     {
       "episode": "Sam Khoury on B2B Creator Businesses, Netflix+WB4EVA, the $1B Digital Twin, and Meta the Energy Company",
@@ -672,8 +707,14 @@
           "topic": "Retail and commerce"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-7ce4cd6446607cb4",
-      "basis": "topic index"
+      "guest": "Eric Seufert",
+      "question": "Why might retailers prefer to run shopping agents inside their own stores?",
+      "insight": "The Eric Seufert segment makes a case for agent-assisted purchases happening on retailers’ own platforms. It points to the pressure that outside agents’ transaction fees can put on retailer margins.",
+      "take": "Pilot an outside agent on a subset of products. Measure contribution after fees and returns, then compare with a holdout to see how many orders the agent actually added.",
+      "seconds": 2786,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/7ce4cd6446607cb4/",
+      "json": "https://theadsn.com/answers/interviews/7ce4cd6446607cb4/data.json"
     },
     {
       "episode": "ADSN is back! Agentic Commerce, Converging Media, and Mike Khristo on going from idea to launch with AI",
@@ -701,8 +742,14 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-aa178d0b01008cbf",
-      "basis": "topic index"
+      "guest": "Mike Khristo",
+      "question": "How can a founder use an AI coding tool before writing code?",
+      "insight": "The Mike Khristo segment describes using Claude Code’s planning mode to interview a founder about an idea. The tool asks questions to clarify what the founder wants to build before putting together a plan.",
+      "take": "Have the tool ask for the intended user, the smallest useful workflow and how success will be checked. Use those answers to agree on a prototype that one user can try.",
+      "seconds": 2169,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/aa178d0b01008cbf/",
+      "json": "https://theadsn.com/answers/interviews/aa178d0b01008cbf/data.json"
     },
     {
       "episode": "ADSN | Ari Paparo on Google's path to ad tech dominance and stories along the way",
@@ -730,8 +777,14 @@
           "topic": "Retail and commerce"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-d2f9d3830fd607bb",
-      "basis": "topic index"
+      "guest": "Ari Paparo",
+      "question": "Why might an independent ad exchange need new publisher tools?",
+      "insight": "The Ari Paparo interview considers a scenario where Google Ads demand can flow through multiple exchanges. An independent AdX would then need to compete for publishers using rival ad servers, where it had little reason to build tools before.",
+      "take": "When weighing a new exchange, measure incremental bids and net yield after fees and latency. Check whether its integration is worth maintaining once buyers can access the same demand elsewhere.",
+      "seconds": 746,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/d2f9d3830fd607bb/",
+      "json": "https://theadsn.com/answers/interviews/d2f9d3830fd607bb/data.json"
     },
     {
       "episode": "ASDSN | Andrew Covato on the latest on ad measurement and takeaways from Possible",

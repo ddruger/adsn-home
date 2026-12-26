@@ -410,7 +410,10 @@
       "artwork_kind": "original",
       "guests": [
         "Harry Campbell"
-      ]
+      ],
+      "guest": "Harry Campbell",
+      "insight_url": "https://theadsn.com/answers/interviews/e419333523da92fc/",
+      "question": "What does fleet size miss when comparing robotaxi operators?"
     },
     {
       "id": "7dd7c6eddf94de3a",
@@ -618,7 +621,10 @@
       "guests": [
         "Julia Knight"
       ],
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/27K2WMkgJkpZ5qJeRoRhiT/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/27K2WMkgJkpZ5qJeRoRhiT/transcript.srt",
+      "guest": "Julia Knight",
+      "insight_url": "https://theadsn.com/answers/interviews/a6bd7355b966afc6/",
+      "question": "What should a brand have before it builds a creator distribution program?"
     },
     {
       "id": "c30fefb5aa7074e9",
@@ -722,7 +728,10 @@
       "guests": [
         "George Zhou"
       ],
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3zNWAmVN7kyUymZG4KD7U5/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3zNWAmVN7kyUymZG4KD7U5/transcript.srt",
+      "guest": "George Zhou",
+      "insight_url": "https://theadsn.com/answers/interviews/13a3ff905a88448f/",
+      "question": "Which parts of founder-led marketing are easiest to hand to AI?"
     },
     {
       "id": "dbbf80997d9ea290",
@@ -767,7 +776,10 @@
       "guests": [
         "Bryan Kim"
       ],
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7mJGamapIVh8nezJMRXWGJ/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7mJGamapIVh8nezJMRXWGJ/transcript.srt",
+      "guest": "Bryan Kim",
+      "insight_url": "https://theadsn.com/answers/interviews/d9b92e21e41b6c08/",
+      "question": "Where can a brand influence a purchase before a shopping agent acts?"
     },
     {
       "id": "bc4e50e6c88a12cb",
@@ -782,7 +794,10 @@
       "guests": [
         "Ben Putley"
       ],
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6MQy0SI1jMdjOj51HGtFRc/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6MQy0SI1jMdjOj51HGtFRc/transcript.srt",
+      "guest": "Ben Putley",
+      "insight_url": "https://theadsn.com/answers/interviews/bc4e50e6c88a12cb/",
+      "question": "When is a creator better off sending viewers to a site they own?"
     },
     {
       "id": "fef031869d0349df",
@@ -797,7 +812,10 @@
       "guests": [
         "Steven Liss"
       ],
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/356wXfkQsIasmVzryOAA4j/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/356wXfkQsIasmVzryOAA4j/transcript.srt",
+      "guest": "Steven Liss",
+      "insight_url": "https://theadsn.com/answers/interviews/fef031869d0349df/",
+      "question": "What could an AI conversation add to contextual advertising?"
     },
     {
       "id": "5f60b08e31b0a088",
@@ -830,7 +848,10 @@
       "guests": [
         "Eric Seufert"
       ],
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/17pf7xlAkA8lT3xb5kto0D/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/17pf7xlAkA8lT3xb5kto0D/transcript.srt",
+      "guest": "Eric Seufert",
+      "insight_url": "https://theadsn.com/answers/interviews/7ce4cd6446607cb4/",
+      "question": "Why might retailers prefer to run shopping agents inside their own stores?"
     },
     {
       "id": "aa178d0b01008cbf",
@@ -845,7 +866,10 @@
       "guests": [
         "Mike Khristo"
       ],
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1H1QhCdzQu3zOR4SskIurZ/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1H1QhCdzQu3zOR4SskIurZ/transcript.srt",
+      "guest": "Mike Khristo",
+      "insight_url": "https://theadsn.com/answers/interviews/aa178d0b01008cbf/",
+      "question": "How can a founder use an AI coding tool before writing code?"
     },
     {
       "id": "d2f9d3830fd607bb",
@@ -856,7 +880,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Ari-Paparo-on-Googles-path-to-ad-tech-dominance-and-stories-along-the-way-e37gbe8",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42993833/42993833-1745282206629-ed885b3942dce.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3XY0EsHDQoPEpD2DKpvhhB/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3XY0EsHDQoPEpD2DKpvhhB/transcript.srt",
+      "guest": "Ari Paparo",
+      "insight_url": "https://theadsn.com/answers/interviews/d2f9d3830fd607bb/",
+      "question": "Why might an independent ad exchange need new publisher tools?"
     },
     {
       "id": "37e92cfbe98c2a26",

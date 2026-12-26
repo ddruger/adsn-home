@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/fef031869d0349df/",
+  "title": "What could an AI conversation add to contextual advertising?",
+  "answer": "The Steven Liss segment describes AI answer engines intercepting some visits to the open web while creating a new place for contextual ads. A conversation gives advertisers context they can use to tailor both targeting and creative.",
+  "episode": "From Moltbook to Mars, ADSN Heading to the Olympics, Netflix Meets the Senate",
+  "date": "2026-02-10",
+  "id": "fef031869d0349df",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/From-Moltbook-to-Mars--ADSN-Heading-to-the-Olympics--Netflix-Meets-the-Senate-e3etn2r",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/356wXfkQsIasmVzryOAA4j/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 824,
+      "topic": "Building companies"
+    },
+    {
+      "seconds": 931,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 1473,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2480,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Steven Liss",
+  "question": "What could an AI conversation add to contextual advertising?",
+  "insight": "The Steven Liss segment describes AI answer engines intercepting some visits to the open web while creating a new place for contextual ads. A conversation gives advertisers context they can use to tailor both targeting and creative.",
+  "take": "Run the same offer as a fixed message and as copy tailored to the task. Compare incremental completions and track how often the tailored version introduces an unsupported claim.",
+  "seconds": 2480,
+  "basis": "transcript"
+}

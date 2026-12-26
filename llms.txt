@@ -21,13 +21,22 @@
 - [Why does a dashcam network matter to physical AI?](https://theadsn.com/answers/interviews/f12d08a1d736d248/): Zach Greenberger · episode notes
 - [What can a small operator fund offer in a crowded round?](https://theadsn.com/answers/interviews/659f705a8fe5463e/): Max Rivera · episode notes
 - [Who buys ads when AI makes production cheaper?](https://theadsn.com/answers/interviews/8bb2265790bf0885/): Eric Seufert · episode notes
+- [What does fleet size miss when comparing robotaxi operators?](https://theadsn.com/answers/interviews/e419333523da92fc/): Harry Campbell · episode notes
 - [How can a social app tell whether coordinating plans is the real problem?](https://theadsn.com/answers/interviews/d7cd71150ede98be/): Carter Munk · episode notes
 - [What should a B2B executive keep doing when a comms team helps with their writing?](https://theadsn.com/answers/interviews/ed3df08a9c58aa27/): Joe Zappa · episode notes
 - [How can a B2B newsletter prove it reached potential customers?](https://theadsn.com/answers/interviews/5a7e586c7bee8e1f/): Adam Ryan · episode notes
 - [What changes when measurement starts controlling campaigns in real time?](https://theadsn.com/answers/interviews/259d26c6f4133956/): Brian Quinn · episode notes
+- [What should a brand have before it builds a creator distribution program?](https://theadsn.com/answers/interviews/a6bd7355b966afc6/): Julia Knight · transcript
 - [Where else does the branded search problem show up?](https://theadsn.com/answers/interviews/06f8d5564905e189/): Olivia Kory · transcript
+- [Which parts of founder-led marketing are easiest to hand to AI?](https://theadsn.com/answers/interviews/13a3ff905a88448f/): George Zhou · transcript
 - [Why does a restaurant’s system of record have an edge when it adds new tools?](https://theadsn.com/answers/interviews/ff426d66820ebfa6/): Dante DiCicco · transcript
+- [Where can a brand influence a purchase before a shopping agent acts?](https://theadsn.com/answers/interviews/d9b92e21e41b6c08/): Bryan Kim · transcript
+- [When is a creator better off sending viewers to a site they own?](https://theadsn.com/answers/interviews/bc4e50e6c88a12cb/): Ben Putley · transcript
+- [What could an AI conversation add to contextual advertising?](https://theadsn.com/answers/interviews/fef031869d0349df/): Steven Liss · transcript
 - [Why would a B2B creator run an event?](https://theadsn.com/answers/interviews/5f60b08e31b0a088/): Sam Khoury · episode notes
+- [Why might retailers prefer to run shopping agents inside their own stores?](https://theadsn.com/answers/interviews/7ce4cd6446607cb4/): Eric Seufert · transcript
+- [How can a founder use an AI coding tool before writing code?](https://theadsn.com/answers/interviews/aa178d0b01008cbf/): Mike Khristo · transcript
+- [Why might an independent ad exchange need new publisher tools?](https://theadsn.com/answers/interviews/d2f9d3830fd607bb/): Ari Paparo · transcript
 - [Does self-service advertising have to start with small businesses?](https://theadsn.com/answers/interviews/7c973f8002f243b4/): Jeffrey Mayer · transcript
 - [Why would an ad platform turn down direct revenue?](https://theadsn.com/answers/interviews/e77fd32f04ccd1df/): Gokul Rajaram · transcript
 - [Can ads fix a fintech product that users will not pay for?](https://theadsn.com/answers/interviews/70e3ca8a7daf51ec/): Nik Milanović · transcript
