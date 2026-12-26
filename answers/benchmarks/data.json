@@ -5,6 +5,12 @@
   "answer": "Follow the growth in ad sales, YouTube’s share of Google ads and advertising costs at 12 public companies.",
   "series": [
     {
+      "title": "Trailing 12-month rankings",
+      "url": "https://theadsn.com/answers/benchmarks/trailing-12-months/",
+      "latest": "Compare ad revenue and spending across companies with matching reporting dates. Each ranking shows its latest comparable period.",
+      "json": "https://theadsn.com/answers/benchmarks/trailing-12-months/data.json"
+    },
+    {
       "title": "Who captured the growth in ad revenue?",
       "url": "https://theadsn.com/answers/benchmarks/ad-growth/",
       "latest": "Q3 2026 · Meta accounted for 57.1% of the $22.743B year-over-year increase in combined Google, Meta and Amazon ad revenue.",

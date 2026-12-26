@@ -4,6 +4,7 @@
 ## ADSN original research
 - [Interview index](https://theadsn.com/answers/interviews/data.json): Episode dates, source links and listening markers. Topic markers do not attribute remarks to speakers.
 - [Benchmarks](https://theadsn.com/answers/benchmarks/data.json): Calculations include source observations and SEC filing URLs.
+- [Trailing 12-month rankings](https://theadsn.com/answers/benchmarks/trailing-12-months/)
 - [Who captured the growth in ad revenue?](https://theadsn.com/answers/benchmarks/ad-growth/)
 - [How much of Google’s ad revenue comes from YouTube?](https://theadsn.com/answers/benchmarks/youtube-share/)
 - [How much revenue goes to advertising?](https://theadsn.com/answers/benchmarks/advertising-intensity/)
