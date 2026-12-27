@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Private review | ADSN</title>
+<style>
+:root{color-scheme:light;--paper:#f5f2e9;--ink:#181717;--red:#cb282e;--muted:#615c54}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}body{min-height:100svh;display:grid;place-items:center;padding:24px}.panel{width:min(100%,460px);border-top:5px solid var(--red);padding:30px 30px 24px;background:#fffefa;box-shadow:0 16px 70px #3c322615}.wordmark{font-weight:1000;letter-spacing:-.09em;font-size:30px;line-height:1;color:var(--red);margin-bottom:38px}.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800;color:var(--muted)}h1{font-family:Georgia,serif;font-size:clamp(38px,10vw,58px);letter-spacing:-.065em;line-height:.95;margin:10px 0 18px}p{font-size:15px;line-height:1.6;color:var(--muted);margin:0 0 22px}label{font-size:13px;font-weight:700;display:block;margin-bottom:7px}input,button{width:100%;min-height:52px;border-radius:3px;font-size:16px}input{border:1px solid #ada9a0;padding:12px;color:var(--ink);background:#fff}input:focus{outline:2px solid var(--red);outline-offset:2px}button{margin-top:12px;background:var(--red);color:white;border:0;font-weight:800;cursor:pointer}button:disabled{opacity:.6;cursor:wait}.status{min-height:22px;font-size:13px;color:var(--muted);margin:12px 0 0}.status.error{color:#a32128}footer{border-top:1px solid #e2ded5;margin-top:24px;padding-top:15px;font-size:11px;color:var(--muted);line-height:1.5}a{color:inherit}
+</style></head><body><main class="panel"><div class="wordmark">ADSN</div><div class="kicker">ADSN Research / Private review</div><h1>The Snap Mafia.</h1><p>Enter the review password to explore the alumni directory.</p>
+<form id="unlock" autocomplete="off"><label for="password">Review password</label><input type="password" id="password" autocomplete="off" autocapitalize="none" spellcheck="false" required><button type="submit" id="button">Unlock directory</button><p id="status" class="status" role="status" aria-live="polite"></p></form>
+<footer>Private preview. Directory data is encrypted and the password is never sent to ADSN.<br><a href="https://theadsn.com/">Back to ADSN</a></footer></main>
+<script>
+'use strict';const manifest={"salt":"aBwaQiwZrFM0G95eV2C8YQ==","iv":"ij0ZEvDYGZjvZfQR","iterations":600000,"files":["payload-bdc3050184a4-00.bin","payload-bdc3050184a4-01.bin","payload-bdc3050184a4-02.bin","payload-bdc3050184a4-03.bin","payload-bdc3050184a4-04.bin","payload-bdc3050184a4-05.bin","payload-bdc3050184a4-06.bin","payload-bdc3050184a4-07.bin","payload-bdc3050184a4-08.bin","payload-bdc3050184a4-09.bin","payload-bdc3050184a4-10.bin","payload-bdc3050184a4-11.bin","payload-bdc3050184a4-12.bin"]};
+const form=document.querySelector('#unlock'),input=document.querySelector('#password'),button=document.querySelector('#button'),status=document.querySelector('#status');
+const decode=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function unlock(password){
+ if(!crypto.subtle||!window.DecompressionStream)throw new Error('browser-unsupported');
+ const passwordMaterial=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:decode(manifest.salt),iterations:manifest.iterations},passwordMaterial,{name:'AES-GCM',length:256},false,['decrypt']);
+ const pieces=await Promise.all(manifest.files.map(async filename=>{let response=await fetch('./'+filename,{cache:'force-cache',credentials:'omit',referrerPolicy:'no-referrer'});if(!response.ok)throw new Error('download-failed');return new Uint8Array(await response.arrayBuffer())}));
+ const payload=new Uint8Array(pieces.reduce((n,p)=>n+p.byteLength,0));let at=0;for(const piece of pieces){payload.set(piece,at);at+=piece.byteLength}
+ let plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(manifest.iv)},key,payload);
+ return await new Response(new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+}
+form.addEventListener('submit',async event=>{
+ event.preventDefault();if(button.disabled)return;
+ const password=input.value;input.value='';button.disabled=true;status.className='status';status.textContent='Unlocking…';
+ try{let html=await unlock(password);document.open();document.write(html);document.close();}
+ catch(error){button.disabled=false;status.className='status error';status.textContent=error.message==='download-failed'?'Preview could not load. Please try again.':error.message==='browser-unsupported'?'Please open this link in a current version of Safari or Chrome.':'Incorrect password. Please try again.';input.focus();}
+});
+</script></body></html>
