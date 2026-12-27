@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/52bfeb0a38e1a71a/",
+  "title": "What can ad load reveal about the cost of a free social app?",
+  "answer": "In an April 2025 discussion of the FTC’s Meta case, Alex Heath explained a theory raised in the case: even when users pay no subscription price, seeing more ads can make the service more costly to use.",
+  "episode": "ADSN | Alex Heath reports on the Google & Meta legal sagas",
+  "date": "2025-04-19",
+  "id": "52bfeb0a38e1a71a",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Alex-Heath-reports-on-the-Google--Meta-legal-sagas-e31oaul",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3GuAHqThoBRHrrM6YDER60/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 262,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 631,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 745,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 1720,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Alex Heath",
+  "question": "What can ad load reveal about the cost of a free social app?",
+  "insight": "In an April 2025 discussion of the FTC’s Meta case, Alex Heath explained a theory raised in the case: even when users pay no subscription price, seeing more ads can make the service more costly to use.",
+  "take": "When testing higher ad load, track revenue alongside how much organic content people see and whether they return over the following weeks. A short-term revenue gain can mask a decline in the experience that brings people back.",
+  "seconds": 745,
+  "basis": "transcript"
+}

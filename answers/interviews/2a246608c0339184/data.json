@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/2a246608c0339184/",
+  "title": "What can an enthusiastic early audience hide about a meeting tool?",
+  "answer": "Read AI founder David Shim recalled that early users found value in live meeting feedback for tasks such as sales presentations and teaching. Retention across the broader audience still fell short of what the team wanted.",
+  "episode": "Snap Mafia: David Shim, founder of Read AI, on building a better future of work with AI and the story of his $175M acquisition by Snap",
+  "date": "2024-08-05",
+  "id": "2a246608c0339184",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-David-Shim--founder-of-Read-AI--on-building-a-better-future-of-work-with-AI-and-the-story-of-his-175M-acquisition-by-Snap-e2ufq0i",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0dtOHggfrCYAQMGJQd0GOi/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 752,
+      "topic": "Building companies"
+    },
+    {
+      "seconds": 1190,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 1820,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 2220,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "David Shim",
+  "question": "What can an enthusiastic early audience hide about a meeting tool?",
+  "insight": "Read AI founder David Shim recalled that early users found value in live meeting feedback for tasks such as sales presentations and teaching. Retention across the broader audience still fell short of what the team wanted.",
+  "take": "Break retention out by the job users hired the tool to do. If one group returns at its next natural opportunity and others fade, build around that repeatable job before expanding distribution.",
+  "seconds": 1190,
+  "basis": "transcript"
+}

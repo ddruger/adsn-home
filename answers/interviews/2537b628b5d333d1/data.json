@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/2537b628b5d333d1/",
+  "title": "Can a synthetic model measure ad lift across platforms?",
+  "answer": "Asked whether AI could predict the incremental impact of ad campaigns, Andrew Covato suggested that individual platforms might get there sooner than a general cross-platform measurement tool.",
+  "episode": "ASDSN | Andrew Covato on the latest on ad measurement and takeaways from Possible",
+  "date": "2025-05-12",
+  "id": "2537b628b5d333d1",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ASDSN--Andrew-Covato-on-the-latest-on-ad-measurement-and-takeaways-from-Possible-e32n806",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/2r51yQfOPMwvhU04WIs12Q/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 81,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 199,
+      "topic": "Building companies"
+    },
+    {
+      "seconds": 589,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 892,
+      "topic": "Attribution and measurement"
+    }
+  ],
+  "guest": "Andrew Covato",
+  "question": "Can a synthetic model measure ad lift across platforms?",
+  "insight": "Asked whether AI could predict the incremental impact of ad campaigns, Andrew Covato suggested that individual platforms might get there sooner than a general cross-platform measurement tool.",
+  "take": "Before using a model to move budget, compare its lift estimates with randomized geo holdouts on each channel. A model calibrated on one platform needs a fresh test before it can compare that platform with another.",
+  "seconds": 589,
+  "basis": "transcript"
+}

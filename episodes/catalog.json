@@ -905,7 +905,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ASDSN--Andrew-Covato-on-the-latest-on-ad-measurement-and-takeaways-from-Possible-e32n806",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42993833/42993833-1745282206629-ed885b3942dce.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/2r51yQfOPMwvhU04WIs12Q/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/2r51yQfOPMwvhU04WIs12Q/transcript.srt",
+      "guest": "Andrew Covato",
+      "insight_url": "https://theadsn.com/answers/interviews/2537b628b5d333d1/",
+      "question": "Can a synthetic model measure ad lift across platforms?"
     },
     {
       "id": "8babd1d68323e933",
@@ -916,7 +919,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Payments-are-the-new-cookies--ads-in-AI--and-more-AI-ads-e326asv",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42993833/42993833-1745282206629-ed885b3942dce.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4LJq5JuUDu5msOUOfcPMef/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4LJq5JuUDu5msOUOfcPMef/transcript.srt",
+      "guest": "Alex Persky-Stern",
+      "insight_url": "https://theadsn.com/answers/interviews/8babd1d68323e933/",
+      "question": "How can ad platforms get AI-generated creative into advertisers’ hands?"
     },
     {
       "id": "52bfeb0a38e1a71a",
@@ -927,7 +933,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Alex-Heath-reports-on-the-Google--Meta-legal-sagas-e31oaul",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42993833/42993833-1745282206629-ed885b3942dce.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3GuAHqThoBRHrrM6YDER60/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3GuAHqThoBRHrrM6YDER60/transcript.srt",
+      "guest": "Alex Heath",
+      "insight_url": "https://theadsn.com/answers/interviews/52bfeb0a38e1a71a/",
+      "question": "What can ad load reveal about the cost of a free social app?"
     },
     {
       "id": "12b4ab040f1be61d",
@@ -938,7 +947,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Guest-Commentators-Eric-Seufert--Taylor-Holiday-e31e3mt",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42993833/42993833-1745282206629-ed885b3942dce.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0Gpnz8xM5TPSBFyKDuqKom/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0Gpnz8xM5TPSBFyKDuqKom/transcript.srt",
+      "guest": "Eric Seufert and Taylor Holiday",
+      "insight_url": "https://theadsn.com/answers/interviews/12b4ab040f1be61d/",
+      "question": "Why can cutting paid acquisition squeeze a retailer’s cash flow?"
     },
     {
       "id": "9a2dd4b4fb80fed3",
@@ -949,7 +961,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Tariffs--AI--more-AI--and-MA-e319n8e",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42993833/42993833-1745282206629-ed885b3942dce.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3VFcTu8j2LuMm8XoJ8DpWp/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3VFcTu8j2LuMm8XoJ8DpWp/transcript.srt",
+      "guest": "Conor McKenna",
+      "insight_url": "https://theadsn.com/answers/interviews/9a2dd4b4fb80fed3/",
+      "question": "What should an adtech acquirer look for beyond revenue growth?"
     },
     {
       "id": "a4fc761953b2b4e0",
@@ -960,7 +975,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Taking-Inventory-is-now-ADSN-The-Ads-Network-e31146c",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42993833/42993833-1745282206629-ed885b3942dce.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7mIuifr5MJMAdIqyhePfZZ/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7mIuifr5MJMAdIqyhePfZZ/transcript.srt",
+      "guest": "James Dickerson",
+      "insight_url": "https://theadsn.com/answers/interviews/a4fc761953b2b4e0/",
+      "question": "When do agency clients benefit from AI workflow automation?"
     },
     {
       "id": "1d6598863f36fb64",
@@ -993,7 +1011,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/MAJOR-UPDATE-from-James--Daniel--Conor-McKenna--Partner-at-LUMA--on-the-state-of-MA-markets-and-what-to-watch-for-heading-into-2025-e2ufq01",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/846b545a64bb78ff.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/12H7CrK916wflB5HrOvi24/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/12H7CrK916wflB5HrOvi24/transcript.srt",
+      "guest": "Conor McKenna",
+      "insight_url": "https://theadsn.com/answers/interviews/001a39d036f3748a/",
+      "question": "What software opportunity opens up when creators operate like businesses?"
     },
     {
       "id": "2a246608c0339184",
@@ -1004,7 +1025,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-David-Shim--founder-of-Read-AI--on-building-a-better-future-of-work-with-AI-and-the-story-of-his-175M-acquisition-by-Snap-e2ufq0i",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/f26f01ccbdc7a4e3.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0dtOHggfrCYAQMGJQd0GOi/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0dtOHggfrCYAQMGJQd0GOi/transcript.srt",
+      "guest": "David Shim",
+      "insight_url": "https://theadsn.com/answers/interviews/2a246608c0339184/",
+      "question": "What can an enthusiastic early audience hide about a meeting tool?"
     },
     {
       "id": "7c973f8002f243b4",

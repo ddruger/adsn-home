@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/8babd1d68323e933/",
+  "title": "How can ad platforms get AI-generated creative into advertisers’ hands?",
+  "answer": "Alex Persky-Stern described how Waymark worked mainly with platforms whose teams already served advertisers. Those teams could deliver AI-generated video through an existing creative service, so advertisers did not need to adopt a separate tool.",
+  "episode": "ADSN | Payments are the new cookies, ads in AI, and more AI ads.",
+  "date": "2025-04-30",
+  "id": "8babd1d68323e933",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/ADSN--Payments-are-the-new-cookies--ads-in-AI--and-more-AI-ads-e326asv",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4LJq5JuUDu5msOUOfcPMef/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 197,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 366,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1778,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1879,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Alex Persky-Stern",
+  "question": "How can ad platforms get AI-generated creative into advertisers’ hands?",
+  "insight": "Alex Persky-Stern described how Waymark worked mainly with platforms whose teams already served advertisers. Those teams could deliver AI-generated video through an existing creative service, so advertisers did not need to adopt a separate tool.",
+  "take": "Test the feature inside the workflow advertisers already use to submit assets. Measure first campaigns launched and time to a usable ad, and give advertisers a clear way to review and approve generated creative.",
+  "seconds": 1778,
+  "basis": "transcript"
+}

@@ -38,6 +38,14 @@
 - [Why might retailers prefer to run shopping agents inside their own stores?](https://theadsn.com/answers/interviews/7ce4cd6446607cb4/): Eric Seufert · transcript
 - [How can a founder use an AI coding tool before writing code?](https://theadsn.com/answers/interviews/aa178d0b01008cbf/): Mike Khristo · transcript
 - [Why might an independent ad exchange need new publisher tools?](https://theadsn.com/answers/interviews/d2f9d3830fd607bb/): Ari Paparo · transcript
+- [Can a synthetic model measure ad lift across platforms?](https://theadsn.com/answers/interviews/2537b628b5d333d1/): Andrew Covato · transcript
+- [How can ad platforms get AI-generated creative into advertisers’ hands?](https://theadsn.com/answers/interviews/8babd1d68323e933/): Alex Persky-Stern · transcript
+- [What can ad load reveal about the cost of a free social app?](https://theadsn.com/answers/interviews/52bfeb0a38e1a71a/): Alex Heath · transcript
+- [Why can cutting paid acquisition squeeze a retailer’s cash flow?](https://theadsn.com/answers/interviews/12b4ab040f1be61d/): Eric Seufert and Taylor Holiday · transcript
+- [What should an adtech acquirer look for beyond revenue growth?](https://theadsn.com/answers/interviews/9a2dd4b4fb80fed3/): Conor McKenna · transcript
+- [When do agency clients benefit from AI workflow automation?](https://theadsn.com/answers/interviews/a4fc761953b2b4e0/): James Dickerson · transcript
+- [What software opportunity opens up when creators operate like businesses?](https://theadsn.com/answers/interviews/001a39d036f3748a/): Conor McKenna · transcript
+- [What can an enthusiastic early audience hide about a meeting tool?](https://theadsn.com/answers/interviews/2a246608c0339184/): David Shim · transcript
 - [Does self-service advertising have to start with small businesses?](https://theadsn.com/answers/interviews/7c973f8002f243b4/): Jeffrey Mayer · transcript
 - [Why would an ad platform turn down direct revenue?](https://theadsn.com/answers/interviews/e77fd32f04ccd1df/): Gokul Rajaram · transcript
 - [Can ads fix a fintech product that users will not pay for?](https://theadsn.com/answers/interviews/70e3ca8a7daf51ec/): Nik Milanović · transcript
