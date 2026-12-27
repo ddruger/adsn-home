@@ -1,0 +1,14 @@
+/* Episode destination pages: keep playback above research and navigation. */
+.episode-intro{max-width:920px;margin:0 0 22px}
+.episode-intro .growth-links{margin:0 0 14px;font-size:14px}
+.episode-intro .growth-kicker{margin:0 0 6px}
+.episode-intro .growth-title{font-size:clamp(30px,4.1vw,56px);line-height:1.08;letter-spacing:-.045em;margin:6px 0 10px;text-wrap:balance}
+.episode-intro .growth-meta{color:var(--ink);letter-spacing:.03em;text-transform:none;margin:0}
+.episode-consume{max-width:920px;margin:0 0 34px}
+.episode-video{aspect-ratio:16/9;width:100%;background:var(--ink);border-radius:6px;overflow:hidden}
+.episode-video iframe{display:block;border:0; width:100%;height:100%}
+.episode-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;margin:14px 0 0}
+.episode-actions .growth-button{text-decoration:none}
+.episode-actions a:not(.growth-button){font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.episode-source-links{font-size:14px;margin-top:24px}
+@media(max-width:680px){.episode-intro{margin-bottom:16px}.episode-intro .growth-title{font-size:clamp(27px,6.7vw,38px);line-height:1.12}.episode-consume{margin-bottom:26px}.episode-actions .growth-button{min-height:44px;padding:10px 16px}.episode-actions{gap:10px 16px}}

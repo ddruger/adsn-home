@@ -60,15 +60,20 @@ const render = (function renderEpisodes({archive,insights,types,media=[],previou
   let excerpt=notes.find(x=>x.length>=55&&!/nbcuniversal|\bnbcu\b|comcast|universal ads|peacock|\bnbc\b|\bsky\b|xumo|freewheel/i.test(x))||"";
   if(excerpt.length>510){const cut=excerpt.slice(0,510);const sentence=Math.max(cut.lastIndexOf(". "),cut.lastIndexOf("? "),cut.lastIndexOf("! "));excerpt=sentence>100?cut.slice(0,sentence+1):cut.slice(0,cut.lastIndexOf(" "))+"…"}
   const desc=i?i.insight.slice(0,250):excerpt?excerpt.slice(0,240):"Listen to this "+item.show+" episode and explore its original sources.";
-  const title='<section class="growth-intro"><div class="growth-links">'+link("/episodes/","← All episodes")+'</div><p class="growth-kicker">'+esc(item.show)+'</p><h1 class="growth-title">'+esc(item.title)+'</h1><p class="growth-meta"><time datetime="'+item.date+'">'+labelDate(item.date)+'</time>'+(guestLabel(item)?' · '+esc(guestLabel(item)):'')+'</p><div class="growth-links">'+(item.source!==item.video?link(item.source,"Listen / show notes"):"")+(item.video?link(item.video,"Watch on YouTube"):"")+(item.transcript?link(item.transcript,"Source transcript (SRT)"):"")+'</div></section>';
+  const title='<section class="growth-intro episode-intro"><div class="growth-links">'+link("/episodes/","← All episodes")+'</div><p class="growth-kicker">'+esc(item.show)+'</p><h1 class="growth-title">'+esc(item.title)+'</h1><p class="growth-meta"><time datetime="'+item.date+'">'+labelDate(item.date)+'</time>'+(guestLabel(item)?' · '+esc(guestLabel(item)):'')+'</p></section>';
+  const vid=videoId(item.video);
+  const player=vid?'<div class="episode-video"><iframe src="https://www.youtube-nocookie.com/embed/'+vid+'?rel=0" title="Watch: '+esc(item.title)+'" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>':"";
+  const listen=item.source!==item.video?'<a href="'+esc(item.source)+'" class="growth-button">Listen to the episode</a>':"";
+  const watch=vid?link(item.video,"Open on YouTube"):"";
+  const consume='<section class="episode-consume" aria-label="Watch or listen">'+player+'<div class="episode-actions">'+listen+watch+'</div></section>';
   let body='<article class="growth-article">';
   if(item.original)body+='<p class="growth-note">This listing is a confirmed replay. '+link(item.original,"Original episode")+'</p>';
-  if(excerpt)body+='<h2>From the episode notes</h2><p>'+esc(excerpt)+'</p><p>'+link(item.source,"Read the full original episode notes")+'</p>';
+  if(excerpt)body+='<h2>About this episode</h2><p>'+esc(excerpt)+'</p><p>'+link(item.source,"Read the full original episode notes")+'</p>';
   if(i)body+='<h2>ADSN interview research</h2><h3>'+esc(i.question)+'</h3><p>'+esc(i.insight)+'</p><p>'+link(i.url,"Read the full analysis and source links")+'</p>';
-  if(item.transcript)body+='<p class="growth-note">The source transcript may contain automated caption errors. Check the recording before attributing a quote.</p>';
+  if(item.transcript)body+='<div class="growth-links episode-source-links">'+link(item.transcript,"Source transcript (SRT)")+'</div><p class="growth-note">The source transcript may contain automated caption errors. Check the recording before attributing a quote.</p>';
   if(!excerpt&&!i)body+='<p>Explore the original recording and episode notes using the source links above.</p>';
   body+='</article>';
-  paths["episodes/"+item.id+"/index.html"]=page({path:item.url,title:item.title,description:desc,body:title+body,image:item.artwork_kind==="original"?item.artwork:undefined,schema:"PodcastEpisode",schemaFields:{datePublished:item.date,partOfSeries:{"@type":"PodcastSeries",name:"ADSN",url:"https://theadsn.com/episodes/"},sameAs:item.source}});
+  paths["episodes/"+item.id+"/index.html"]=page({path:item.url,title:item.title,description:desc,body:title+consume+body,extraHead:'<link rel="stylesheet" href="/assets/episode-player.css?v=1">',image:item.artwork_kind==="original"?item.artwork:undefined,schema:"PodcastEpisode",schemaFields:{datePublished:item.date,partOfSeries:{"@type":"PodcastSeries",name:"ADSN",url:"https://theadsn.com/episodes/"},sameAs:item.source}});
  }
  return {paths,data};
 });
