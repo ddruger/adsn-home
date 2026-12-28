@@ -286,5 +286,73 @@
     "insight": "Read AI founder David Shim recalled that early users found value in live meeting feedback for tasks such as sales presentations and teaching. Retention across the broader audience still fell short of what the team wanted.",
     "take": "Break retention out by the job users hired the tool to do. If one group returns at its next natural opportunity and others fade, build around that repeatable job before expanding distribution.",
     "seconds": 1190
+  },
+  "8b2199f00755204e": {
+    "guest": "Andrew Covato",
+    "question": "Why do lift tests fail to change some ad budgets?",
+    "insight": "The interview identifies an organizational barrier to incrementality. A team can run a credible lift test and still have budgets and bonuses set by last-click attribution. The test can inform a presentation without changing the decision.",
+    "take": "Before running the test, have finance and marketing agree on the result that would trigger a budget move, who owns that move, and when it will happen. Track whether the budget actually changes.",
+    "seconds": 1573
+  },
+  "648927f31cae14ae": {
+    "guest": "Brendan McCarthy",
+    "question": "Where should marketing sit during a company transformation?",
+    "insight": "Criteo’s Brendan McCarthy discusses embedding marketing in cross-functional teams during a transformation and building an organization that can serve several stakeholders.",
+    "take": "Put a marketer on the team making the product and sales decisions. Compare the claims in the launch brief with what the product can demonstrate and what sales hears from customers. Resolve the gaps before announcing the change."
+  },
+  "bd1100737a1d985c": {
+    "guest": "Adam Greenberg",
+    "question": "What should a startup learn from legal before signing an acquisition term sheet?",
+    "insight": "In the Taking Inventory interview, former Ro general counsel Adam Greenberg describes looking at potential acquisitions early enough to identify the work needed to bring a target up to the buyer’s standards and flag risks that would persist after closing.",
+    "take": "Give those two categories separate estimates in the deal model. A one-time fix belongs in the integration budget. A recurring operating constraint should change the economics you are willing to buy.",
+    "seconds": 1898
+  },
+  "63de6894f527c03a": {
+    "guest": "Gabriel Ornelas",
+    "question": "What can a chef’s story add to a food campaign?",
+    "insight": "The On The Pass host’s interview distinguishes showing how a dish is made from explaining why it matters to the person or community making it. The second gives viewers a reason to care about a dish they may never have tried.",
+    "take": "With the same chef and dish, test a recipe-led cut against one that opens with the dish’s meaning. Compare saves and visits to the menu or product page to see which version earns attention that carries through.",
+    "seconds": 704
+  },
+  "eee9edee2e25773e": {
+    "guest": "Turner Novak",
+    "question": "How can a public social account become a distribution channel for an emerging fund?",
+    "insight": "The Taking Inventory notes trace Turner Novak’s newsletter, podcast and Banana Capital back to the same Twitter account, where he had built an audience through memes.",
+    "take": "Track whether the account generates qualified founder introductions and whether those founders come back through a newsletter, show or direct conversation. That tells you which part of the audience is becoming a durable network."
+  },
+  "ca27512af1bcf232": {
+    "guest": "Rajan Vaish",
+    "question": "What can an AI messaging app borrow from a chat network?",
+    "insight": "Easel put the creation and sending of AI-generated scenes inside iMessage. In the interview, founder Rajan Vaish describes a product that could start with conversations between people who already knew each other.",
+    "take": "Compare how often a first creation gets sent and receives a reply when it starts in an existing thread versus a standalone app. Count the recipients who make something themselves to see whether the chat integration can drive repeat use.",
+    "seconds": 1349
+  },
+  "d135f78acb214451": {
+    "guest": "Mike Dupree",
+    "question": "What does context add when an open-web ad buy has fewer cookie signals?",
+    "insight": "The discussion with Teads’ Mike Dupree identifies two reasons to care about the page carrying an ad. The surrounding material can meet a brand’s suitability rules, and the subject of the article can give the message a more relevant setting.",
+    "take": "Apply the same safety rules to both test groups. Restrict one to articles related to the offer, hold the creative constant, and compare reach and incremental response.",
+    "seconds": 1579
+  },
+  "47ac720782d8ab79": {
+    "guest": "Bryan Barletta",
+    "question": "What does a podcast download tell an advertiser about who heard the ad?",
+    "insight": "The interview with Sounds Profitable founder Bryan Barletta explains that a podcast player can fetch audio ahead of playback. A download can therefore include audio the listener never reaches.",
+    "take": "Ask the publisher what the buy counts and how it verifies ad delivery. Use a dedicated offer or a holdout to check whether the campaign moves the behavior you are buying.",
+    "seconds": 1160
+  },
+  "b849665d84640353": {
+    "guest": "Brian Quinn",
+    "question": "What changed in mobile install attribution after iOS 14?",
+    "insight": "In the interview, AppsFlyer’s Brian Quinn describes how mobile measurement partners once matched IDs from ad-network postbacks to installs across major platforms. He describes the shift toward building distinct integrations with individual platforms.",
+    "take": "Make a coverage map before combining install counts. For each network, record how the install was measured and what falls outside that method. Check whether the channel ranking holds up when you compare on a common basis.",
+    "seconds": 1142
+  },
+  "07211a9d0151c70a": {
+    "guest": "Daniel Tejada",
+    "question": "What changes when an advertiser buys Amazon audiences beyond its storefront?",
+    "insight": "The Daniel Tejada interview explains that Amazon’s demand-side platform can use Amazon audience data to buy ads on its own properties and through outside exchanges. That lets a buyer reach those audiences away from an Amazon shopping session.",
+    "take": "Separate on-Amazon and off-Amazon inventory in the buying plan. Compare their ability to reach new buyers at the same budget and give the off-site buy its own lift test before scaling it.",
+    "seconds": 284
   }
 }
