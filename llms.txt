@@ -48,8 +48,18 @@
 - [What can an enthusiastic early audience hide about a meeting tool?](https://theadsn.com/answers/interviews/2a246608c0339184/): David Shim · transcript
 - [Does self-service advertising have to start with small businesses?](https://theadsn.com/answers/interviews/7c973f8002f243b4/): Jeffrey Mayer · transcript
 - [Why would an ad platform turn down direct revenue?](https://theadsn.com/answers/interviews/e77fd32f04ccd1df/): Gokul Rajaram · transcript
+- [Why do lift tests fail to change some ad budgets?](https://theadsn.com/answers/interviews/8b2199f00755204e/): Andrew Covato · transcript
+- [Where should marketing sit during a company transformation?](https://theadsn.com/answers/interviews/648927f31cae14ae/): Brendan McCarthy · episode notes
+- [What should a startup learn from legal before signing an acquisition term sheet?](https://theadsn.com/answers/interviews/bd1100737a1d985c/): Adam Greenberg · transcript
+- [What can a chef’s story add to a food campaign?](https://theadsn.com/answers/interviews/63de6894f527c03a/): Gabriel Ornelas · transcript
 - [Can ads fix a fintech product that users will not pay for?](https://theadsn.com/answers/interviews/70e3ca8a7daf51ec/): Nik Milanović · transcript
+- [How can a public social account become a distribution channel for an emerging fund?](https://theadsn.com/answers/interviews/eee9edee2e25773e/): Turner Novak · episode notes
 - [Why can a single engagement metric mislead a Snapchat advertiser?](https://theadsn.com/answers/interviews/89311532c1d1b8d5/): Patrick Harris · transcript
+- [What can an AI messaging app borrow from a chat network?](https://theadsn.com/answers/interviews/ca27512af1bcf232/): Rajan Vaish · transcript
+- [What does context add when an open-web ad buy has fewer cookie signals?](https://theadsn.com/answers/interviews/d135f78acb214451/): Mike Dupree · transcript
+- [What does a podcast download tell an advertiser about who heard the ad?](https://theadsn.com/answers/interviews/47ac720782d8ab79/): Bryan Barletta · transcript
+- [What changed in mobile install attribution after iOS 14?](https://theadsn.com/answers/interviews/b849665d84640353/): Brian Quinn · transcript
+- [What changes when an advertiser buys Amazon audiences beyond its storefront?](https://theadsn.com/answers/interviews/07211a9d0151c70a/): Daniel Tejada · transcript
 - [How should a subscription service evaluate its ad business?](https://theadsn.com/answers/interviews/7b2fd3d6b26587de/): Per Sandell · episode notes
 - [What can a founder give up by raising venture capital?](https://theadsn.com/answers/interviews/8c8017587e359820/): Jesse Pujji · transcript
 

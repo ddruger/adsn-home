@@ -1,0 +1,29 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/b849665d84640353/",
+  "title": "What changed in mobile install attribution after iOS 14?",
+  "answer": "In the interview, AppsFlyer’s Brian Quinn describes how mobile measurement partners once matched IDs from ad-network postbacks to installs across major platforms. He describes the shift toward building distinct integrations with individual platforms.",
+  "episode": "Why the app economy is booming w/ the President of AppsFlyer, Brian Quinn",
+  "date": "2024-05-13",
+  "id": "b849665d84640353",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Why-the-app-economy-is-booming-w-the-President-of-AppsFlyer--Brian-Quinn-e2ufq2e",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0xnDuGe6cNLASKMp2vyDy9/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 1142,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 2182,
+      "topic": "Market structure"
+    }
+  ],
+  "guest": "Brian Quinn",
+  "question": "What changed in mobile install attribution after iOS 14?",
+  "insight": "In the interview, AppsFlyer’s Brian Quinn describes how mobile measurement partners once matched IDs from ad-network postbacks to installs across major platforms. He describes the shift toward building distinct integrations with individual platforms.",
+  "take": "Make a coverage map before combining install counts. For each network, record how the install was measured and what falls outside that method. Check whether the channel ranking holds up when you compare on a common basis.",
+  "seconds": 1142,
+  "basis": "transcript"
+}

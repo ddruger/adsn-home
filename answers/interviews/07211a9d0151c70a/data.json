@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/07211a9d0151c70a/",
+  "title": "What changes when an advertiser buys Amazon audiences beyond its storefront?",
+  "answer": "The Daniel Tejada interview explains that Amazon’s demand-side platform can use Amazon audience data to buy ads on its own properties and through outside exchanges. That lets a buyer reach those audiences away from an Amazon shopping session.",
+  "episode": "Amazon’s $50B ads business still hasn’t scratched the surface, and why non-endemic and social partnerships are the future, with Amazon expert Daniel Tejada",
+  "date": "2024-05-06",
+  "id": "07211a9d0151c70a",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Amazons-50B-ads-business-still-hasnt-scratched-the-surface--and-why-non-endemic-and-social-partnerships-are-the-future--with-Amazon-expert-Daniel-Tejada-e2ufq19",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1m7mU8evc1GKYnfoBIyH3c/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 284,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1990,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 2121,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2288,
+      "topic": "Attribution and measurement"
+    }
+  ],
+  "guest": "Daniel Tejada",
+  "question": "What changes when an advertiser buys Amazon audiences beyond its storefront?",
+  "insight": "The Daniel Tejada interview explains that Amazon’s demand-side platform can use Amazon audience data to buy ads on its own properties and through outside exchanges. That lets a buyer reach those audiences away from an Amazon shopping session.",
+  "take": "Separate on-Amazon and off-Amazon inventory in the buying plan. Compare their ability to reach new buyers at the same budget and give the off-site buy its own lift test before scaling it.",
+  "seconds": 284,
+  "basis": "transcript"
+}

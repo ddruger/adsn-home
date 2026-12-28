@@ -1,0 +1,33 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/bd1100737a1d985c/",
+  "title": "What should a startup learn from legal before signing an acquisition term sheet?",
+  "answer": "In the Taking Inventory interview, former Ro general counsel Adam Greenberg describes looking at potential acquisitions early enough to identify the work needed to bring a target up to the buyer’s standards and flag risks that would persist after closing.",
+  "episode": "What startups get wrong about lawyers and how to use legal for growth, with Adam Greenberg, former GC / head of legal at Warby Parker, Ro, and Blank Street",
+  "date": "2024-07-01",
+  "id": "bd1100737a1d985c",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/What-startups-get-wrong-about-lawyers-and-how-to-use-legal-for-growth--with-Adam-Greenberg--former-GC--head-of-legal-at-Warby-Parker--Ro--and-Blank-Street-e2ufq25",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5Kj2p1XZWaLiqKGCxycMQg/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 1204,
+      "topic": "Building companies"
+    },
+    {
+      "seconds": 1470,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1898,
+      "topic": "Acquisition and growth"
+    }
+  ],
+  "guest": "Adam Greenberg",
+  "question": "What should a startup learn from legal before signing an acquisition term sheet?",
+  "insight": "In the Taking Inventory interview, former Ro general counsel Adam Greenberg describes looking at potential acquisitions early enough to identify the work needed to bring a target up to the buyer’s standards and flag risks that would persist after closing.",
+  "take": "Give those two categories separate estimates in the deal model. A one-time fix belongs in the integration budget. A recurring operating constraint should change the economics you are willing to buy.",
+  "seconds": 1898,
+  "basis": "transcript"
+}

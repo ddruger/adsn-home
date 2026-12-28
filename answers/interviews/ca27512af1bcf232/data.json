@@ -1,0 +1,29 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/ca27512af1bcf232/",
+  "title": "What can an AI messaging app borrow from a chat network?",
+  "answer": "Easel put the creation and sending of AI-generated scenes inside iMessage. In the interview, founder Rajan Vaish describes a product that could start with conversations between people who already knew each other.",
+  "episode": "Snap Mafia: Rajan Vaish, founder of Easel, on building at the intersection of social and Gen AI and what he learned doing research at Stanford and Snap",
+  "date": "2024-05-30",
+  "id": "ca27512af1bcf232",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-Rajan-Vaish--founder-of-Easel--on-building-at-the-intersection-of-social-and-Gen-AI-and-what-he-learned-doing-research-at-Stanford-and-Snap-e2ufq2o",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/26JInv8yStw9204KWrZNs5/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 1096,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1349,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Rajan Vaish",
+  "question": "What can an AI messaging app borrow from a chat network?",
+  "insight": "Easel put the creation and sending of AI-generated scenes inside iMessage. In the interview, founder Rajan Vaish describes a product that could start with conversations between people who already knew each other.",
+  "take": "Compare how often a first creation gets sent and receives a reply when it starts in an existing thread versus a standalone app. Count the recipients who make something themselves to see whether the chat integration can drive repeat use.",
+  "seconds": 1349,
+  "basis": "transcript"
+}

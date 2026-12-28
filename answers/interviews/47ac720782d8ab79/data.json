@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/47ac720782d8ab79/",
+  "title": "What does a podcast download tell an advertiser about who heard the ad?",
+  "answer": "The interview with Sounds Profitable founder Bryan Barletta explains that a podcast player can fetch audio ahead of playback. A download can therefore include audio the listener never reaches.",
+  "episode": "The State of the Podcast Industry with with Bryan Barletta, founder of Sounds Profitable",
+  "date": "2024-05-20",
+  "id": "47ac720782d8ab79",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-State-of-the-Podcast-Industry-with-with-Bryan-Barletta--founder-of-Sounds-Profitable-e2ufq13",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0bYJbsimzqG8HUyx4FzZKq/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 860,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 1160,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 2446,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 2615,
+      "topic": "Creative and brand"
+    }
+  ],
+  "guest": "Bryan Barletta",
+  "question": "What does a podcast download tell an advertiser about who heard the ad?",
+  "insight": "The interview with Sounds Profitable founder Bryan Barletta explains that a podcast player can fetch audio ahead of playback. A download can therefore include audio the listener never reaches.",
+  "take": "Ask the publisher what the buy counts and how it verifies ad delivery. Use a dedicated offer or a holdout to check whether the campaign moves the behavior you are buying.",
+  "seconds": 1160,
+  "basis": "transcript"
+}

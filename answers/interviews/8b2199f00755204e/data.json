@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/8b2199f00755204e/",
+  "title": "Why do lift tests fail to change some ad budgets?",
+  "answer": "The interview identifies an organizational barrier to incrementality. A team can run a credible lift test and still have budgets and bonuses set by last-click attribution. The test can inform a presentation without changing the decision.",
+  "episode": "What any company can do to can improve ad measurement today, and the top measurement trends to know, with Andrew Covato",
+  "date": "2024-07-15",
+  "id": "8b2199f00755204e",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/What-any-company-can-do-to-can-improve-ad-measurement-today--and-the-top-measurement-trends-to-know--with-Andrew-Covato-e2ufq0v",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7nFAmd4sEDnCr8ywXbsQz3/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 556,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 1242,
+      "topic": "Retail and commerce"
+    },
+    {
+      "seconds": 1573,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 2139,
+      "topic": "Market structure"
+    }
+  ],
+  "guest": "Andrew Covato",
+  "question": "Why do lift tests fail to change some ad budgets?",
+  "insight": "The interview identifies an organizational barrier to incrementality. A team can run a credible lift test and still have budgets and bonuses set by last-click attribution. The test can inform a presentation without changing the decision.",
+  "take": "Before running the test, have finance and marketing agree on the result that would trigger a budget move, who owns that move, and when it will happen. Track whether the budget actually changes.",
+  "seconds": 1573,
+  "basis": "transcript"
+}

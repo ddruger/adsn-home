@@ -1,0 +1,33 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/d135f78acb214451/",
+  "title": "What does context add when an open-web ad buy has fewer cookie signals?",
+  "answer": "The discussion with Teads’ Mike Dupree identifies two reasons to care about the page carrying an ad. The surrounding material can meet a brand’s suitability rules, and the subject of the article can give the message a more relevant setting.",
+  "episode": "Mike Dupree, CRO of Teads, gives us an insider's look at the Twitter to X transition and why he made the move from walled garden to open web",
+  "date": "2024-05-27",
+  "id": "d135f78acb214451",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Mike-Dupree--CRO-of-Teads--gives-us-an-insiders-look-at-the-Twitter-to-X-transition-and-why-he-made-the-move-from-walled-garden-to-open-web-e2ufq17",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/41DoOmzuO15NSs299psIfk/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 325,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 975,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 1579,
+      "topic": "Creative and brand"
+    }
+  ],
+  "guest": "Mike Dupree",
+  "question": "What does context add when an open-web ad buy has fewer cookie signals?",
+  "insight": "The discussion with Teads’ Mike Dupree identifies two reasons to care about the page carrying an ad. The surrounding material can meet a brand’s suitability rules, and the subject of the article can give the message a more relevant setting.",
+  "take": "Apply the same safety rules to both test groups. Restrict one to articles related to the offer, hold the creative constant, and compare reach and incremental response.",
+  "seconds": 1579,
+  "basis": "transcript"
+}
