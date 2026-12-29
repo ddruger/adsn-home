@@ -58,7 +58,7 @@
 
 if (/^\/(?:daily|news|episodes|guests|clips)\//.test(location.pathname)) {
   const script=document.createElement('script');
-  script.src='/assets/share.js?v=1';
+  script.src='/assets/share.js?v=stories1';
   document.head.append(script);
 }
 

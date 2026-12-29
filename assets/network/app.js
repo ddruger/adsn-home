@@ -136,39 +136,4 @@ function scheduleAutoplay(){
  if(document.readyState==='complete')idle();else window.addEventListener('load',idle,{once:true})
 }
 scheduleAutoplay();
-const daily=$('.daily'),items=Array.from(daily.querySelectorAll('.story')),reader=document.createElement('section');
-reader.className='reader';daily.insertBefore(reader,$('.invite'));
-function attach(issue){
- if(!issue||!Array.isArray(issue.stories)||!issue.stories.length||!/^\d{4}-\d{2}-\d{2}$/.test(issue.date)||daily.classList.contains('open'))return;
- const link='/daily/'+issue.date+'/';
- $('.read').href=link;
- $('.stamp').textContent=new Date(issue.date+'T12:00Z').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'});
- while(items.length<issue.stories.length){const extra=items[items.length-1].cloneNode(true);extra.classList.remove('first');daily.insertBefore(extra,$('.read'));items.push(extra)}
- while(items.length>issue.stories.length)items.pop().remove();
- items.forEach((el,i)=>{
- const story=issue.stories[i];el.href=link+'#story-'+(i+1);el.querySelector('h3').textContent=story.title;
- const doc=new DOMParser().parseFromString(story.html,'text/html');
- el.querySelector('.label').textContent=doc.querySelector('.tag')?.textContent||'ADSN Daily';
- el.onclick=e=>{
- if(e.metaKey||e.ctrlKey||e.shiftKey)return;
- e.preventDefault();daily.style.setProperty('--height',tv.offsetHeight+'px');daily.classList.add('open');
- items.forEach(a=>a.style.display='none');$('.read').style.display='none';
- reader.innerHTML='<button class="back">All headlines</button><h2></h2>';
- reader.querySelector('h2').textContent=story.title;
- window.adsnShare?.(reader,el.getAttribute('href'),story.title,'story');
- for(const part of doc.querySelectorAll('p:not(.tag),.sources')){
- let p=document.createElement('p');if(part.classList.contains('sources'))p.className='sources';
- for(const child of part.childNodes){
- if(child.nodeName==='A'&&child.href.startsWith('https://')){let a=document.createElement('a');a.href=child.href;a.target='_blank';a.rel='noopener';a.textContent=child.textContent;p.append(a)}
- else if(['STRONG','B'].includes(child.nodeName)){let b=document.createElement('strong');b.textContent=child.textContent;p.append(b)}
- else p.append(child.textContent)
- }reader.append(p)}
- 
- $('.invite b').textContent='Want this in your inbox?';
- reader.querySelector('.back').onclick=()=>{daily.classList.remove('open');$('.invite b').textContent='Get the Daily free';items.forEach(a=>a.style.display='');$('.read').style.display='';reader.replaceChildren();el.focus({preventScroll:true});daily.scrollTop=0};
- daily.scrollTop=0;reader.querySelector('.back').focus({preventScroll:true});if(matchMedia('(max-width:880px)').matches)daily.scrollIntoView()
- }
- })
-}
-fetch('/daily/editions.json',{cache:'default'}).then(r=>{if(!r.ok)throw Error('Daily archive unavailable');return r.json()}).then(d=>{if(Array.isArray(d))attach(d[0])}).catch(()=>{});
 setInterval(()=>{if(ready&&player?.isMuted) soundLabel(player.isMuted())},800);

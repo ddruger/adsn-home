@@ -28,7 +28,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             node scripts/sync-daily-home.mjs
-            git add index.html sitemap.xml
+            git add index.html sitemap.xml 'daily/????-??-??/story-*/index.html'
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "Refresh homepage links from approved Daily archive"
             if git push origin HEAD:main; then exit 0; fi

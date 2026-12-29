@@ -61,7 +61,9 @@
     return {bar,copyValue,copy};
   }
   window.adsnShare=tools;
-  if(path.startsWith('/daily/')){
+  const storyTools=document.querySelector('[data-daily-story-share]');
+  if(storyTools)tools(storyTools,path,heading,'story');
+  else if(path.startsWith('/daily/')){
     const date=document.querySelector('.masthead time[datetime]')?.dateTime || path.split('/')[2];
     if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return;
     for(const article of document.querySelectorAll('article[id^="story-"]')){
