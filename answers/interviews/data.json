@@ -2,7 +2,7 @@
   "publisher": "ADSN",
   "url": "https://theadsn.com/answers/interviews/",
   "title": "ADSN Interview Insights",
-  "answer": "54 questions answered from interviews, with a listening index covering 108 episodes. Follow each insight back to the original conversation.",
+  "answer": "64 questions answered from interviews, with a listening index covering 108 episodes. Follow each insight back to the original conversation.",
   "interviews": [
     {
       "episode": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
@@ -1564,8 +1564,13 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-fbe5f569f9d6efc4",
-      "basis": "topic index"
+      "guest": "Garrett Rothstein",
+      "question": "What can a watchlist do when it spans multiple streaming services?",
+      "insight": "Queue founder Garrett Rothstein built a watchlist for movies and shows across streaming services. The viewer can keep track of what they want to watch in one place, even when the titles come from different catalogs.",
+      "take": "Track how often a saved title leads to a play, especially when it’s on a service the viewer rarely opens. A long watchlist can look like engagement while playing little role in what people actually watch.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/fbe5f569f9d6efc4/",
+      "json": "https://theadsn.com/answers/interviews/fbe5f569f9d6efc4/data.json"
     },
     {
       "episode": "Selling Undertone, setting up a family office, and reinventing retail ads with M3’s Michael Cassidy",
@@ -1581,8 +1586,14 @@
           "topic": "Media economics"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-3eead60d96e94f20",
-      "basis": "topic index"
+      "guest": "Michael Cassidy",
+      "question": "Who might buy ads from a retailer that sells only its own products?",
+      "insight": "Michael Cassidy’s interview distinguishes marketplaces, where merchants can buy ads for products they already sell there, from specialty retailers that make and sell their own goods. Those specialty retailers don’t start with the same pool of advertisers.",
+      "take": "Test a single advertiser whose product complements the purchase, such as a travel service on a luggage site. Measure ad revenue per visitor alongside checkout conversion so the retailer can see whether the placement pays for any lost sales.",
+      "seconds": 2047,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/3eead60d96e94f20/",
+      "json": "https://theadsn.com/answers/interviews/3eead60d96e94f20/data.json"
     },
     {
       "episode": "AI & Big Tech w/ Big Technology’s Alex Kantrowitz",
@@ -1610,8 +1621,14 @@
           "topic": "Retail and commerce"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-1d3e3f36b86c40bd",
-      "basis": "topic index"
+      "guest": "Alex Kantrowitz",
+      "question": "Where can an AI startup differentiate when it uses another company’s model?",
+      "insight": "In the 2024 interview with Alex Kantrowitz, search illustrates the difference between supplying a general-purpose model and building an application around a specific job. A startup can use a model built elsewhere and still design how people find information.",
+      "take": "Give users the same research tasks in the product and in a general-purpose chat app. Compare time to a verifiable answer and how often they return for the next task.",
+      "seconds": 1145,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/1d3e3f36b86c40bd/",
+      "json": "https://theadsn.com/answers/interviews/1d3e3f36b86c40bd/data.json"
     },
     {
       "episode": "The WTF is Roblox and how brands play in the metaverse episode w/ F84’s Geoffrey Reed",
@@ -1635,8 +1652,14 @@
           "topic": "Attribution and measurement"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-faa5bae09421df80",
-      "basis": "topic index"
+      "guest": "Geoffrey Reed",
+      "question": "What can a brand sell on Roblox besides access to an experience?",
+      "insight": "The interview with Floor 84’s Geoffrey Reed distinguishes digital merchandise from purchases inside a game. The episode notes point to Floor 84’s NBA Avatar Catalog as an example of a brand showing up through items players can wear.",
+      "take": "Give a group of players a branded avatar item and measure how often they equip it after leaving the experience. That tests whether the item keeps the brand visible beyond the original visit.",
+      "seconds": 1270,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/faa5bae09421df80/",
+      "json": "https://theadsn.com/answers/interviews/faa5bae09421df80/data.json"
     },
     {
       "episode": "Sunil Rayan, CBO of Moloco and former President of Disney+ Hotstar, on growing to 50M+ subscriber, the convergence of media & digital, and why it all comes down to LTV",
@@ -1664,8 +1687,14 @@
           "topic": "Retail and commerce"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-2ad6d299e6ec55f0",
-      "basis": "topic index"
+      "guest": "Sunil Rayan",
+      "question": "Why should streaming services design advertising and subscriptions together?",
+      "insight": "The interview with Sunil Rayan treats advertising and subscriptions as two ways the same streaming service earns money from its content. The discussion argues for integrating them as the service adds advertising.",
+      "take": "When changing ad load, compare total revenue per viewer across test groups and track watch time, paid upgrades, and cancellations. Higher ad revenue per session can still leave the service with less revenue per viewer.",
+      "seconds": 1005,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/2ad6d299e6ec55f0/",
+      "json": "https://theadsn.com/answers/interviews/2ad6d299e6ec55f0/data.json"
     },
     {
       "episode": "Alex Collmer, the co-founder of VidMob (and Def Jam Rapstar!) talks creative in an AI world and how marketers can adapt",
@@ -1693,8 +1722,14 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-75233665927f33a6",
-      "basis": "topic index"
+      "guest": "Alex Collmer",
+      "question": "What can a creative marketplace teach a founder before they build software?",
+      "insight": "The interview traces VidMob’s early offer to a marketplace that matched customers who needed stronger content with editors who could make it. That service came before VidMob began partnering with ad platforms.",
+      "take": "Look for repeat orders and edits that customers request across different editors. Those patterns can show which parts of a creative service are worth turning into software.",
+      "seconds": 431,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/75233665927f33a6/",
+      "json": "https://theadsn.com/answers/interviews/75233665927f33a6/data.json"
     },
     {
       "episode": "Snap Mafia Edition: Ellis Hamburger, founder of Meaning, storyteller at The Browser Co, and the voice of Snap for 7 years",
@@ -1722,8 +1757,13 @@
           "topic": "Creators and distribution"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-dd0c71ed8f9d7885",
-      "basis": "topic index"
+      "guest": "Ellis Hamburger",
+      "question": "Where should a startup’s brand voice show up besides its ads?",
+      "insight": "As Snapchat’s first writer, Ellis Hamburger worked on the language users saw in the product, as well as ads, press pitches, packaging, and even receipts from Spectacles vending machines. The same writing role covered both how people heard about Snap and what they read when they used it.",
+      "take": "Read a launch ad, first-run screen, and purchase receipt in order. Flag any place where the product changes vocabulary for the same action or drops the benefit the ad promised.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/dd0c71ed8f9d7885/",
+      "json": "https://theadsn.com/answers/interviews/dd0c71ed8f9d7885/data.json"
     },
     {
       "episode": "Spotify’s Per Sandell on the business of audio, building a $2B+ ads business, and embracing the hedged garden model",
@@ -1785,8 +1825,14 @@
           "topic": "Market structure"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-70b31cc31b97d936",
-      "basis": "topic index"
+      "guest": "Eric Seufert",
+      "question": "Why might a platform move ad spending from its network to inventory it owns?",
+      "insight": "The interview with Eric Seufert considers what happens when an ad platform keeps more of each dollar spent on its own properties. Shifting even part of the spend from third-party sites could protect profit if the difference in margins is large enough.",
+      "take": "If a buying tool steers spend toward its own properties, compare the change in the advertiser’s incremental sales with the change in the platform’s inventory mix. The platform’s margin can improve even when the buying decision delivers little extra value to the advertiser.",
+      "seconds": 613,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/70b31cc31b97d936/",
+      "json": "https://theadsn.com/answers/interviews/70b31cc31b97d936/data.json"
     },
     {
       "episode": "The Checkmate founders on hustling their way to the top of the App Store, how Gen Z thinks, and what the future of retail looks like",
@@ -1814,8 +1860,14 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-f806e9b752946d63",
-      "basis": "topic index"
+      "guest": "Harry Dixon and Rory Garton-Smith",
+      "question": "How can a shopping app reach younger customers before they start searching for deals?",
+      "insight": "The Checkmate interview describes an acquisition strategy built around places the team expected younger shoppers to spend time. The discussion points to short-form videos on TikTok and outreach on college campuses.",
+      "take": "Track first shopping actions and repeat use separately for TikTok and campus signups. That shows which channel reaches people who come back when they actually have something to buy.",
+      "seconds": 329,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/f806e9b752946d63/",
+      "json": "https://theadsn.com/answers/interviews/f806e9b752946d63/data.json"
     },
     {
       "episode": "Meta Reality Labs’ VP of Marketing, Shachar Scott, on how Meta is building the future in front of our eyes and redefining AR & VR",
@@ -1843,8 +1895,14 @@
           "topic": "Creative and brand"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-50afe9445776a92c",
-      "basis": "topic index"
+      "guest": "Shachar Scott",
+      "question": "What job does a hands-on demo do when buyers are new to a hardware category?",
+      "insight": "The Reality Labs interview with Shachar Scott describes getting people into a headset as a hurdle in selling VR. A hands-on demo gives a prospective buyer a way to experience the product before deciding whether to buy.",
+      "take": "Offer a demo to a randomly selected group of otherwise similar prospects. Track conversion and returns for both groups to see whether the experience improves the purchase decision.",
+      "seconds": 1880,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/50afe9445776a92c/",
+      "json": "https://theadsn.com/answers/interviews/50afe9445776a92c/data.json"
     },
     {
       "episode": "The Bitcoin Episode w/ @dotkrueger: why it’s up and why he thinks it’s going to change the world",

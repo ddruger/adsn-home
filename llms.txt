@@ -60,7 +60,17 @@
 - [What does a podcast download tell an advertiser about who heard the ad?](https://theadsn.com/answers/interviews/47ac720782d8ab79/): Bryan Barletta · transcript
 - [What changed in mobile install attribution after iOS 14?](https://theadsn.com/answers/interviews/b849665d84640353/): Brian Quinn · transcript
 - [What changes when an advertiser buys Amazon audiences beyond its storefront?](https://theadsn.com/answers/interviews/07211a9d0151c70a/): Daniel Tejada · transcript
+- [What can a watchlist do when it spans multiple streaming services?](https://theadsn.com/answers/interviews/fbe5f569f9d6efc4/): Garrett Rothstein · episode notes
+- [Who might buy ads from a retailer that sells only its own products?](https://theadsn.com/answers/interviews/3eead60d96e94f20/): Michael Cassidy · transcript
+- [Where can an AI startup differentiate when it uses another company’s model?](https://theadsn.com/answers/interviews/1d3e3f36b86c40bd/): Alex Kantrowitz · transcript
+- [What can a brand sell on Roblox besides access to an experience?](https://theadsn.com/answers/interviews/faa5bae09421df80/): Geoffrey Reed · transcript
+- [Why should streaming services design advertising and subscriptions together?](https://theadsn.com/answers/interviews/2ad6d299e6ec55f0/): Sunil Rayan · transcript
+- [What can a creative marketplace teach a founder before they build software?](https://theadsn.com/answers/interviews/75233665927f33a6/): Alex Collmer · transcript
+- [Where should a startup’s brand voice show up besides its ads?](https://theadsn.com/answers/interviews/dd0c71ed8f9d7885/): Ellis Hamburger · episode notes
 - [How should a subscription service evaluate its ad business?](https://theadsn.com/answers/interviews/7b2fd3d6b26587de/): Per Sandell · episode notes
+- [Why might a platform move ad spending from its network to inventory it owns?](https://theadsn.com/answers/interviews/70b31cc31b97d936/): Eric Seufert · transcript
+- [How can a shopping app reach younger customers before they start searching for deals?](https://theadsn.com/answers/interviews/f806e9b752946d63/): Harry Dixon and Rory Garton-Smith · transcript
+- [What job does a hands-on demo do when buyers are new to a hardware category?](https://theadsn.com/answers/interviews/50afe9445776a92c/): Shachar Scott · transcript
 - [What can a founder give up by raising venture capital?](https://theadsn.com/answers/interviews/8c8017587e359820/): Jesse Pujji · transcript
 
 ## ADSN earnings and advertising data

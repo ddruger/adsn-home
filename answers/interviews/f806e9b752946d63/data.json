@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/f806e9b752946d63/",
+  "title": "How can a shopping app reach younger customers before they start searching for deals?",
+  "answer": "The Checkmate interview describes an acquisition strategy built around places the team expected younger shoppers to spend time. The discussion points to short-form videos on TikTok and outreach on college campuses.",
+  "episode": "The Checkmate founders on hustling their way to the top of the App Store, how Gen Z thinks, and what the future of retail looks like",
+  "date": "2024-03-11",
+  "id": "f806e9b752946d63",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Checkmate-founders-on-hustling-their-way-to-the-top-of-the-App-Store--how-Gen-Z-thinks--and-what-the-future-of-retail-looks-like-e2ufq0g",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0Lrk9PiBle4tsNmdMhJmOR/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 329,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2091,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 2337,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 2443,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Harry Dixon and Rory Garton-Smith",
+  "question": "How can a shopping app reach younger customers before they start searching for deals?",
+  "insight": "The Checkmate interview describes an acquisition strategy built around places the team expected younger shoppers to spend time. The discussion points to short-form videos on TikTok and outreach on college campuses.",
+  "take": "Track first shopping actions and repeat use separately for TikTok and campus signups. That shows which channel reaches people who come back when they actually have something to buy.",
+  "seconds": 329,
+  "basis": "transcript"
+}

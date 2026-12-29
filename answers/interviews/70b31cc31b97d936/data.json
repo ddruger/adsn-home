@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/70b31cc31b97d936/",
+  "title": "Why might a platform move ad spending from its network to inventory it owns?",
+  "answer": "The interview with Eric Seufert considers what happens when an ad platform keeps more of each dollar spent on its own properties. Shifting even part of the spend from third-party sites could protect profit if the difference in margins is large enough.",
+  "episode": "Eric Seufert returns to discuss the state of the digital economy",
+  "date": "2024-03-18",
+  "id": "70b31cc31b97d936",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Eric-Seufert-returns-to-discuss-the-state-of-the-digital-economy-e2ufq0u",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7surWrWOwj29omUaMBLfMD/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 613,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 778,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 1063,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1342,
+      "topic": "Market structure"
+    }
+  ],
+  "guest": "Eric Seufert",
+  "question": "Why might a platform move ad spending from its network to inventory it owns?",
+  "insight": "The interview with Eric Seufert considers what happens when an ad platform keeps more of each dollar spent on its own properties. Shifting even part of the spend from third-party sites could protect profit if the difference in margins is large enough.",
+  "take": "If a buying tool steers spend toward its own properties, compare the change in the advertiser’s incremental sales with the change in the platform’s inventory mix. The platform’s margin can improve even when the buying decision delivers little extra value to the advertiser.",
+  "seconds": 613,
+  "basis": "transcript"
+}

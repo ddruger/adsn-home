@@ -1,0 +1,36 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/fbe5f569f9d6efc4/",
+  "title": "What can a watchlist do when it spans multiple streaming services?",
+  "answer": "Queue founder Garrett Rothstein built a watchlist for movies and shows across streaming services. The viewer can keep track of what they want to watch in one place, even when the titles come from different catalogs.",
+  "episode": "Snap Mafia Edition: Garrett Rothstein, founder of Queue, the modern day TV guide, on partnering with Zillow’s founder and getting on Chamath's radar",
+  "date": "2024-04-30",
+  "id": "fbe5f569f9d6efc4",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-Edition-Garrett-Rothstein--founder-of-Queue--the-modern-day-TV-guide--on-partnering-with-Zillows-founder-and-getting-on-Chamaths-radar-e2ufq0e",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7dAFfJlUUrC1buPG4ebfr3/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 1184,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1891,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 2072,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2562,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Garrett Rothstein",
+  "question": "What can a watchlist do when it spans multiple streaming services?",
+  "insight": "Queue founder Garrett Rothstein built a watchlist for movies and shows across streaming services. The viewer can keep track of what they want to watch in one place, even when the titles come from different catalogs.",
+  "take": "Track how often a saved title leads to a play, especially when it’s on a service the viewer rarely opens. A long watchlist can look like engagement while playing little role in what people actually watch.",
+  "basis": "episode notes"
+}

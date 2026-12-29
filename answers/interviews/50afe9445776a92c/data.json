@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/50afe9445776a92c/",
+  "title": "What job does a hands-on demo do when buyers are new to a hardware category?",
+  "answer": "The Reality Labs interview with Shachar Scott describes getting people into a headset as a hurdle in selling VR. A hands-on demo gives a prospective buyer a way to experience the product before deciding whether to buy.",
+  "episode": "Meta Reality Labs’ VP of Marketing, Shachar Scott, on how Meta is building the future in front of our eyes and redefining AR & VR",
+  "date": "2024-03-04",
+  "id": "50afe9445776a92c",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Meta-Reality-Labs-VP-of-Marketing--Shachar-Scott--on-how-Meta-is-building-the-future-in-front-of-our-eyes-and-redefining-AR--VR-e2ufq0t",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1zHhM1qiPUennyTI4LCaYh/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 652,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 940,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 1480,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1880,
+      "topic": "Creative and brand"
+    }
+  ],
+  "guest": "Shachar Scott",
+  "question": "What job does a hands-on demo do when buyers are new to a hardware category?",
+  "insight": "The Reality Labs interview with Shachar Scott describes getting people into a headset as a hurdle in selling VR. A hands-on demo gives a prospective buyer a way to experience the product before deciding whether to buy.",
+  "take": "Offer a demo to a randomly selected group of otherwise similar prospects. Track conversion and returns for both groups to see whether the experience improves the purchase decision.",
+  "seconds": 1880,
+  "basis": "transcript"
+}

@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/75233665927f33a6/",
+  "title": "What can a creative marketplace teach a founder before they build software?",
+  "answer": "The interview traces VidMob’s early offer to a marketplace that matched customers who needed stronger content with editors who could make it. That service came before VidMob began partnering with ad platforms.",
+  "episode": "Alex Collmer, the co-founder of VidMob (and Def Jam Rapstar!) talks creative in an AI world and how marketers can adapt",
+  "date": "2024-04-01",
+  "id": "75233665927f33a6",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Alex-Collmer--the-co-founder-of-VidMob-and-Def-Jam-Rapstar--talks-creative-in-an-AI-world-and-how-marketers-can-adapt-e2ufq1e",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/11rgFF2r9K7qor2N2oFYF3/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 431,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 718,
+      "topic": "Retail and commerce"
+    },
+    {
+      "seconds": 1809,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2118,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Alex Collmer",
+  "question": "What can a creative marketplace teach a founder before they build software?",
+  "insight": "The interview traces VidMob’s early offer to a marketplace that matched customers who needed stronger content with editors who could make it. That service came before VidMob began partnering with ad platforms.",
+  "take": "Look for repeat orders and edits that customers request across different editors. Those patterns can show which parts of a creative service are worth turning into software.",
+  "seconds": 431,
+  "basis": "transcript"
+}

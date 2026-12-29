@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/1d3e3f36b86c40bd/",
+  "title": "Where can an AI startup differentiate when it uses another company’s model?",
+  "answer": "In the 2024 interview with Alex Kantrowitz, search illustrates the difference between supplying a general-purpose model and building an application around a specific job. A startup can use a model built elsewhere and still design how people find information.",
+  "episode": "AI & Big Tech w/ Big Technology’s Alex Kantrowitz",
+  "date": "2024-04-22",
+  "id": "1d3e3f36b86c40bd",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/AI--Big-Tech-w-Big-Technologys-Alex-Kantrowitz-e2ufq0d",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1t2EaUHhxKZzpCzy3OVnOz/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 454,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1145,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1393,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 2232,
+      "topic": "Retail and commerce"
+    }
+  ],
+  "guest": "Alex Kantrowitz",
+  "question": "Where can an AI startup differentiate when it uses another company’s model?",
+  "insight": "In the 2024 interview with Alex Kantrowitz, search illustrates the difference between supplying a general-purpose model and building an application around a specific job. A startup can use a model built elsewhere and still design how people find information.",
+  "take": "Give users the same research tasks in the product and in a general-purpose chat app. Compare time to a verifiable answer and how often they return for the next task.",
+  "seconds": 1145,
+  "basis": "transcript"
+}

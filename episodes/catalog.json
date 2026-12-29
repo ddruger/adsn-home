@@ -1235,7 +1235,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-Edition-Garrett-Rothstein--founder-of-Queue--the-modern-day-TV-guide--on-partnering-with-Zillows-founder-and-getting-on-Chamaths-radar-e2ufq0e",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/e61b81bef0d78418.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7dAFfJlUUrC1buPG4ebfr3/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7dAFfJlUUrC1buPG4ebfr3/transcript.srt",
+      "guest": "Garrett Rothstein",
+      "insight_url": "https://theadsn.com/answers/interviews/fbe5f569f9d6efc4/",
+      "question": "What can a watchlist do when it spans multiple streaming services?"
     },
     {
       "id": "3eead60d96e94f20",
@@ -1246,7 +1249,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Selling-Undertone--setting-up-a-family-office--and-reinventing-retail-ads-with-M3s-Michael-Cassidy-e2ufq16",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/2811d7b37c81893e.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/10A8GuCBj2upIIodyaYtWB/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/10A8GuCBj2upIIodyaYtWB/transcript.srt",
+      "guest": "Michael Cassidy",
+      "insight_url": "https://theadsn.com/answers/interviews/3eead60d96e94f20/",
+      "question": "Who might buy ads from a retailer that sells only its own products?"
     },
     {
       "id": "1d3e3f36b86c40bd",
@@ -1257,7 +1263,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/AI--Big-Tech-w-Big-Technologys-Alex-Kantrowitz-e2ufq0d",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/2b8b7b17241b04bb.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1t2EaUHhxKZzpCzy3OVnOz/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1t2EaUHhxKZzpCzy3OVnOz/transcript.srt",
+      "guest": "Alex Kantrowitz",
+      "insight_url": "https://theadsn.com/answers/interviews/1d3e3f36b86c40bd/",
+      "question": "Where can an AI startup differentiate when it uses another company’s model?"
     },
     {
       "id": "faa5bae09421df80",
@@ -1268,7 +1277,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-WTF-is-Roblox-and-how-brands-play-in-the-metaverse-episode-w-F84s-Geoffrey-Reed-e2ufq2b",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/6c56fa8be2d02842.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5dQuwEC1ssH7G9GhzaSOZ5/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/5dQuwEC1ssH7G9GhzaSOZ5/transcript.srt",
+      "guest": "Geoffrey Reed",
+      "insight_url": "https://theadsn.com/answers/interviews/faa5bae09421df80/",
+      "question": "What can a brand sell on Roblox besides access to an experience?"
     },
     {
       "id": "2ad6d299e6ec55f0",
@@ -1279,7 +1291,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Sunil-Rayan--CBO-of-Moloco-and-former-President-of-Disney-Hotstar--on-growing-to-50M-subscriber--the-convergence-of-media--digital--and-why-it-all-comes-down-to-LTV-e2ufq0m",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/29cddc06aea999c8.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1P7KfVgKvZKxJ7iGPt1bX8/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1P7KfVgKvZKxJ7iGPt1bX8/transcript.srt",
+      "guest": "Sunil Rayan",
+      "insight_url": "https://theadsn.com/answers/interviews/2ad6d299e6ec55f0/",
+      "question": "Why should streaming services design advertising and subscriptions together?"
     },
     {
       "id": "75233665927f33a6",
@@ -1290,7 +1305,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Alex-Collmer--the-co-founder-of-VidMob-and-Def-Jam-Rapstar--talks-creative-in-an-AI-world-and-how-marketers-can-adapt-e2ufq1e",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/9f29cf7dcbd6155a.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/11rgFF2r9K7qor2N2oFYF3/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/11rgFF2r9K7qor2N2oFYF3/transcript.srt",
+      "guest": "Alex Collmer",
+      "insight_url": "https://theadsn.com/answers/interviews/75233665927f33a6/",
+      "question": "What can a creative marketplace teach a founder before they build software?"
     },
     {
       "id": "dd0c71ed8f9d7885",
@@ -1301,7 +1319,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-Edition-Ellis-Hamburger--founder-of-Meaning--storyteller-at-The-Browser-Co--and-the-voice-of-Snap-for-7-years-e2ufq1b",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/0214f0b4a9ff9aad.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/086VSB31bfbsEJtNpY3yNI/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/086VSB31bfbsEJtNpY3yNI/transcript.srt",
+      "guest": "Ellis Hamburger",
+      "insight_url": "https://theadsn.com/answers/interviews/dd0c71ed8f9d7885/",
+      "question": "Where should a startup’s brand voice show up besides its ads?"
     },
     {
       "id": "7b2fd3d6b26587de",
@@ -1326,7 +1347,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Eric-Seufert-returns-to-discuss-the-state-of-the-digital-economy-e2ufq0u",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/f28798517fa2e723.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7surWrWOwj29omUaMBLfMD/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/7surWrWOwj29omUaMBLfMD/transcript.srt",
+      "guest": "Eric Seufert",
+      "insight_url": "https://theadsn.com/answers/interviews/70b31cc31b97d936/",
+      "question": "Why might a platform move ad spending from its network to inventory it owns?"
     },
     {
       "id": "f806e9b752946d63",
@@ -1337,7 +1361,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/The-Checkmate-founders-on-hustling-their-way-to-the-top-of-the-App-Store--how-Gen-Z-thinks--and-what-the-future-of-retail-looks-like-e2ufq0g",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/825a6fbac923f5d1.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0Lrk9PiBle4tsNmdMhJmOR/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0Lrk9PiBle4tsNmdMhJmOR/transcript.srt",
+      "guest": "Harry Dixon and Rory Garton-Smith",
+      "insight_url": "https://theadsn.com/answers/interviews/f806e9b752946d63/",
+      "question": "How can a shopping app reach younger customers before they start searching for deals?"
     },
     {
       "id": "50afe9445776a92c",
@@ -1348,7 +1375,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Meta-Reality-Labs-VP-of-Marketing--Shachar-Scott--on-how-Meta-is-building-the-future-in-front-of-our-eyes-and-redefining-AR--VR-e2ufq0t",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/9fc64af83f6af451.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1zHhM1qiPUennyTI4LCaYh/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1zHhM1qiPUennyTI4LCaYh/transcript.srt",
+      "guest": "Shachar Scott",
+      "insight_url": "https://theadsn.com/answers/interviews/50afe9445776a92c/",
+      "question": "What job does a hands-on demo do when buyers are new to a hardware category?"
     },
     {
       "id": "2ab33cbd1d5be120",

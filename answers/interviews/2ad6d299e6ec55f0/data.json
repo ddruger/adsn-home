@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/2ad6d299e6ec55f0/",
+  "title": "Why should streaming services design advertising and subscriptions together?",
+  "answer": "The interview with Sunil Rayan treats advertising and subscriptions as two ways the same streaming service earns money from its content. The discussion argues for integrating them as the service adds advertising.",
+  "episode": "Sunil Rayan, CBO of Moloco and former President of Disney+ Hotstar, on growing to 50M+ subscriber, the convergence of media & digital, and why it all comes down to LTV",
+  "date": "2024-04-08",
+  "id": "2ad6d299e6ec55f0",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Sunil-Rayan--CBO-of-Moloco-and-former-President-of-Disney-Hotstar--on-growing-to-50M-subscriber--the-convergence-of-media--digital--and-why-it-all-comes-down-to-LTV-e2ufq0m",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/1P7KfVgKvZKxJ7iGPt1bX8/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 1005,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 1387,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 1791,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 1931,
+      "topic": "Retail and commerce"
+    }
+  ],
+  "guest": "Sunil Rayan",
+  "question": "Why should streaming services design advertising and subscriptions together?",
+  "insight": "The interview with Sunil Rayan treats advertising and subscriptions as two ways the same streaming service earns money from its content. The discussion argues for integrating them as the service adds advertising.",
+  "take": "When changing ad load, compare total revenue per viewer across test groups and track watch time, paid upgrades, and cancellations. Higher ad revenue per session can still leave the service with less revenue per viewer.",
+  "seconds": 1005,
+  "basis": "transcript"
+}
