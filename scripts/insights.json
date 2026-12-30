@@ -454,5 +454,41 @@
     "question": "How can a delivery service decide which retail media partners to add?",
     "insight": "Shipt’s Katie Stratton describes using the customer journey to guide how the company curates its retail media offering. She says Shipt prioritizes the quality of its partnerships as it builds on its same-day delivery service.",
     "take": "Pilot a partner at a specific point in the shopping journey, such as building the basket. Compare completed orders, substitutions and incremental sales with a holdout before expanding the placement."
+  },
+  "39920fa9da10d5a2": {
+    "guest": "Rohit Kulkarni",
+    "question": "What can product testing reveal that an adtech financial model misses?",
+    "insight": "In describing how he evaluates public tech companies, investment bank analyst Rohit Kulkarni combines financial modeling with interviews of buyers and suppliers and tests of the technology itself.",
+    "take": "Pick one assumption the forecast depends on, such as buyers moving more budget to the platform. Ask buyers what would trigger a switch, then try to run the workflow they would need to move. Update the forecast if the product test and the interviews point in different directions."
+  },
+  "2e63d21cd9e44051": {
+    "guest": "Anish Dalal",
+    "question": "How can a brand test whether AI-assisted scripts improve creator ads?",
+    "insight": "Sapphire Studios co-founder Anish Dalal discusses scripting user-generated-style ads for clients on platforms such as TikTok and using AI to help write those scripts.",
+    "take": "Give the same creator the same brief and production budget for a creator-written script and an AI-assisted one. Track time to an approved cut and cost per acquisition. A faster script is only a win if the savings survive production and the ad still performs."
+  },
+  "5c1fa1a68b284f06": {
+    "guest": "Ali Manning",
+    "question": "How can an advertiser tell whether its own data improves open-web buying?",
+    "insight": "Chalice co-founder Ali Manning discusses using custom algorithms for real-time ad decisions on the open web. She frames access to data as a potential advantage for advertisers using those algorithms.",
+    "take": "Run the same buying setup with and without a first-party signal while holding inventory, budget and the conversion definition steady. Judge it on incremental profit after data and integration costs. That isolates what the signal adds before the team invests in a more complex model."
+  },
+  "5d961d2196b1a637": {
+    "guest": "Ray Ghanbari",
+    "question": "What should an ad exchange track as auction volume grows?",
+    "insight": "Index Exchange CTO Ray Ghanbari discusses the challenge of handling internet-scale transactions alongside transparency, efficiency and ad fraud in the exchange ecosystem.",
+    "take": "Pair a throughput target with the share of auctions that meet the latency budget and the share of spend buyers can reconcile to the supply path. Track fraud review outcomes separately. A load test is incomplete if it counts more requests while hiding what happened to the spend."
+  },
+  "113f58b95055396e": {
+    "guest": "Ali Kashani",
+    "question": "When could advertising help pay for autonomous delivery?",
+    "insight": "In a conversation about Serve Robotics and autonomous delivery, co-founder Ali Kashani puts forward advertising as a way to reduce the cost of commerce.",
+    "take": "Model contribution per completed delivery using net ad revenue across every trip, including routes with no sold ads. Lower the delivery fee only if the added contribution holds up across locations and weeks."
+  },
+  "828003cf18cc380c": {
+    "guest": "Jessica Yellin",
+    "question": "What can a phone-first news publisher offer beyond a quick headline?",
+    "insight": "Taking Inventory’s notes describe how News Not Noise founder Jessica Yellin uses her phone to explain complex stories, interview experts and answer questions with context.",
+    "take": "Publish a short headline recap and a question-led explainer on the same story. Compare repeat readership after the news cycle and track whether readers come back with follow-up questions. Those signals help distinguish an audience for the format from attention to one headline."
   }
 }
