@@ -422,5 +422,37 @@
     "insight": "The Reality Labs interview with Shachar Scott describes getting people into a headset as a hurdle in selling VR. A hands-on demo gives a prospective buyer a way to experience the product before deciding whether to buy.",
     "take": "Offer a demo to a randomly selected group of otherwise similar prospects. Track conversion and returns for both groups to see whether the experience improves the purchase decision.",
     "seconds": 1880
+  },
+  "924e42a1b9ab31d9": {
+    "guest": "Dante DiCicco",
+    "question": "What can a restaurant software startup bring to a distribution partner?",
+    "insight": "Dante DiCicco’s interview about Zitti describes what each side can bring to a partnership. Larger software providers already reach restaurant operators. A specialist can connect to distributor catalogs and organize product data so operators can use it.",
+    "take": "Before signing a distribution deal, test whether the startup can match the same item across suppliers after accounting for pack size and unit price. Track how many restaurants make a second purchase through the integration.",
+    "seconds": 1543
+  },
+  "b37c5cf0b306b7ca": {
+    "guest": "Rob Leathern",
+    "question": "What does a privacy policy tell you about whether customers understand a data practice?",
+    "insight": "The privacy discussion in Rob Leathern’s interview points to a gap between people saying they care about privacy and reading the policies that explain how their data is used. Those policies can be hard to read.",
+    "take": "Show people a short explanation at the moment you ask for their data. Test whether they can say what you’ll collect and how you’ll use it. Track that alongside opt-in rate.",
+    "seconds": 290
+  },
+  "e8782a4b28e098a2": {
+    "guest": "Steve Gatena",
+    "question": "Where should a faith-based app start when testing ads?",
+    "insight": "Pray.com co-founder Steve Gatena discusses adding advertising to a product built around prayer and Bible-based stories. His case for ads depends on how they fit the experience people opened the app for.",
+    "take": "Start with placements between sessions. Compare them with an ad-free group on revenue per listener, completed sessions and return rate. That gives the publisher a way to price the attention it risks losing."
+  },
+  "d112e6bc90e3d125": {
+    "guest": "Tyler Denk",
+    "question": "Why might a newsletter platform build publisher tools before an ad network?",
+    "insight": "Tyler Denk describes bringing growth tools he helped develop at Morning Brew to a wider group of newsletter publishers. In the same interview, he lays out Beehiiv’s longer-term plan to build an email ad network.",
+    "take": "Start with publishers that already send regularly to a distinct audience. Test whether one advertiser can reach that audience across several newsletters. See if the advertiser books again and if the publishers want to run a second campaign."
+  },
+  "e4fd0a114c280065": {
+    "guest": "Katie Stratton",
+    "question": "How can a delivery service decide which retail media partners to add?",
+    "insight": "Shipt’s Katie Stratton describes using the customer journey to guide how the company curates its retail media offering. She says Shipt prioritizes the quality of its partnerships as it builds on its same-day delivery service.",
+    "take": "Pilot a partner at a specific point in the shopping journey, such as building the basket. Compare completed orders, substitutions and incremental sales with a holdout before expanding the placement."
   }
 }
