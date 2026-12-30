@@ -1,0 +1,18 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/39920fa9da10d5a2/",
+  "title": "What can product testing reveal that an adtech financial model misses?",
+  "answer": "In describing how he evaluates public tech companies, investment bank analyst Rohit Kulkarni combines financial modeling with interviews of buyers and suppliers and tests of the technology itself.",
+  "episode": "36: How investment banks evaluate tech companies, a bull market for ads, and 2024 market outlook with ROTH MKM’s Rohit Kulkarni",
+  "date": "2023-12-18",
+  "id": "39920fa9da10d5a2",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/36-How-investment-banks-evaluate-tech-companies--a-bull-market-for-ads--and-2024-market-outlook-with-ROTH-MKMs-Rohit-Kulkarni-e2ufq12"
+  ],
+  "timestamps": [],
+  "guest": "Rohit Kulkarni",
+  "question": "What can product testing reveal that an adtech financial model misses?",
+  "insight": "In describing how he evaluates public tech companies, investment bank analyst Rohit Kulkarni combines financial modeling with interviews of buyers and suppliers and tests of the technology itself.",
+  "take": "Pick one assumption the forecast depends on, such as buyers moving more budget to the platform. Ask buyers what would trigger a switch, then try to run the workflow they would need to move. Update the forecast if the product test and the interviews point in different directions.",
+  "basis": "episode notes"
+}

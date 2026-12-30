@@ -1,0 +1,18 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/5d961d2196b1a637/",
+  "title": "What should an ad exchange track as auction volume grows?",
+  "answer": "Index Exchange CTO Ray Ghanbari discusses the challenge of handling internet-scale transactions alongside transparency, efficiency and ad fraud in the exchange ecosystem.",
+  "episode": "31 Ray Ghanbari, the CTO of Index Exchange, talks building for massive scale and how ad tech, fintech and healthcare tech are more similar than you would think.",
+  "date": "2023-11-13",
+  "id": "5d961d2196b1a637",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/31-Ray-Ghanbari--the-CTO-of-Index-Exchange--talks-building-for-massive-scale-and-how-ad-tech--fintech-and-healthcare-tech-are-more-similar-than-you-would-think-e2ufq23"
+  ],
+  "timestamps": [],
+  "guest": "Ray Ghanbari",
+  "question": "What should an ad exchange track as auction volume grows?",
+  "insight": "Index Exchange CTO Ray Ghanbari discusses the challenge of handling internet-scale transactions alongside transparency, efficiency and ad fraud in the exchange ecosystem.",
+  "take": "Pair a throughput target with the share of auctions that meet the latency budget and the share of spend buyers can reconcile to the supply path. Track fraud review outcomes separately. A load test is incomplete if it counts more requests while hiding what happened to the spend.",
+  "basis": "episode notes"
+}

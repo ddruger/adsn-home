@@ -76,6 +76,12 @@
 - [Where should a faith-based app start when testing ads?](https://theadsn.com/answers/interviews/e8782a4b28e098a2/): Steve Gatena · episode notes
 - [Why might a newsletter platform build publisher tools before an ad network?](https://theadsn.com/answers/interviews/d112e6bc90e3d125/): Tyler Denk · episode notes
 - [How can a delivery service decide which retail media partners to add?](https://theadsn.com/answers/interviews/e4fd0a114c280065/): Katie Stratton · episode notes
+- [What can product testing reveal that an adtech financial model misses?](https://theadsn.com/answers/interviews/39920fa9da10d5a2/): Rohit Kulkarni · episode notes
+- [How can a brand test whether AI-assisted scripts improve creator ads?](https://theadsn.com/answers/interviews/2e63d21cd9e44051/): Anish Dalal · episode notes
+- [How can an advertiser tell whether its own data improves open-web buying?](https://theadsn.com/answers/interviews/5c1fa1a68b284f06/): Ali Manning · episode notes
+- [What should an ad exchange track as auction volume grows?](https://theadsn.com/answers/interviews/5d961d2196b1a637/): Ray Ghanbari · episode notes
+- [When could advertising help pay for autonomous delivery?](https://theadsn.com/answers/interviews/113f58b95055396e/): Ali Kashani · episode notes
+- [What can a phone-first news publisher offer beyond a quick headline?](https://theadsn.com/answers/interviews/828003cf18cc380c/): Jessica Yellin · episode notes
 - [What can a founder give up by raising venture capital?](https://theadsn.com/answers/interviews/8c8017587e359820/): Jesse Pujji · transcript
 
 ## ADSN earnings and advertising data

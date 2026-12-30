@@ -2,7 +2,7 @@
   "publisher": "ADSN",
   "url": "https://theadsn.com/answers/interviews/",
   "title": "ADSN Interview Insights",
-  "answer": "69 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
+  "answer": "75 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
   "interviews": [
     {
       "episode": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
@@ -2111,8 +2111,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/36-How-investment-banks-evaluate-tech-companies--a-bull-market-for-ads--and-2024-market-outlook-with-ROTH-MKMs-Rohit-Kulkarni-e2ufq12"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-39920fa9da10d5a2",
-      "basis": "episode listing"
+      "guest": "Rohit Kulkarni",
+      "question": "What can product testing reveal that an adtech financial model misses?",
+      "insight": "In describing how he evaluates public tech companies, investment bank analyst Rohit Kulkarni combines financial modeling with interviews of buyers and suppliers and tests of the technology itself.",
+      "take": "Pick one assumption the forecast depends on, such as buyers moving more budget to the platform. Ask buyers what would trigger a switch, then try to run the workflow they would need to move. Update the forecast if the product test and the interviews point in different directions.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/39920fa9da10d5a2/",
+      "json": "https://theadsn.com/answers/interviews/39920fa9da10d5a2/data.json"
     },
     {
       "episode": "35 - James Borow & Daniel Druger, get interviewed on the Marketecture podcast",
@@ -2133,8 +2138,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/34-Building-a-business-with-TikTok-and-the-power-of-UGC-with-Sapphire-Studios-Anish-Dalal-e2ufq06"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-2e63d21cd9e44051",
-      "basis": "episode listing"
+      "guest": "Anish Dalal",
+      "question": "How can a brand test whether AI-assisted scripts improve creator ads?",
+      "insight": "Sapphire Studios co-founder Anish Dalal discusses scripting user-generated-style ads for clients on platforms such as TikTok and using AI to help write those scripts.",
+      "take": "Give the same creator the same brief and production budget for a creator-written script and an AI-assisted one. Track time to an approved cut and cost per acquisition. A faster script is only a win if the savings survive production and the ad still performs.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/2e63d21cd9e44051/",
+      "json": "https://theadsn.com/answers/interviews/2e63d21cd9e44051/data.json"
     },
     {
       "episode": "33: Ali Manning, Co-Founder of Chalice, on the future of AI and advertising across the open web",
@@ -2144,8 +2154,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/33-Ali-Manning--Co-Founder-of-Chalice--on-the-future-of-AI-and-advertising-across-the-open-web-e2ufq24"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-5c1fa1a68b284f06",
-      "basis": "episode listing"
+      "guest": "Ali Manning",
+      "question": "How can an advertiser tell whether its own data improves open-web buying?",
+      "insight": "Chalice co-founder Ali Manning discusses using custom algorithms for real-time ad decisions on the open web. She frames access to data as a potential advantage for advertisers using those algorithms.",
+      "take": "Run the same buying setup with and without a first-party signal while holding inventory, budget and the conversion definition steady. Judge it on incremental profit after data and integration costs. That isolates what the signal adds before the team invests in a more complex model.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/5c1fa1a68b284f06/",
+      "json": "https://theadsn.com/answers/interviews/5c1fa1a68b284f06/data.json"
     },
     {
       "episode": "32: James Avery & Andrew Covato on $AMZN playing nice w $SHOP/$META/$SNAP, where $TTD goes next, and how ad platforms are ignoring the measurement realities of 2023.",
@@ -2166,8 +2181,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/31-Ray-Ghanbari--the-CTO-of-Index-Exchange--talks-building-for-massive-scale-and-how-ad-tech--fintech-and-healthcare-tech-are-more-similar-than-you-would-think-e2ufq23"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-5d961d2196b1a637",
-      "basis": "episode listing"
+      "guest": "Ray Ghanbari",
+      "question": "What should an ad exchange track as auction volume grows?",
+      "insight": "Index Exchange CTO Ray Ghanbari discusses the challenge of handling internet-scale transactions alongside transparency, efficiency and ad fraud in the exchange ecosystem.",
+      "take": "Pair a throughput target with the share of auctions that meet the latency budget and the share of spend buyers can reconcile to the supply path. Track fraud review outcomes separately. A load test is incomplete if it counts more requests while hiding what happened to the spend.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/5d961d2196b1a637/",
+      "json": "https://theadsn.com/answers/interviews/5d961d2196b1a637/data.json"
     },
     {
       "episode": "30: Steven Rosenblatt on going from operator to VC, transforming Foursquare, and launching iAd during the Steve Jobs era",
@@ -2188,8 +2208,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/29---Ali-Kashani-on-why-self-driving-delivery-robots-and-advertising-are-going-to-lower-the-cost-of-commerce-e2ufq0b"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-113f58b95055396e",
-      "basis": "episode listing"
+      "guest": "Ali Kashani",
+      "question": "When could advertising help pay for autonomous delivery?",
+      "insight": "In a conversation about Serve Robotics and autonomous delivery, co-founder Ali Kashani puts forward advertising as a way to reduce the cost of commerce.",
+      "take": "Model contribution per completed delivery using net ad revenue across every trip, including routes with no sold ads. Lower the delivery fee only if the added contribution holds up across locations and weeks.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/113f58b95055396e/",
+      "json": "https://theadsn.com/answers/interviews/113f58b95055396e/data.json"
     },
     {
       "episode": "28: Jessica Yellin tells us why people are turning to news influencers and away from cable news, how political ads really work, and what to expect this election cycle",
@@ -2199,8 +2224,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/28-Jessica-Yellin-tells-us-why-people-are-turning-to-news-influencers-and-away-from-cable-news--how-political-ads-really-work--and-what-to-expect-this-election-cycle-e2ufq26"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-828003cf18cc380c",
-      "basis": "episode listing"
+      "guest": "Jessica Yellin",
+      "question": "What can a phone-first news publisher offer beyond a quick headline?",
+      "insight": "Taking Inventory’s notes describe how News Not Noise founder Jessica Yellin uses her phone to explain complex stories, interview experts and answer questions with context.",
+      "take": "Publish a short headline recap and a question-led explainer on the same story. Compare repeat readership after the news cycle and track whether readers come back with follow-up questions. Those signals help distinguish an audience for the format from attention to one headline.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/828003cf18cc380c/",
+      "json": "https://theadsn.com/answers/interviews/828003cf18cc380c/data.json"
     },
     {
       "episode": "27: Oren Schauble on the power shift in the creator economy, creating brand content, building brands the right way, and more",

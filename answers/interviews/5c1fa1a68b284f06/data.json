@@ -1,0 +1,18 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/5c1fa1a68b284f06/",
+  "title": "How can an advertiser tell whether its own data improves open-web buying?",
+  "answer": "Chalice co-founder Ali Manning discusses using custom algorithms for real-time ad decisions on the open web. She frames access to data as a potential advantage for advertisers using those algorithms.",
+  "episode": "33: Ali Manning, Co-Founder of Chalice, on the future of AI and advertising across the open web",
+  "date": "2023-11-28",
+  "id": "5c1fa1a68b284f06",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/33-Ali-Manning--Co-Founder-of-Chalice--on-the-future-of-AI-and-advertising-across-the-open-web-e2ufq24"
+  ],
+  "timestamps": [],
+  "guest": "Ali Manning",
+  "question": "How can an advertiser tell whether its own data improves open-web buying?",
+  "insight": "Chalice co-founder Ali Manning discusses using custom algorithms for real-time ad decisions on the open web. She frames access to data as a potential advantage for advertisers using those algorithms.",
+  "take": "Run the same buying setup with and without a first-party signal while holding inventory, budget and the conversion definition steady. Judge it on incremental profit after data and integration costs. That isolates what the signal adds before the team invests in a more complex model.",
+  "basis": "episode notes"
+}
