@@ -71,6 +71,11 @@
 - [Why might a platform move ad spending from its network to inventory it owns?](https://theadsn.com/answers/interviews/70b31cc31b97d936/): Eric Seufert · transcript
 - [How can a shopping app reach younger customers before they start searching for deals?](https://theadsn.com/answers/interviews/f806e9b752946d63/): Harry Dixon and Rory Garton-Smith · transcript
 - [What job does a hands-on demo do when buyers are new to a hardware category?](https://theadsn.com/answers/interviews/50afe9445776a92c/): Shachar Scott · transcript
+- [What can a restaurant software startup bring to a distribution partner?](https://theadsn.com/answers/interviews/924e42a1b9ab31d9/): Dante DiCicco · transcript
+- [What does a privacy policy tell you about whether customers understand a data practice?](https://theadsn.com/answers/interviews/b37c5cf0b306b7ca/): Rob Leathern · transcript
+- [Where should a faith-based app start when testing ads?](https://theadsn.com/answers/interviews/e8782a4b28e098a2/): Steve Gatena · episode notes
+- [Why might a newsletter platform build publisher tools before an ad network?](https://theadsn.com/answers/interviews/d112e6bc90e3d125/): Tyler Denk · episode notes
+- [How can a delivery service decide which retail media partners to add?](https://theadsn.com/answers/interviews/e4fd0a114c280065/): Katie Stratton · episode notes
 - [What can a founder give up by raising venture capital?](https://theadsn.com/answers/interviews/8c8017587e359820/): Jesse Pujji · transcript
 
 ## ADSN earnings and advertising data

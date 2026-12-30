@@ -1,0 +1,29 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/b37c5cf0b306b7ca/",
+  "title": "What does a privacy policy tell you about whether customers understand a data practice?",
+  "answer": "The privacy discussion in Rob Leathern’s interview points to a gap between people saying they care about privacy and reading the policies that explain how their data is used. Those policies can be hard to read.",
+  "episode": "46: The future of digital privacy with former Google & Meta executive and privacy expert, Rob Leathern",
+  "date": "2024-02-26",
+  "id": "b37c5cf0b306b7ca",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/46-The-future-of-digital-privacy-with-former-Google--Meta-executive-and-privacy-expert--Rob-Leathern-e2ufq11",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/52WglLlaRLRePsoUo83N6w/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 290,
+      "topic": "Retail and commerce"
+    },
+    {
+      "seconds": 916,
+      "topic": "Creators and distribution"
+    }
+  ],
+  "guest": "Rob Leathern",
+  "question": "What does a privacy policy tell you about whether customers understand a data practice?",
+  "insight": "The privacy discussion in Rob Leathern’s interview points to a gap between people saying they care about privacy and reading the policies that explain how their data is used. Those policies can be hard to read.",
+  "take": "Show people a short explanation at the moment you ask for their data. Test whether they can say what you’ll collect and how you’ll use it. Track that alongside opt-in rate.",
+  "seconds": 290,
+  "basis": "transcript"
+}

@@ -1400,7 +1400,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-Edition-Dante-DiCicco--founder-of-Zitti-AI--and-Snap-user-10-e2ufq0n",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/223c141e9749de3a.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3QffNaS12iZZhhMqu4HwMV/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3QffNaS12iZZhhMqu4HwMV/transcript.srt",
+      "guest": "Dante DiCicco",
+      "insight_url": "https://theadsn.com/answers/interviews/924e42a1b9ab31d9/",
+      "question": "What can a restaurant software startup bring to a distribution partner?"
     },
     {
       "id": "b37c5cf0b306b7ca",
@@ -1411,7 +1414,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/46-The-future-of-digital-privacy-with-former-Google--Meta-executive-and-privacy-expert--Rob-Leathern-e2ufq11",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/2b2229dc1d9cd308.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/52WglLlaRLRePsoUo83N6w/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/52WglLlaRLRePsoUo83N6w/transcript.srt",
+      "guest": "Rob Leathern",
+      "insight_url": "https://theadsn.com/answers/interviews/b37c5cf0b306b7ca/",
+      "question": "What does a privacy policy tell you about whether customers understand a data practice?"
     },
     {
       "id": "eb09c0a9a7b8506c",
@@ -1433,7 +1439,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/44-Building-an-ads-business-around-faith-with-Pray-coms-Steve-Gatena-e2ufq1l",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/9fdfdad4947dafe3.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4TmH9sDkO3Hxn3OBVxQPLx/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4TmH9sDkO3Hxn3OBVxQPLx/transcript.srt",
+      "guest": "Steve Gatena",
+      "insight_url": "https://theadsn.com/answers/interviews/e8782a4b28e098a2/",
+      "question": "Where should a faith-based app start when testing ads?"
     },
     {
       "id": "2656b69d2ca1f85d",
@@ -1453,7 +1462,10 @@
       "url": "/episodes/d112e6bc90e3d125/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/42-Morning-Brews-2nd-employee-and-Beehiiv-CEO-dives-into-the-BIG-business-of-newsletters--the-truth-about-building-in-public--and-some-surprising-data-on-the-power-of-newsletters-e2ufq0k",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/07a8793346499821.jpg",
-      "artwork_kind": "feed"
+      "artwork_kind": "feed",
+      "guest": "Tyler Denk",
+      "insight_url": "https://theadsn.com/answers/interviews/d112e6bc90e3d125/",
+      "question": "Why might a newsletter platform build publisher tools before an ad network?"
     },
     {
       "id": "a09844e294f56a0c",
@@ -1473,7 +1485,10 @@
       "url": "/episodes/e4fd0a114c280065/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/40-CES-takeaways--how-Shipt-went-from-same-day-delivery-to-building-a-massive-retail-media-network--and-what-RMNs-can-learn-from-Meta-e2ufq0j",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/f61466e9bddf8776.jpg",
-      "artwork_kind": "feed"
+      "artwork_kind": "feed",
+      "guest": "Katie Stratton",
+      "insight_url": "https://theadsn.com/answers/interviews/e4fd0a114c280065/",
+      "question": "How can a delivery service decide which retail media partners to add?"
     },
     {
       "id": "ae956e41c43d8265",
@@ -1503,7 +1518,8 @@
       "url": "/episodes/7b6d5d0577a86c34/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP-37-A-Taking-Inventory-Classic-Eric-Seufert-on-the-future-of-ads--ecom--the-walled-gardens--and-more-e2ufq2d",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/0280e57227b10fb8.jpg",
-      "artwork_kind": "feed"
+      "artwork_kind": "feed",
+      "original": "/episodes/333c5bc21ba7dc99/"
     },
     {
       "id": "39920fa9da10d5a2",

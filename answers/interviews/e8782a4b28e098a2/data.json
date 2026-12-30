@@ -1,0 +1,36 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/e8782a4b28e098a2/",
+  "title": "Where should a faith-based app start when testing ads?",
+  "answer": "Pray.com co-founder Steve Gatena discusses adding advertising to a product built around prayer and Bible-based stories. His case for ads depends on how they fit the experience people opened the app for.",
+  "episode": "44: Building an ads business around faith with Pray.com's Steve Gatena",
+  "date": "2024-02-12",
+  "id": "e8782a4b28e098a2",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/44-Building-an-ads-business-around-faith-with-Pray-coms-Steve-Gatena-e2ufq1l",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4TmH9sDkO3Hxn3OBVxQPLx/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 1051,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1637,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 2146,
+      "topic": "Media economics"
+    },
+    {
+      "seconds": 2485,
+      "topic": "Market structure"
+    }
+  ],
+  "guest": "Steve Gatena",
+  "question": "Where should a faith-based app start when testing ads?",
+  "insight": "Pray.com co-founder Steve Gatena discusses adding advertising to a product built around prayer and Bible-based stories. His case for ads depends on how they fit the experience people opened the app for.",
+  "take": "Start with placements between sessions. Compare them with an ad-free group on revenue per listener, completed sessions and return rate. That gives the publisher a way to price the attention it risks losing.",
+  "basis": "episode notes"
+}

@@ -1,0 +1,33 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/924e42a1b9ab31d9/",
+  "title": "What can a restaurant software startup bring to a distribution partner?",
+  "answer": "Dante DiCicco’s interview about Zitti describes what each side can bring to a partnership. Larger software providers already reach restaurant operators. A specialist can connect to distributor catalogs and organize product data so operators can use it.",
+  "episode": "Snap Mafia Edition: Dante DiCicco, founder of Zitti AI, and Snap user #10",
+  "date": "2024-02-27",
+  "id": "924e42a1b9ab31d9",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/Snap-Mafia-Edition-Dante-DiCicco--founder-of-Zitti-AI--and-Snap-user-10-e2ufq0n",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3QffNaS12iZZhhMqu4HwMV/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 933,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1292,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1543,
+      "topic": "Acquisition and growth"
+    }
+  ],
+  "guest": "Dante DiCicco",
+  "question": "What can a restaurant software startup bring to a distribution partner?",
+  "insight": "Dante DiCicco’s interview about Zitti describes what each side can bring to a partnership. Larger software providers already reach restaurant operators. A specialist can connect to distributor catalogs and organize product data so operators can use it.",
+  "take": "Before signing a distribution deal, test whether the startup can match the same item across suppliers after accounting for pack size and unit price. Track how many restaurants make a second purchase through the integration.",
+  "seconds": 1543,
+  "basis": "transcript"
+}

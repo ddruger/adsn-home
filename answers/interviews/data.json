@@ -2,7 +2,7 @@
   "publisher": "ADSN",
   "url": "https://theadsn.com/answers/interviews/",
   "title": "ADSN Interview Insights",
-  "answer": "64 questions answered from interviews, with a listening index covering 108 episodes. Follow each insight back to the original conversation.",
+  "answer": "69 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
   "interviews": [
     {
       "episode": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
@@ -1951,8 +1951,14 @@
           "topic": "Acquisition and growth"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-924e42a1b9ab31d9",
-      "basis": "topic index"
+      "guest": "Dante DiCicco",
+      "question": "What can a restaurant software startup bring to a distribution partner?",
+      "insight": "Dante DiCicco’s interview about Zitti describes what each side can bring to a partnership. Larger software providers already reach restaurant operators. A specialist can connect to distributor catalogs and organize product data so operators can use it.",
+      "take": "Before signing a distribution deal, test whether the startup can match the same item across suppliers after accounting for pack size and unit price. Track how many restaurants make a second purchase through the integration.",
+      "seconds": 1543,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/924e42a1b9ab31d9/",
+      "json": "https://theadsn.com/answers/interviews/924e42a1b9ab31d9/data.json"
     },
     {
       "episode": "46: The future of digital privacy with former Google & Meta executive and privacy expert, Rob Leathern",
@@ -1972,8 +1978,14 @@
           "topic": "Creators and distribution"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-b37c5cf0b306b7ca",
-      "basis": "topic index"
+      "guest": "Rob Leathern",
+      "question": "What does a privacy policy tell you about whether customers understand a data practice?",
+      "insight": "The privacy discussion in Rob Leathern’s interview points to a gap between people saying they care about privacy and reading the policies that explain how their data is used. Those policies can be hard to read.",
+      "take": "Show people a short explanation at the moment you ask for their data. Test whether they can say what you’ll collect and how you’ll use it. Track that alongside opt-in rate.",
+      "seconds": 290,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/b37c5cf0b306b7ca/",
+      "json": "https://theadsn.com/answers/interviews/b37c5cf0b306b7ca/data.json"
     },
     {
       "episode": "45: Nick Bell, CEO of Fanatics Live, on Rupert Murdoch, building Snap, leading Google Search, and why the future of media is all about the attention economy",
@@ -2018,8 +2030,13 @@
           "topic": "Market structure"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-e8782a4b28e098a2",
-      "basis": "topic index"
+      "guest": "Steve Gatena",
+      "question": "Where should a faith-based app start when testing ads?",
+      "insight": "Pray.com co-founder Steve Gatena discusses adding advertising to a product built around prayer and Bible-based stories. His case for ads depends on how they fit the experience people opened the app for.",
+      "take": "Start with placements between sessions. Compare them with an ad-free group on revenue per listener, completed sessions and return rate. That gives the publisher a way to price the attention it risks losing.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/e8782a4b28e098a2/",
+      "json": "https://theadsn.com/answers/interviews/e8782a4b28e098a2/data.json"
     },
     {
       "episode": "43: Inside Amazon’s $50B ads biz w/ Adam Epstein",
@@ -2040,8 +2057,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/42-Morning-Brews-2nd-employee-and-Beehiiv-CEO-dives-into-the-BIG-business-of-newsletters--the-truth-about-building-in-public--and-some-surprising-data-on-the-power-of-newsletters-e2ufq0k"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-d112e6bc90e3d125",
-      "basis": "episode listing"
+      "guest": "Tyler Denk",
+      "question": "Why might a newsletter platform build publisher tools before an ad network?",
+      "insight": "Tyler Denk describes bringing growth tools he helped develop at Morning Brew to a wider group of newsletter publishers. In the same interview, he lays out Beehiiv’s longer-term plan to build an email ad network.",
+      "take": "Start with publishers that already send regularly to a distinct audience. Test whether one advertiser can reach that audience across several newsletters. See if the advertiser books again and if the publishers want to run a second campaign.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/d112e6bc90e3d125/",
+      "json": "https://theadsn.com/answers/interviews/d112e6bc90e3d125/data.json"
     },
     {
       "episode": "41: Alex Heath, Deputy Editor for The Verge, on interviewing the biggest names in tech, debating the AI wars, what sets the best leaders apart, and more",
@@ -2062,8 +2084,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/40-CES-takeaways--how-Shipt-went-from-same-day-delivery-to-building-a-massive-retail-media-network--and-what-RMNs-can-learn-from-Meta-e2ufq0j"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-e4fd0a114c280065",
-      "basis": "episode listing"
+      "guest": "Katie Stratton",
+      "question": "How can a delivery service decide which retail media partners to add?",
+      "insight": "Shipt’s Katie Stratton describes using the customer journey to guide how the company curates its retail media offering. She says Shipt prioritizes the quality of its partnerships as it builds on its same-day delivery service.",
+      "take": "Pilot a partner at a specific point in the shopping journey, such as building the basket. Compare completed orders, substitutions and incremental sales with a holdout before expanding the placement.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/e4fd0a114c280065/",
+      "json": "https://theadsn.com/answers/interviews/e4fd0a114c280065/data.json"
     },
     {
       "episode": "39: Breaking down the biggest media company you’ve never heard of, the new age of growth marketing, and all things Mansion Group with John Sutton",
@@ -2074,17 +2101,6 @@
       ],
       "timestamps": [],
       "url": "https://theadsn.com/answers/interviews/#ep-ae956e41c43d8265",
-      "basis": "episode listing"
-    },
-    {
-      "episode": "EP: 37 A Taking Inventory Classic: Eric Seufert on the future of ads, ecom, the walled gardens, and more",
-      "date": "2023-12-25",
-      "id": "7b6d5d0577a86c34",
-      "sources": [
-        "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP-37-A-Taking-Inventory-Classic-Eric-Seufert-on-the-future-of-ads--ecom--the-walled-gardens--and-more-e2ufq2d"
-      ],
-      "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-7b6d5d0577a86c34",
       "basis": "episode listing"
     },
     {
