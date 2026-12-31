@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/ccd7fb6029e1f8e7/",
+  "title": "Why might a streaming operating system exchange data with a retail media network?",
+  "answer": "The 2023 Roku discussion of data partnerships describes exchanging information in both directions to connect advertising with conversions, in contrast with the historically closed approach of operating systems and publishers.",
+  "episode": "22: Peter Hamilton, Sr. Director of Ad Innovation at Roku on what CTV can learn from mobile, Roku as the OS and what that means for advertisers, streaming as a performance channel, and more",
+  "date": "2023-09-18",
+  "id": "ccd7fb6029e1f8e7",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/22-Peter-Hamilton--Sr--Director-of-Ad-Innovation-at-Roku-on-what-CTV-can-learn-from-mobile--Roku-as-the-OS-and-what-that-means-for-advertisers--streaming-as-a-performance-channel--and-more-e2ufq1d",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/4WfioUF1WhjbGppcF1EW0o/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 607,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 886,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 1510,
+      "topic": "AI and search"
+    },
+    {
+      "seconds": 1882,
+      "topic": "Streaming and video"
+    }
+  ],
+  "guest": "Peter Hamilton",
+  "question": "Why might a streaming operating system exchange data with a retail media network?",
+  "insight": "The 2023 Roku discussion of data partnerships describes exchanging information in both directions to connect advertising with conversions, in contrast with the historically closed approach of operating systems and publishers.",
+  "take": "Test a privacy-preserving match between streaming exposure and retailer transactions. Separately measure match coverage and conversion lift: better access to transaction data can improve measurement without necessarily improving the campaign itself.",
+  "seconds": 886,
+  "basis": "transcript"
+}

@@ -2,7 +2,7 @@
   "publisher": "ADSN",
   "url": "https://theadsn.com/answers/interviews/",
   "title": "ADSN Interview Insights",
-  "answer": "75 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
+  "answer": "84 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
   "interviews": [
     {
       "episode": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
@@ -2240,8 +2240,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/27-Oren-Schauble-on-the-power-shift-in-the-creator-economy--creating-brand-content--building-brands-the-right-way--and-more-e2ufq20"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-782d03980481192e",
-      "basis": "episode listing"
+      "guest": "Oren Schauble",
+      "question": "What can a consumer-brand operator turn into educational content?",
+      "insight": "The 2023 episode notes describe Schauble combining an in-house consumer electronics marketing role with newsletters and social content that explain trends in consumer products and brands. His example links operating experience with public education about a category.",
+      "take": "Test a recurring category explainer against a product-only post. Track whether people who see the explainer return for the next edition or later visit the product page, rather than treating all views as purchase intent.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/782d03980481192e/",
+      "json": "https://theadsn.com/answers/interviews/782d03980481192e/data.json"
     },
     {
       "episode": "26: Pt 3 of the Creators Strike Back series: Jesse Pujji, founder & CEO of Gateway X on bootstrapping an 8-figure business, his biggest lessons for entrepreneurs, building a following, and more",
@@ -2311,8 +2316,14 @@
           "topic": "Streaming and video"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-299f244928afb754",
-      "basis": "topic index"
+      "guest": "AdTechGod",
+      "question": "Why might an industry publication give smaller companies more attention than established ones?",
+      "insight": "In the interview with the anonymous industry account AdTechGod, the discussion describes deliberately highlighting small and midsize companies. Larger companies can afford to promote their products themselves; smaller ones may have fewer ways to reach the industry.",
+      "take": "A trade publisher can look for useful undercovered products instead of matching the volume of corporate announcements. Compare readership and repeat visits for coverage of emerging companies with coverage of established ones, while keeping editorial selection independent of sponsorship.",
+      "seconds": 438,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/299f244928afb754/",
+      "json": "https://theadsn.com/answers/interviews/299f244928afb754/data.json"
     },
     {
       "episode": "22: Peter Hamilton, Sr. Director of Ad Innovation at Roku on what CTV can learn from mobile, Roku as the OS and what that means for advertisers, streaming as a performance channel, and more",
@@ -2340,8 +2351,14 @@
           "topic": "Streaming and video"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-ccd7fb6029e1f8e7",
-      "basis": "topic index"
+      "guest": "Peter Hamilton",
+      "question": "Why might a streaming operating system exchange data with a retail media network?",
+      "insight": "The 2023 Roku discussion of data partnerships describes exchanging information in both directions to connect advertising with conversions, in contrast with the historically closed approach of operating systems and publishers.",
+      "take": "Test a privacy-preserving match between streaming exposure and retailer transactions. Separately measure match coverage and conversion lift: better access to transaction data can improve measurement without necessarily improving the campaign itself.",
+      "seconds": 886,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/ccd7fb6029e1f8e7/",
+      "json": "https://theadsn.com/answers/interviews/ccd7fb6029e1f8e7/data.json"
     },
     {
       "episode": "23: From Pencils to Pixels: Transitioning TV measurement to a CTV led world as linear continues to fade, with Matan Bik, Nielsen’s SVP Strategy of TV & Digital",
@@ -2351,8 +2368,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/23-From-Pencils-to-Pixels-Transitioning-TV-measurement-to-a-CTV-led-world-as-linear-continues-to-fade--with-Matan-Bik--Nielsens-SVP-Strategy-of-TV--Digital-e2ufq07"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-c2c2a933bfa272f2",
-      "basis": "episode listing"
+      "guest": "Matan Bik",
+      "question": "Which jobs need to connect when TV measurement moves across screens?",
+      "insight": "The episode notes describe Bik’s work at Nielsen bridging television and digital measurement through cross-channel products covering planning, optimization and the measurement used as currency for ad transactions.",
+      "take": "Run a cross-screen pilot in which the same audience definitions are available when planning, adjusting and reconciling a buy. Document where definitions diverge; a common report alone does not make separate buying systems interoperable.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/c2c2a933bfa272f2/",
+      "json": "https://theadsn.com/answers/interviews/c2c2a933bfa272f2/data.json"
     },
     {
       "episode": "21: Marketing Cannabis and other regulated products, how to advertise without Meta and Google, the future of cannabis holding companies, and more with Alex Becker, co-founder and CMO of Amuse",
@@ -2380,8 +2402,14 @@
           "topic": "Market structure"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-a6dfcf1018b91cf5",
-      "basis": "topic index"
+      "guest": "Alex Becker",
+      "question": "Why does retention matter more when customer acquisition channels are limited?",
+      "insight": "The interview about Amuse describes repeat purchases as particularly important to a business with few available acquisition channels. Retention becomes a way to get more value from customers already acquired.",
+      "take": "For a business with limited acquisition options, compare repeat-purchase cohorts and contribution after fulfillment costs. A higher first-order acquisition cost is only sustainable if the subsequent customer economics support it.",
+      "seconds": 396,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/a6dfcf1018b91cf5/",
+      "json": "https://theadsn.com/answers/interviews/a6dfcf1018b91cf5/data.json"
     },
     {
       "episode": "20: Alex Reynolds, CEO and Co-founder of Vendelux, on the role of events for stronger business results, how measuring event ROI is not only possible but essential, and ways AI will be incorporated",
@@ -2397,8 +2425,13 @@
           "topic": "Acquisition and growth"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-238a575c6bd00798",
-      "basis": "topic index"
+      "guest": "Alex Reynolds",
+      "question": "How should a B2B marketer compare the return from different industry events?",
+      "insight": "The episode notes frame B2B event selection, lead generation and measurement of return on investment as connected problems, rather than treating attendance itself as the result.",
+      "take": "Compare events by all-in cost per qualified opportunity, using the same qualification rules and follow-up window. Then test whether those opportunities close at different rates; a large badge-scan count may hide a weak event.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/238a575c6bd00798/",
+      "json": "https://theadsn.com/answers/interviews/238a575c6bd00798/data.json"
     },
     {
       "episode": "19: Pt 2 of the Creators Strike Back series: Grant Cohen, co-founder of Fan Controlled Sports on the business of sports 2.0, the new role of athletes as creators, TikTok-ification of sports, and more",
@@ -2426,8 +2459,14 @@
           "topic": "Media economics"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-9da932a444ee681a",
-      "basis": "topic index"
+      "guest": "Grant Cohen",
+      "question": "Why might two companies value the same sports media rights differently?",
+      "insight": "The sports-business discussion contrasts selling traditional CPM-based advertising with monetizing a captive audience through larger advertising platforms or ecommerce. The value of rights depends in part on what the buyer can do with the audience beyond the broadcast itself.",
+      "take": "When evaluating a rights bid, model incremental ad contribution, commerce margin and repeat usage separately. Avoid counting viewers as new customers until there is evidence that their activity would not have happened without the rights.",
+      "seconds": 2409,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/9da932a444ee681a/",
+      "json": "https://theadsn.com/answers/interviews/9da932a444ee681a/data.json"
     },
     {
       "episode": "18: Eric Seufert on the commerce platform revolution, reverberating effects of Apple’s changing policies, and global data regulation",
@@ -2455,8 +2494,14 @@
           "topic": "Retail and commerce"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-333c5bc21ba7dc99",
-      "basis": "topic index"
+      "guest": "Eric Seufert",
+      "question": "Why can highly relevant retail-media data still offer limited scale?",
+      "insight": "The 2023 commerce-platform discussion distinguishes the breadth of data across a retailer network from the narrower signals of a single category retailer. A specialized audience can be very relevant to a brand while still offering limited reach.",
+      "take": "Size a retail media opportunity by addressable advertisers and the repeatable volume of their purchases, not just by the number of first-party customers. Test category-specific demand before assuming broader demand will emerge.",
+      "seconds": 1530,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/333c5bc21ba7dc99/",
+      "json": "https://theadsn.com/answers/interviews/333c5bc21ba7dc99/data.json"
     },
     {
       "episode": "17: Part 1 of the Creators Strike Back series: Anthony Vennare, founder and CEO of Fitt Insider, on building a media business without paid media or the walled gardens, responsible data usage, and more",
@@ -2466,8 +2511,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/17-Part-1-of-the-Creators-Strike-Back-series-Anthony-Vennare--founder-and-CEO-of-Fitt-Insider--on-building-a-media-business-without-paid-media-or-the-walled-gardens--responsible-data-usage--and-more-e2ufq27"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-620f9e9ccdafac61",
-      "basis": "episode listing"
+      "guest": "Anthony Vennare",
+      "question": "What businesses can grow around a specialized industry newsletter?",
+      "insight": "The episode notes describe Fitt Insider expanding beyond its fitness and wellness newsletter into a podcast, an industry jobs board and an investment business. The products span editorial content, industry recruiting and investing within the same sector.",
+      "take": "A vertical publisher can test whether the audience returns for a service other than news, such as hiring. Track distinct usage and revenue by product so the economics of the newsletter are not confused with those of the businesses around it.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/620f9e9ccdafac61/",
+      "json": "https://theadsn.com/answers/interviews/620f9e9ccdafac61/data.json"
     },
     {
       "episode": "16: Evan Prodromou, co-author of ActivityPub breaks down decentralized social networks and the Fediverse, how this affects monetization for walled gardens, and why users need data portability",

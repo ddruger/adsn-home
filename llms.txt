@@ -82,7 +82,16 @@
 - [What should an ad exchange track as auction volume grows?](https://theadsn.com/answers/interviews/5d961d2196b1a637/): Ray Ghanbari · episode notes
 - [When could advertising help pay for autonomous delivery?](https://theadsn.com/answers/interviews/113f58b95055396e/): Ali Kashani · episode notes
 - [What can a phone-first news publisher offer beyond a quick headline?](https://theadsn.com/answers/interviews/828003cf18cc380c/): Jessica Yellin · episode notes
+- [What can a consumer-brand operator turn into educational content?](https://theadsn.com/answers/interviews/782d03980481192e/): Oren Schauble · episode notes
 - [What can a founder give up by raising venture capital?](https://theadsn.com/answers/interviews/8c8017587e359820/): Jesse Pujji · transcript
+- [Why might an industry publication give smaller companies more attention than established ones?](https://theadsn.com/answers/interviews/299f244928afb754/): AdTechGod · transcript
+- [Why might a streaming operating system exchange data with a retail media network?](https://theadsn.com/answers/interviews/ccd7fb6029e1f8e7/): Peter Hamilton · transcript
+- [Which jobs need to connect when TV measurement moves across screens?](https://theadsn.com/answers/interviews/c2c2a933bfa272f2/): Matan Bik · episode notes
+- [Why does retention matter more when customer acquisition channels are limited?](https://theadsn.com/answers/interviews/a6dfcf1018b91cf5/): Alex Becker · transcript
+- [How should a B2B marketer compare the return from different industry events?](https://theadsn.com/answers/interviews/238a575c6bd00798/): Alex Reynolds · episode notes
+- [Why might two companies value the same sports media rights differently?](https://theadsn.com/answers/interviews/9da932a444ee681a/): Grant Cohen · transcript
+- [Why can highly relevant retail-media data still offer limited scale?](https://theadsn.com/answers/interviews/333c5bc21ba7dc99/): Eric Seufert · transcript
+- [What businesses can grow around a specialized industry newsletter?](https://theadsn.com/answers/interviews/620f9e9ccdafac61/): Anthony Vennare · episode notes
 
 ## ADSN earnings and advertising data
 - [Company filings and methodology](https://theadsn.com/answers/earnings/)

@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/9da932a444ee681a/",
+  "title": "Why might two companies value the same sports media rights differently?",
+  "answer": "The sports-business discussion contrasts selling traditional CPM-based advertising with monetizing a captive audience through larger advertising platforms or ecommerce. The value of rights depends in part on what the buyer can do with the audience beyond the broadcast itself.",
+  "episode": "19: Pt 2 of the Creators Strike Back series: Grant Cohen, co-founder of Fan Controlled Sports on the business of sports 2.0, the new role of athletes as creators, TikTok-ification of sports, and more",
+  "date": "2023-08-21",
+  "id": "9da932a444ee681a",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/19-Pt-2-of-the-Creators-Strike-Back-series-Grant-Cohen--co-founder-of-Fan-Controlled-Sports-on-the-business-of-sports-2-0--the-new-role-of-athletes-as-creators--TikTok-ification-of-sports--and-more-e2ufq21",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/3y5fGy9uFT0PJvHxV4Mwc8/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 253,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 402,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 1743,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 2409,
+      "topic": "Media economics"
+    }
+  ],
+  "guest": "Grant Cohen",
+  "question": "Why might two companies value the same sports media rights differently?",
+  "insight": "The sports-business discussion contrasts selling traditional CPM-based advertising with monetizing a captive audience through larger advertising platforms or ecommerce. The value of rights depends in part on what the buyer can do with the audience beyond the broadcast itself.",
+  "take": "When evaluating a rights bid, model incremental ad contribution, commerce margin and repeat usage separately. Avoid counting viewers as new customers until there is evidence that their activity would not have happened without the rights.",
+  "seconds": 2409,
+  "basis": "transcript"
+}

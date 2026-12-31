@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/333c5bc21ba7dc99/",
+  "title": "Why can highly relevant retail-media data still offer limited scale?",
+  "answer": "The 2023 commerce-platform discussion distinguishes the breadth of data across a retailer network from the narrower signals of a single category retailer. A specialized audience can be very relevant to a brand while still offering limited reach.",
+  "episode": "18: Eric Seufert on the commerce platform revolution, reverberating effects of Apple’s changing policies, and global data regulation",
+  "date": "2023-08-14",
+  "id": "333c5bc21ba7dc99",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/18-Eric-Seufert-on-the-commerce-platform-revolution--reverberating-effects-of-Apples-changing-policies--and-global-data-regulation-e2ufq22",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6f37bxD5uW532Cmaafvzxt/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 781,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 1530,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 1728,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 2320,
+      "topic": "Retail and commerce"
+    }
+  ],
+  "guest": "Eric Seufert",
+  "question": "Why can highly relevant retail-media data still offer limited scale?",
+  "insight": "The 2023 commerce-platform discussion distinguishes the breadth of data across a retailer network from the narrower signals of a single category retailer. A specialized audience can be very relevant to a brand while still offering limited reach.",
+  "take": "Size a retail media opportunity by addressable advertisers and the repeatable volume of their purchases, not just by the number of first-party customers. Test category-specific demand before assuming broader demand will emerge.",
+  "seconds": 1530,
+  "basis": "transcript"
+}
