@@ -490,5 +490,64 @@
     "question": "What can a phone-first news publisher offer beyond a quick headline?",
     "insight": "Taking Inventory’s notes describe how News Not Noise founder Jessica Yellin uses her phone to explain complex stories, interview experts and answer questions with context.",
     "take": "Publish a short headline recap and a question-led explainer on the same story. Compare repeat readership after the news cycle and track whether readers come back with follow-up questions. Those signals help distinguish an audience for the format from attention to one headline."
+  },
+  "782d03980481192e": {
+    "guest": "Oren Schauble",
+    "question": "What can a consumer-brand operator turn into educational content?",
+    "insight": "The 2023 episode notes describe Schauble combining an in-house consumer electronics marketing role with newsletters and social content that explain trends in consumer products and brands. His example links operating experience with public education about a category.",
+    "take": "Test a recurring category explainer against a product-only post. Track whether people who see the explainer return for the next edition or later visit the product page, rather than treating all views as purchase intent."
+  },
+  "299f244928afb754": {
+    "guest": "AdTechGod",
+    "question": "Why might an industry publication give smaller companies more attention than established ones?",
+    "insight": "In the interview with the anonymous industry account AdTechGod, the discussion describes deliberately highlighting small and midsize companies. Larger companies can afford to promote their products themselves; smaller ones may have fewer ways to reach the industry.",
+    "take": "A trade publisher can look for useful undercovered products instead of matching the volume of corporate announcements. Compare readership and repeat visits for coverage of emerging companies with coverage of established ones, while keeping editorial selection independent of sponsorship.",
+    "seconds": 438
+  },
+  "ccd7fb6029e1f8e7": {
+    "guest": "Peter Hamilton",
+    "question": "Why might a streaming operating system exchange data with a retail media network?",
+    "insight": "The 2023 Roku discussion of data partnerships describes exchanging information in both directions to connect advertising with conversions, in contrast with the historically closed approach of operating systems and publishers.",
+    "take": "Test a privacy-preserving match between streaming exposure and retailer transactions. Separately measure match coverage and conversion lift: better access to transaction data can improve measurement without necessarily improving the campaign itself.",
+    "seconds": 886
+  },
+  "c2c2a933bfa272f2": {
+    "guest": "Matan Bik",
+    "question": "Which jobs need to connect when TV measurement moves across screens?",
+    "insight": "The episode notes describe Bik’s work at Nielsen bridging television and digital measurement through cross-channel products covering planning, optimization and the measurement used as currency for ad transactions.",
+    "take": "Run a cross-screen pilot in which the same audience definitions are available when planning, adjusting and reconciling a buy. Document where definitions diverge; a common report alone does not make separate buying systems interoperable."
+  },
+  "a6dfcf1018b91cf5": {
+    "guest": "Alex Becker",
+    "question": "Why does retention matter more when customer acquisition channels are limited?",
+    "insight": "The interview about Amuse describes repeat purchases as particularly important to a business with few available acquisition channels. Retention becomes a way to get more value from customers already acquired.",
+    "take": "For a business with limited acquisition options, compare repeat-purchase cohorts and contribution after fulfillment costs. A higher first-order acquisition cost is only sustainable if the subsequent customer economics support it.",
+    "seconds": 396
+  },
+  "238a575c6bd00798": {
+    "guest": "Alex Reynolds",
+    "question": "How should a B2B marketer compare the return from different industry events?",
+    "insight": "The episode notes frame B2B event selection, lead generation and measurement of return on investment as connected problems, rather than treating attendance itself as the result.",
+    "take": "Compare events by all-in cost per qualified opportunity, using the same qualification rules and follow-up window. Then test whether those opportunities close at different rates; a large badge-scan count may hide a weak event."
+  },
+  "9da932a444ee681a": {
+    "guest": "Grant Cohen",
+    "question": "Why might two companies value the same sports media rights differently?",
+    "insight": "The sports-business discussion contrasts selling traditional CPM-based advertising with monetizing a captive audience through larger advertising platforms or ecommerce. The value of rights depends in part on what the buyer can do with the audience beyond the broadcast itself.",
+    "take": "When evaluating a rights bid, model incremental ad contribution, commerce margin and repeat usage separately. Avoid counting viewers as new customers until there is evidence that their activity would not have happened without the rights.",
+    "seconds": 2409
+  },
+  "333c5bc21ba7dc99": {
+    "guest": "Eric Seufert",
+    "question": "Why can highly relevant retail-media data still offer limited scale?",
+    "insight": "The 2023 commerce-platform discussion distinguishes the breadth of data across a retailer network from the narrower signals of a single category retailer. A specialized audience can be very relevant to a brand while still offering limited reach.",
+    "take": "Size a retail media opportunity by addressable advertisers and the repeatable volume of their purchases, not just by the number of first-party customers. Test category-specific demand before assuming broader demand will emerge.",
+    "seconds": 1530
+  },
+  "620f9e9ccdafac61": {
+    "guest": "Anthony Vennare",
+    "question": "What businesses can grow around a specialized industry newsletter?",
+    "insight": "The episode notes describe Fitt Insider expanding beyond its fitness and wellness newsletter into a podcast, an industry jobs board and an investment business. The products span editorial content, industry recruiting and investing within the same sector.",
+    "take": "A vertical publisher can test whether the audience returns for a service other than news, such as hiring. Track distinct usage and revenue by product so the economics of the newsletter are not confused with those of the businesses around it."
   }
 }
