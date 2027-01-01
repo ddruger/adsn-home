@@ -549,5 +549,51 @@
     "question": "What businesses can grow around a specialized industry newsletter?",
     "insight": "The episode notes describe Fitt Insider expanding beyond its fitness and wellness newsletter into a podcast, an industry jobs board and an investment business. The products span editorial content, industry recruiting and investing within the same sector.",
     "take": "A vertical publisher can test whether the audience returns for a service other than news, such as hiring. Track distinct usage and revenue by product so the economics of the newsletter are not confused with those of the businesses around it."
+  },
+  "90debb3b5039d535": {
+    "guest": "Conor McKenna",
+    "question": "Which publishers gain bargaining power as advertisers lose third-party data?",
+    "insight": "In the 2023 discussion with LUMA Partners’ Conor McKenna about the shift in data, the conversation distinguishes publishers that attract audiences directly and collect their own data from sites built primarily to carry advertising. The former may gain leverage as buying becomes more dependent on direct audience relationships.",
+    "take": "Compare the share of impressions sold on the strength of authenticated or returning audiences with the share bought for inexpensive reach. Track renewal rates and realized yield separately; cheap traffic alone may not support a durable publisher business.",
+    "seconds": 1878
+  },
+  "196627b9cf4452c6": {
+    "guest": "James Avery",
+    "question": "How could payments help an ad platform retain advertisers?",
+    "insight": "In a special 2023 episode with Kevel’s James Avery, the panel considered payments as a tool for attracting and retaining advertisers on X, alongside rebuilding advertiser trust and reopening distribution through integrations.",
+    "take": "Test a payment-related benefit for a cohort of advertisers against a comparable cohort with standard terms. Compare retained spend after the benefit ends, net revenue after the incentive, and payment losses; subsidizing spend is not necessarily the same as earning loyalty."
+  },
+  "3fa9d879e7e54b35": {
+    "guest": "Eric Franchi",
+    "question": "Why might an agency operator decide to build an ad network instead?",
+    "insight": "In the conversation about Eric Franchi’s early career and the founding of Undertone, the discussion describes the potential for an ad network to scale margins and sales more efficiently than an agency.",
+    "take": "Model incremental gross profit from the next advertiser against the delivery labor and inventory costs required to serve them. An ad network is a more scalable business only if those marginal economics improve without sacrificing campaign performance.",
+    "seconds": 192
+  },
+  "3c9567c8039dd7c3": {
+    "guest": "James Avery",
+    "question": "Why might a retailer build its own ad platform using APIs?",
+    "insight": "The episode notes describe Kevel’s API-based approach to letting retailers, publishers and apps build custom ad platforms. Instead of relying entirely on an external ad-buying product, each media owner can operate its own advertising experience.",
+    "take": "Separate the parts that distinguish the retailer, such as shopping context and placement design, from standard infrastructure such as pacing and reporting. Compare the cost and time of owning each layer with the revenue and control it adds."
+  },
+  "3a20326776a8a618": {
+    "guest": "Jenna Menking and Erin Kemp",
+    "question": "How can a brand detect a gap between its intended positioning and its actual buyers?",
+    "insight": "In the Crosswalk founders’ discussion of market research, the example contrasts a brand that thinks of itself as luxury with shoppers who buy it through off-price or midmarket retailers. The intended customer and the observed customer can diverge.",
+    "take": "Compare the brand’s planned target segment with buyers by retail channel, realized price and repeat purchase behavior. Use the mismatch to decide whether to change positioning, creative or distribution rather than treating a stated target as observed demand.",
+    "seconds": 1178
+  },
+  "f6556366804f3d98": {
+    "guest": "Kenan Saleh",
+    "question": "How can a transportation advertising startup test a two-sided market before expanding?",
+    "insight": "The discussion with Lyft Media’s Kenan Saleh describes starting ride-share advertising with a small-scale version of the marketplace, including drivers on the supply side. It also explains how digitizing an analog placement opens up ad serving, pacing and measurement.",
+    "take": "Pilot with a concentrated set of vehicles and a small number of paying advertisers. Measure driver participation, paid fill, campaign delivery and buyer renewal before adding more markets; scale cannot fix an unproven marketplace.",
+    "seconds": 318
+  },
+  "c4ca156370122624": {
+    "guest": "Emad Hasan",
+    "question": "How should a marketing team test whether AI speeds up project delivery?",
+    "insight": "The published notes for the 2023 interview describe Emad Hasan’s experience using AI to complete a project much faster and discuss marketing copilots. The example is about work completed, not simply adopting a new tool.",
+    "take": "Run the same defined assignment with and without AI assistance. Compare time to an accepted deliverable, including research, revisions, human review and rework, alongside the quality score. Report net time saved rather than generation speed alone."
   }
 }
