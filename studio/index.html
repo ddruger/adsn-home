@@ -439,7 +439,11 @@ dialog.reviewSheet[data-kind=more][open]{--sheet-size:min(540px,calc(var(--revie
 .reviewSheet .reviewContent .dailyCompose{background:var(--surface,#fff)}
 .reviewSheet .chatjump{display:flex;align-items:center;justify-content:center}
 .reviewSheet .panel{border:0;flex:1;min-height:0;display:flex;flex-direction:column;padding:0}
-.reviewSheet .panel .notes{overflow:auto;min-height:0;flex:1;padding:12px 2px}
+.reviewSheet .panel .notes{overflow:auto;min-height:0;flex:1 1 0;padding:12px 2px;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y}
+dialog.reviewSheet[open] .reviewContent:has(>.panel){overflow:hidden;min-height:0}
+dialog.reviewSheet[open] .reviewContent>.panel{flex:1 1 0;min-height:0;overflow:hidden}
+dialog.reviewSheet[open] .panel .notes{flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;touch-action:pan-y}
+dialog.reviewSheet[data-kind=chat][open] .panel .controls{flex:0 0 auto;max-height:58%;overflow:auto}
 .reviewSheet .panel .controls{flex:none;padding:10px 0 max(10px,env(safe-area-inset-bottom));max-height:80%;overflow:auto}
 .reviewSheet .panel .captionText{overflow:auto;min-height:110px;max-height:calc(var(--review-h,100dvh) * .46);font-size:16px}
 .reviewSheet .tools button,.reviewSheet .controls button{min-height:44px}
@@ -451,7 +455,7 @@ dialog.reviewSheet[data-kind=more][open]{--sheet-size:min(540px,calc(var(--revie
 @media(max-width:800px){
  .reviewWork>.reviewScroll{display:block}
  .reviewWork .split{min-height:0;display:block}
- .reviewWork .panel .notes{overflow:visible}
+ .reviewWork .reviewScroll .panel .notes{overflow:visible}
  .reviewWork .workhead{padding:8px 14px 12px}
  dialog.reviewSheet[open],dialog.reviewSheet[data-kind=more][open]{width:100%;top:calc(var(--review-y,0px) + var(--review-h,100dvh) - var(--sheet-size));border-radius:18px 18px 0 0;padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
  dialog.reviewSheet[data-kind=edit][open]{--sheet-size:calc(var(--review-h,100dvh) - max(14px,env(safe-area-inset-top)))}
