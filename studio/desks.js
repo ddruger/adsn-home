@@ -17,7 +17,7 @@ function ResearchDesk({items,memory,open,add}) {
   const h=b.createElement, d=memory?.desks || {}, [error,setError]=b.useState(''), [saving,setSaving]=b.useState(false)
   const papers=items.filter(p=>p.format==='Research'&&!['Published','Archived'].includes(p.status))
     .sort((a,z)=>Number(!!a.siteApproval)-Number(!!z.siteApproval)||z.created.localeCompare(a.created))
-  return h(DeskDialog,{label:'Desks',title:'Shared desks'},close=>
+  return h(DeskDialog,{label:'Research & sponsors',title:'Research & sponsors'},close=>
     h('div',{className:'deskBody'},
       h('strong',null,'Daniel’s workspace'),
       d.research?h('div',{className:'deskLinks'},
