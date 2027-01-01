@@ -1,0 +1,18 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/3c9567c8039dd7c3/",
+  "title": "Why might a retailer build its own ad platform using APIs?",
+  "answer": "The episode notes describe Kevel’s API-based approach to letting retailers, publishers and apps build custom ad platforms. Instead of relying entirely on an external ad-buying product, each media owner can operate its own advertising experience.",
+  "episode": "EP12 (GUEST) – This week James Avery, the founder and CEO of Kevel, talks about writing books, building APIs to power a new generation of walled gardens",
+  "date": "2023-07-11",
+  "id": "3c9567c8039dd7c3",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP12-GUEST--This-week-James-Avery--the-founder-and-CEO-of-Kevel--talks-about-writing-books--building-APIs-to-power-a-new-generation-of-walled-gardens-e2ufq02"
+  ],
+  "timestamps": [],
+  "guest": "James Avery",
+  "question": "Why might a retailer build its own ad platform using APIs?",
+  "insight": "The episode notes describe Kevel’s API-based approach to letting retailers, publishers and apps build custom ad platforms. Instead of relying entirely on an external ad-buying product, each media owner can operate its own advertising experience.",
+  "take": "Separate the parts that distinguish the retailer, such as shopping context and placement design, from standard infrastructure such as pacing and reporting. Compare the cost and time of owning each layer with the revenue and control it adds.",
+  "basis": "episode notes"
+}

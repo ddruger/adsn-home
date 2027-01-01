@@ -1,0 +1,18 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/c4ca156370122624/",
+  "title": "How should a marketing team test whether AI speeds up project delivery?",
+  "answer": "The published notes for the 2023 interview describe Emad Hasan’s experience using AI to complete a project much faster and discuss marketing copilots. The example is about work completed, not simply adopting a new tool.",
+  "episode": "EP6 (GUEST) – Founder of AI Whiteboard and Retina AI, Emad Hasan, shares what CEOs need to know about AI, predicts what search ads may look like in the future, and the top 3 trends in AI",
+  "date": "2023-06-02",
+  "id": "c4ca156370122624",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP6-GUEST--Founder-of-AI-Whiteboard-and-Retina-AI--Emad-Hasan--shares-what-CEOs-need-to-know-about-AI--predicts-what-search-ads-may-look-like-in-the-future--and-the-top-3-trends-in-AI-e2ufq0s"
+  ],
+  "timestamps": [],
+  "guest": "Emad Hasan",
+  "question": "How should a marketing team test whether AI speeds up project delivery?",
+  "insight": "The published notes for the 2023 interview describe Emad Hasan’s experience using AI to complete a project much faster and discuss marketing copilots. The example is about work completed, not simply adopting a new tool.",
+  "take": "Run the same defined assignment with and without AI assistance. Compare time to an accepted deliverable, including research, revisions, human review and rework, alongside the quality score. Report net time saved rather than generation speed alone.",
+  "basis": "episode notes"
+}

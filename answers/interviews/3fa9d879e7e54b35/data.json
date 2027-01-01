@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/3fa9d879e7e54b35/",
+  "title": "Why might an agency operator decide to build an ad network instead?",
+  "answer": "In the conversation about Eric Franchi’s early career and the founding of Undertone, the discussion describes the potential for an ad network to scale margins and sales more efficiently than an agency.",
+  "episode": "EP13: Eric Franchi, GP of AperiamVentures, on selling his business for $180M to a public company, Why there’s a massive opportunity investing in ad/martechs, and his take on Musk vs. Zuckerberg",
+  "date": "2023-07-19",
+  "id": "3fa9d879e7e54b35",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP13-Eric-Franchi--GP-of-AperiamVentures--on-selling-his-business-for-180M-to-a-public-company--Why-theres-a-massive-opportunity-investing-in-admartechs--and-his-take-on-Musk-vs--Zuckerberg-e2ufq1u",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/60Bdw6Ro2kS8aII04CuK24/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 192,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 347,
+      "topic": "Building companies"
+    },
+    {
+      "seconds": 986,
+      "topic": "Streaming and video"
+    },
+    {
+      "seconds": 1173,
+      "topic": "AI and search"
+    }
+  ],
+  "guest": "Eric Franchi",
+  "question": "Why might an agency operator decide to build an ad network instead?",
+  "insight": "In the conversation about Eric Franchi’s early career and the founding of Undertone, the discussion describes the potential for an ad network to scale margins and sales more efficiently than an agency.",
+  "take": "Model incremental gross profit from the next advertiser against the delivery labor and inventory costs required to serve them. An ad network is a more scalable business only if those marginal economics improve without sacrificing campaign performance.",
+  "seconds": 192,
+  "basis": "transcript"
+}

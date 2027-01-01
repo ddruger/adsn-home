@@ -1,0 +1,37 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/f6556366804f3d98/",
+  "title": "How can a transportation advertising startup test a two-sided market before expanding?",
+  "answer": "The discussion with Lyft Media’s Kenan Saleh describes starting ride-share advertising with a small-scale version of the marketplace, including drivers on the supply side. It also explains how digitizing an analog placement opens up ad serving, pacing and measurement.",
+  "episode": "EP9 (GUEST) – Kenan Saleh, GM of Lyft Media, on growing his startup from just 1 customer, why the future of commerce media is bright, and building a new revenue stream within a complex organization",
+  "date": "2023-06-21",
+  "id": "f6556366804f3d98",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP9-GUEST--Kenan-Saleh--GM-of-Lyft-Media--on-growing-his-startup-from-just-1-customer--why-the-future-of-commerce-media-is-bright--and-building-a-new-revenue-stream-within-a-complex-organization-e2ufq0c",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6Jm2JJwSIfnxdfWonE0kmH/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 318,
+      "topic": "Retail and commerce"
+    },
+    {
+      "seconds": 1120,
+      "topic": "Acquisition and growth"
+    },
+    {
+      "seconds": 1227,
+      "topic": "Attribution and measurement"
+    },
+    {
+      "seconds": 1367,
+      "topic": "Streaming and video"
+    }
+  ],
+  "guest": "Kenan Saleh",
+  "question": "How can a transportation advertising startup test a two-sided market before expanding?",
+  "insight": "The discussion with Lyft Media’s Kenan Saleh describes starting ride-share advertising with a small-scale version of the marketplace, including drivers on the supply side. It also explains how digitizing an analog placement opens up ad serving, pacing and measurement.",
+  "take": "Pilot with a concentrated set of vehicles and a small number of paying advertisers. Measure driver participation, paid fill, campaign delivery and buyer renewal before adding more markets; scale cannot fix an unproven marketplace.",
+  "seconds": 318,
+  "basis": "transcript"
+}

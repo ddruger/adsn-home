@@ -1,0 +1,36 @@
+{
+  "publisher": "ADSN",
+  "url": "https://theadsn.com/answers/interviews/196627b9cf4452c6/",
+  "title": "How could payments help an ad platform retain advertisers?",
+  "answer": "In a special 2023 episode with Kevel’s James Avery, the panel considered payments as a tool for attracting and retaining advertisers on X, alongside rebuilding advertiser trust and reopening distribution through integrations.",
+  "episode": "14: The how to save X (aka Twitter) episode - James, Daniel and guest co-host James Avery (CEO of Kevel) on how to drive more revenue, rebuild trust, use payments as a lever, and combat Meta.",
+  "date": "2023-07-24",
+  "id": "196627b9cf4452c6",
+  "sources": [
+    "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/14-The-how-to-save-X-aka-Twitter-episode---James--Daniel-and-guest-co-host-James-Avery-CEO-of-Kevel-on-how-to-drive-more-revenue--rebuild-trust--use-payments-as-a-lever--and-combat-Meta-e2ufq1m",
+    "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0ROGAbOlqjQi7D1FX5VqEm/transcript.srt"
+  ],
+  "timestamps": [
+    {
+      "seconds": 199,
+      "topic": "Creative and brand"
+    },
+    {
+      "seconds": 324,
+      "topic": "Market structure"
+    },
+    {
+      "seconds": 895,
+      "topic": "Creators and distribution"
+    },
+    {
+      "seconds": 1565,
+      "topic": "Streaming and video"
+    }
+  ],
+  "guest": "James Avery",
+  "question": "How could payments help an ad platform retain advertisers?",
+  "insight": "In a special 2023 episode with Kevel’s James Avery, the panel considered payments as a tool for attracting and retaining advertisers on X, alongside rebuilding advertiser trust and reopening distribution through integrations.",
+  "take": "Test a payment-related benefit for a cohort of advertisers against a comparable cohort with standard terms. Compare retained spend after the benefit ends, net revenue after the incentive, and payment losses; subsidizing spend is not necessarily the same as earning loyalty.",
+  "basis": "episode notes"
+}

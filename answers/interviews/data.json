@@ -2,7 +2,7 @@
   "publisher": "ADSN",
   "url": "https://theadsn.com/answers/interviews/",
   "title": "ADSN Interview Insights",
-  "answer": "84 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
+  "answer": "91 questions answered from interviews, with a listening index covering 107 episodes. Follow each insight back to the original conversation.",
   "interviews": [
     {
       "episode": "No Permission: How a 22 year old pre-sold 1,000s of product, raised $1M+, and landed on TV all before graduation",
@@ -2556,8 +2556,14 @@
           "topic": "Creative and brand"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-90debb3b5039d535",
-      "basis": "topic index"
+      "guest": "Conor McKenna",
+      "question": "Which publishers gain bargaining power as advertisers lose third-party data?",
+      "insight": "In the 2023 discussion with LUMA Partners’ Conor McKenna about the shift in data, the conversation distinguishes publishers that attract audiences directly and collect their own data from sites built primarily to carry advertising. The former may gain leverage as buying becomes more dependent on direct audience relationships.",
+      "take": "Compare the share of impressions sold on the strength of authenticated or returning audiences with the share bought for inexpensive reach. Track renewal rates and realized yield separately; cheap traffic alone may not support a durable publisher business.",
+      "seconds": 1878,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/90debb3b5039d535/",
+      "json": "https://theadsn.com/answers/interviews/90debb3b5039d535/data.json"
     },
     {
       "episode": "14: The how to save X (aka Twitter) episode - James, Daniel and guest co-host James Avery (CEO of Kevel) on how to drive more revenue, rebuild trust, use payments as a lever, and combat Meta.",
@@ -2585,8 +2591,13 @@
           "topic": "Streaming and video"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-196627b9cf4452c6",
-      "basis": "topic index"
+      "guest": "James Avery",
+      "question": "How could payments help an ad platform retain advertisers?",
+      "insight": "In a special 2023 episode with Kevel’s James Avery, the panel considered payments as a tool for attracting and retaining advertisers on X, alongside rebuilding advertiser trust and reopening distribution through integrations.",
+      "take": "Test a payment-related benefit for a cohort of advertisers against a comparable cohort with standard terms. Compare retained spend after the benefit ends, net revenue after the incentive, and payment losses; subsidizing spend is not necessarily the same as earning loyalty.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/196627b9cf4452c6/",
+      "json": "https://theadsn.com/answers/interviews/196627b9cf4452c6/data.json"
     },
     {
       "episode": "EP13: Eric Franchi, GP of AperiamVentures, on selling his business for $180M to a public company, Why there’s a massive opportunity investing in ad/martechs, and his take on Musk vs. Zuckerberg",
@@ -2614,8 +2625,14 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-3fa9d879e7e54b35",
-      "basis": "topic index"
+      "guest": "Eric Franchi",
+      "question": "Why might an agency operator decide to build an ad network instead?",
+      "insight": "In the conversation about Eric Franchi’s early career and the founding of Undertone, the discussion describes the potential for an ad network to scale margins and sales more efficiently than an agency.",
+      "take": "Model incremental gross profit from the next advertiser against the delivery labor and inventory costs required to serve them. An ad network is a more scalable business only if those marginal economics improve without sacrificing campaign performance.",
+      "seconds": 192,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/3fa9d879e7e54b35/",
+      "json": "https://theadsn.com/answers/interviews/3fa9d879e7e54b35/data.json"
     },
     {
       "episode": "EP12 (GUEST) – This week James Avery, the founder and CEO of Kevel, talks about writing books, building APIs to power a new generation of walled gardens",
@@ -2625,8 +2642,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP12-GUEST--This-week-James-Avery--the-founder-and-CEO-of-Kevel--talks-about-writing-books--building-APIs-to-power-a-new-generation-of-walled-gardens-e2ufq02"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-3c9567c8039dd7c3",
-      "basis": "episode listing"
+      "guest": "James Avery",
+      "question": "Why might a retailer build its own ad platform using APIs?",
+      "insight": "The episode notes describe Kevel’s API-based approach to letting retailers, publishers and apps build custom ad platforms. Instead of relying entirely on an external ad-buying product, each media owner can operate its own advertising experience.",
+      "take": "Separate the parts that distinguish the retailer, such as shopping context and placement design, from standard infrastructure such as pacing and reporting. Compare the cost and time of owning each layer with the revenue and control it adds.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/3c9567c8039dd7c3/",
+      "json": "https://theadsn.com/answers/interviews/3c9567c8039dd7c3/data.json"
     },
     {
       "episode": "EP11 (GUEST) – Jenna Menking & Erin Kemp, the founders of Crosswalk, explain why Ariana Grande is both a musical and marketing genius, the problems with traditional market research, and how...",
@@ -2654,8 +2676,14 @@
           "topic": "AI and search"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-3a20326776a8a618",
-      "basis": "topic index"
+      "guest": "Jenna Menking and Erin Kemp",
+      "question": "How can a brand detect a gap between its intended positioning and its actual buyers?",
+      "insight": "In the Crosswalk founders’ discussion of market research, the example contrasts a brand that thinks of itself as luxury with shoppers who buy it through off-price or midmarket retailers. The intended customer and the observed customer can diverge.",
+      "take": "Compare the brand’s planned target segment with buyers by retail channel, realized price and repeat purchase behavior. Use the mismatch to decide whether to change positioning, creative or distribution rather than treating a stated target as observed demand.",
+      "seconds": 1178,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/3a20326776a8a618/",
+      "json": "https://theadsn.com/answers/interviews/3a20326776a8a618/data.json"
     },
     {
       "episode": "EP10 (GUEST) – Jon Morgenstern, EVP Head of Investment at VaynerMedia, Why agencies have more opportunity than ever, Netflix’s disappointing ads decision, How creators will win in the next 5 years",
@@ -2694,8 +2722,14 @@
           "topic": "Streaming and video"
         }
       ],
-      "url": "https://theadsn.com/answers/interviews/#ep-f6556366804f3d98",
-      "basis": "topic index"
+      "guest": "Kenan Saleh",
+      "question": "How can a transportation advertising startup test a two-sided market before expanding?",
+      "insight": "The discussion with Lyft Media’s Kenan Saleh describes starting ride-share advertising with a small-scale version of the marketplace, including drivers on the supply side. It also explains how digitizing an analog placement opens up ad serving, pacing and measurement.",
+      "take": "Pilot with a concentrated set of vehicles and a small number of paying advertisers. Measure driver participation, paid fill, campaign delivery and buyer renewal before adding more markets; scale cannot fix an unproven marketplace.",
+      "seconds": 318,
+      "basis": "transcript",
+      "url": "https://theadsn.com/answers/interviews/f6556366804f3d98/",
+      "json": "https://theadsn.com/answers/interviews/f6556366804f3d98/data.json"
     },
     {
       "episode": "EP6 (GUEST) – Founder of AI Whiteboard and Retina AI, Emad Hasan, shares what CEOs need to know about AI, predicts what search ads may look like in the future, and the top 3 trends in AI",
@@ -2705,8 +2739,13 @@
         "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP6-GUEST--Founder-of-AI-Whiteboard-and-Retina-AI--Emad-Hasan--shares-what-CEOs-need-to-know-about-AI--predicts-what-search-ads-may-look-like-in-the-future--and-the-top-3-trends-in-AI-e2ufq0s"
       ],
       "timestamps": [],
-      "url": "https://theadsn.com/answers/interviews/#ep-c4ca156370122624",
-      "basis": "episode listing"
+      "guest": "Emad Hasan",
+      "question": "How should a marketing team test whether AI speeds up project delivery?",
+      "insight": "The published notes for the 2023 interview describe Emad Hasan’s experience using AI to complete a project much faster and discuss marketing copilots. The example is about work completed, not simply adopting a new tool.",
+      "take": "Run the same defined assignment with and without AI assistance. Compare time to an accepted deliverable, including research, revisions, human review and rework, alongside the quality score. Report net time saved rather than generation speed alone.",
+      "basis": "episode notes",
+      "url": "https://theadsn.com/answers/interviews/c4ca156370122624/",
+      "json": "https://theadsn.com/answers/interviews/c4ca156370122624/data.json"
     },
     {
       "episode": "EP5 (GUEST) – Twitter’s former Global Head of Partnerships, Greg Lieber, breaks down the evolving ad tech partner ecosystem and talks about areas of opportunity",

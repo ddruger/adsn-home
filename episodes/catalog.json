@@ -1795,7 +1795,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/15-Conor-McKenna--Partner-at-LUMA-Partners-on-how-LUMAs-narrow-focus-has-created-outsized-value--the-corp-dev-and-product-team-relationship--and-threats-to-incumbents-with-the-shift-in-data-e2ufq2a",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/9337699cc844fdf1.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/09bzff37WGEYRjuvFdCkOt/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/09bzff37WGEYRjuvFdCkOt/transcript.srt",
+      "guest": "Conor McKenna",
+      "insight_url": "https://theadsn.com/answers/interviews/90debb3b5039d535/",
+      "question": "Which publishers gain bargaining power as advertisers lose third-party data?"
     },
     {
       "id": "196627b9cf4452c6",
@@ -1806,7 +1809,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/14-The-how-to-save-X-aka-Twitter-episode---James--Daniel-and-guest-co-host-James-Avery-CEO-of-Kevel-on-how-to-drive-more-revenue--rebuild-trust--use-payments-as-a-lever--and-combat-Meta-e2ufq1m",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/9e184dc1f52acaa2.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0ROGAbOlqjQi7D1FX5VqEm/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/0ROGAbOlqjQi7D1FX5VqEm/transcript.srt",
+      "guest": "James Avery",
+      "insight_url": "https://theadsn.com/answers/interviews/196627b9cf4452c6/",
+      "question": "How could payments help an ad platform retain advertisers?"
     },
     {
       "id": "3fa9d879e7e54b35",
@@ -1817,7 +1823,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP13-Eric-Franchi--GP-of-AperiamVentures--on-selling-his-business-for-180M-to-a-public-company--Why-theres-a-massive-opportunity-investing-in-admartechs--and-his-take-on-Musk-vs--Zuckerberg-e2ufq1u",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/b72e20bbd0c96fd4.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/60Bdw6Ro2kS8aII04CuK24/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/60Bdw6Ro2kS8aII04CuK24/transcript.srt",
+      "guest": "Eric Franchi",
+      "insight_url": "https://theadsn.com/answers/interviews/3fa9d879e7e54b35/",
+      "question": "Why might an agency operator decide to build an ad network instead?"
     },
     {
       "id": "3c9567c8039dd7c3",
@@ -1827,7 +1836,10 @@
       "url": "/episodes/3c9567c8039dd7c3/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP12-GUEST--This-week-James-Avery--the-founder-and-CEO-of-Kevel--talks-about-writing-books--building-APIs-to-power-a-new-generation-of-walled-gardens-e2ufq02",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/36d83de346bd96fc.jpg",
-      "artwork_kind": "feed"
+      "artwork_kind": "feed",
+      "guest": "James Avery",
+      "insight_url": "https://theadsn.com/answers/interviews/3c9567c8039dd7c3/",
+      "question": "Why might a retailer build its own ad platform using APIs?"
     },
     {
       "id": "3a20326776a8a618",
@@ -1838,7 +1850,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP11-GUEST--Jenna-Menking--Erin-Kemp--the-founders-of-Crosswalk--explain-why-Ariana-Grande-is-both-a-musical-and-marketing-genius--the-problems-with-traditional-market-research--and-how-e2ufq1t",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/2d14c702af5f0137.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6BY0WaQNfpKZkC5GqXhrwV/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6BY0WaQNfpKZkC5GqXhrwV/transcript.srt",
+      "guest": "Jenna Menking and Erin Kemp",
+      "insight_url": "https://theadsn.com/answers/interviews/3a20326776a8a618/",
+      "question": "How can a brand detect a gap between its intended positioning and its actual buyers?"
     },
     {
       "id": "1e2008cda276794d",
@@ -1859,7 +1874,10 @@
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP9-GUEST--Kenan-Saleh--GM-of-Lyft-Media--on-growing-his-startup-from-just-1-customer--why-the-future-of-commerce-media-is-bright--and-building-a-new-revenue-stream-within-a-complex-organization-e2ufq0c",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/5e7853ad88be07fa.jpg",
       "artwork_kind": "feed",
-      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6Jm2JJwSIfnxdfWonE0kmH/transcript.srt"
+      "transcript": "https://transcript-files.spotifycdn.com/3JyftL7aNBc7Q5axOdIaov/6Jm2JJwSIfnxdfWonE0kmH/transcript.srt",
+      "guest": "Kenan Saleh",
+      "insight_url": "https://theadsn.com/answers/interviews/f6556366804f3d98/",
+      "question": "How can a transportation advertising startup test a two-sided market before expanding?"
     },
     {
       "id": "c297686e28e80dbf",
@@ -1889,7 +1907,10 @@
       "url": "/episodes/c4ca156370122624/",
       "source": "https://podcasters.spotify.com/pod/show/daniel-druger/episodes/EP6-GUEST--Founder-of-AI-Whiteboard-and-Retina-AI--Emad-Hasan--shares-what-CEOs-need-to-know-about-AI--predicts-what-search-ads-may-look-like-in-the-future--and-the-top-3-trends-in-AI-e2ufq0s",
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42993833/00a1f15f3b5d29f7.png",
-      "artwork_kind": "feed"
+      "artwork_kind": "feed",
+      "guest": "Emad Hasan",
+      "insight_url": "https://theadsn.com/answers/interviews/c4ca156370122624/",
+      "question": "How should a marketing team test whether AI speeds up project delivery?"
     },
     {
       "id": "1c9eec0a760f79a0",

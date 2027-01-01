@@ -92,6 +92,13 @@
 - [Why might two companies value the same sports media rights differently?](https://theadsn.com/answers/interviews/9da932a444ee681a/): Grant Cohen · transcript
 - [Why can highly relevant retail-media data still offer limited scale?](https://theadsn.com/answers/interviews/333c5bc21ba7dc99/): Eric Seufert · transcript
 - [What businesses can grow around a specialized industry newsletter?](https://theadsn.com/answers/interviews/620f9e9ccdafac61/): Anthony Vennare · episode notes
+- [Which publishers gain bargaining power as advertisers lose third-party data?](https://theadsn.com/answers/interviews/90debb3b5039d535/): Conor McKenna · transcript
+- [How could payments help an ad platform retain advertisers?](https://theadsn.com/answers/interviews/196627b9cf4452c6/): James Avery · episode notes
+- [Why might an agency operator decide to build an ad network instead?](https://theadsn.com/answers/interviews/3fa9d879e7e54b35/): Eric Franchi · transcript
+- [Why might a retailer build its own ad platform using APIs?](https://theadsn.com/answers/interviews/3c9567c8039dd7c3/): James Avery · episode notes
+- [How can a brand detect a gap between its intended positioning and its actual buyers?](https://theadsn.com/answers/interviews/3a20326776a8a618/): Jenna Menking and Erin Kemp · transcript
+- [How can a transportation advertising startup test a two-sided market before expanding?](https://theadsn.com/answers/interviews/f6556366804f3d98/): Kenan Saleh · transcript
+- [How should a marketing team test whether AI speeds up project delivery?](https://theadsn.com/answers/interviews/c4ca156370122624/): Emad Hasan · episode notes
 
 ## ADSN earnings and advertising data
 - [Company filings and methodology](https://theadsn.com/answers/earnings/)
