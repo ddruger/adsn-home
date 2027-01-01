@@ -589,7 +589,11 @@ dialog.agendaDialog:not([open]){display:none}.agendaDialog::backdrop{background:
 .options.pad .deskToggle{font:inherit;justify-content:flex-start;text-align:left;border:none;background:none;padding:12px 0;font-weight:650;min-height:44px}
 @media(max-width:660px){.nw .feedItem:has(.storyContext[open]){display:flex}.nw .feedItem:has(.storyContext[open]) .art{display:none}.nw .feedFlag strong{font-size:.75rem}.nw .feedFlag{font-size:.74rem}.nw .feedItem .piece b{-webkit-line-clamp:4}.nw .feedFoot button{font-size:.81rem}}
 #studio-build-notice{display:flex;justify-content:center;align-items:center;gap:12px;min-height:44px;padding:8px 12px;background:#16324f;color:#fff;font-size:14px;flex-wrap:wrap}#studio-build-notice button{border:1px solid #fff;border-radius:6px;padding:5px 10px;background:#fff;color:#16324f;font:inherit;font-weight:700;min-height:32px}</style><style>
-.feedItem{touch-action:pan-y;outline-offset:4px}.feedItem .piece{-webkit-touch-callout:none;user-select:none}
+.feedItem{touch-action:pan-y;outline-offset:3px;-webkit-tap-highlight-color:transparent}.feedItem .piece{-webkit-touch-callout:none;user-select:none}
+.nw .feedItem:focus,.nw .feedItem :is(button,a,summary):focus{outline:none}
+html:not([data-studio-input="pointer"]) .nw .feedItem:focus-visible,html:not([data-studio-input="pointer"]) .nw .feedItem :is(button,a,summary):focus-visible{outline:2px solid var(--accent,#bd1917);outline-offset:2px;border-radius:4px}
+.nw .feedItem :is(button,a,summary){-webkit-tap-highlight-color:transparent}
+@media(forced-colors:active){html:not([data-studio-input="pointer"]) .nw .feedItem:focus-visible,html:not([data-studio-input="pointer"]) .nw .feedItem :is(button,a,summary):focus-visible{outline-color:Highlight}}
 .feedItem .feedFlag{display:flex;align-items:center;justify-content:space-between;gap:5px;min-height:25px}
 .feedItem button.feedMore{font-size:15px;letter-spacing:1px;line-height:1;color:var(--muted);min-width:32px;min-height:28px;padding:2px 4px;border:0;background:transparent}
 .feedItem.guestFeedItem{grid-column:1/-1;border-top:3px solid #416b85;padding-top:6px}
@@ -610,7 +614,7 @@ dialog.agendaDialog:not([open]){display:none}.agendaDialog::backdrop{background:
 .feedQuickSheet .feedQuickCancel{color:var(--muted);text-align:center}
 .feedQuickMessage{font-size:13px;overflow-wrap:anywhere;user-select:text;margin:0}
 @media(max-width:560px){.guestProspectRows{grid-template-columns:minmax(0,1fr)}.guestProspectCard{padding:11px}.feedQuickSheet{width:100%}}
-</style></head>
+</style><script id="studio-feed-focus-modality">(()=>{const root=document.documentElement;document.addEventListener('pointerdown',()=>{root.dataset.studioInput='pointer'},true);document.addEventListener('keydown',e=>{if(!e.altKey&&!e.ctrlKey&&!e.metaKey)root.dataset.studioInput='keyboard'},true)})();</script></head>
 <body><main id="splash" aria-busy="true"><h1><img alt="ADSN" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDEgMTMwIiBmaWxsPSIjYzMxNjExIj4KPHBhdGggZD0iTTQ2IDYzTDkyIDBIMTM3TDE0MSA2M0gxMDZMMTA4IDMxTDg1IDYzWk0wIDEzMEw0MCA3MUgxNDFWMTMwSDEwM0wxMDUgMTAzSDYyTDQzIDEzMFoiLz4KPHBhdGggZD0iTTE1OSA2M0wxNzggMEgyNDJRMjg2IDAgMjc3IDQwTDI3MCA2M0gyMzRMMjQzIDM4UTI0NiAyOSAyMzAgMjlIMjA3TDE5NiA2M1pNMTQxIDEzMEwxNTYgNzFIMTk0TDE4NSA5OUgyMTVRMjI1IDk5IDIyOCA5MUwyMzUgNzFIMjY4TDI1OSA5OFEyNDggMTMwIDIxMCAxMzBaIi8+CjxwYXRoIGQ9Ik0yODcgNjNRMjc3IDU5IDI4NCAzM1EyOTIgMCAzMjEgMEgzOThMMzg4IDI5SDMzMlEzMTkgMjkgMzE3IDM2UTMxMyA0NCAzMjMgNDZMMzYyIDU1UTM3MyA1OCAzNzkgNjNaTTI5MiA3MUgzODJRMzg3IDc4IDM3OCAxMDNRMzY5IDEzMCAzMzcgMTMwSDI2MEwyNzAgOTlIMzMxUTM0MSA5OSAzNDIgOTNRMzQ1IDg3IDMzNiA4NVoiLz4KPHBhdGggZD0iTTM5NSA2M0w0MTUgMEg0NDhMNDcyIDYzSDQ0MEw0MzYgNTFMNDMyIDYzWk00ODEgNjNMNTAyIDBINTQxTDUyMCA2M1pNMzc0IDEzMEwzOTMgNzFINDMxTDQxMSAxMzBaTTQ0MiA3MUg0NzRMNDc3IDc5TDQ4MCA3MUg1MThMNDk4IDEzMEg0NjRaIi8+Cjwvc3ZnPgo="> Studio</h1><p id="notice" role="status">Opening Studio…</p><button hidden id="access">Try again</button><noscript>Turn on JavaScript to open Studio.</noscript></main><div id="root"></div><style>/* studio desks css */
 .deskToggle{padding:6px 9px;min-height:38px;border:1px solid var(--line);border-radius:9px;font-size:.86rem;color:var(--ink);background:var(--paper);font-weight:700}
 .deskBar{margin:8px 0;display:flex}
