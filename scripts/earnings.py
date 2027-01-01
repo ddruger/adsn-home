@@ -158,13 +158,34 @@ def growth(r):
     prev=[v for v in series if v['metric']==r['metric'] and v['period']==r['period'] and 358<=(date.fromisoformat(r['end'])-date.fromisoformat(v['end'])).days<=372]
     if len(prev)!=1 or not prev[0]['usd']:return '—'
     return f"{100*(r['usd']/prev[0]['usd']-1):+.1f}%"
+def marketing_share(series):
+    """Match only reported periods with identical dates. Link to the source rows."""
+    key=lambda r:(r['period'],r['start'],r['end'])
+    sales={key(r):r for r in series if r['metric']=='revenue' and r['usd']>0}
+    spend=sorted((r for r in series if r['metric']=='marketing_ads' and key(r) in sales),
+                 key=lambda r:r['end'],reverse=True)
+    if not spend:return ''
+    output='<section id="marketing-share"><h2>Marketing as a share of revenue</h2>'
+    output+='<p>How much of every $100 in sales goes to marketing? Nike’s marketing expense includes sponsorships and other costs beyond paid media. The share measures spending relative to sales. It cannot tell us how many sales marketing generated.</p>'
+    for kind,name in [('quarter','Quarterly'),('annual','Annual')]:
+        rows=[r for r in spend if r['period']==kind]
+        if not rows:continue
+        output+=f'<table aria-label="{name} marketing as a share of revenue"><caption style="text-align:left;padding-top:1em"><strong>{name}</strong> · USD millions</caption><thead><tr><th scope="col">Period end</th><th scope="col">Marketing</th><th scope="col">Revenue</th><th scope="col">Share</th></tr></thead><tbody>'
+        for r in rows:
+            rev=sales[key(r)]['usd']
+            end=r['end']
+            amount=r['usd']
+            output+=f'<tr id="share-{end}"><th scope="row">{end}</th><td><a href="#marketing_ads-{end}">{millions(amount)}</a></td><td><a href="#revenue-{end}">{millions(rev)}</a></td><td><strong>{amount/rev:.2%}</strong></td></tr>'
+        output+='</tbody></table>'
+    return output+'<p><small>ADSN divides marketing expense by revenue for the same fiscal period. Select either amount for its filing. Only reported quarters and years appear. A missing quarter is unknown.</small></p></section>'
+
 links=''
 for sym,cik,name in sorted(companies,key=lambda x:x[2].lower()):
     series=[r for r in allrows if r['ticker']==sym]
-    body=''
+    body=marketing_share(series) if sym=='NKE' else ''
     lead=None
     for metric,label in labels.items():
-        if metric=='marketing_ads' and sym=='NKE':label='Demand creation expense'
+        if metric=='marketing_ads' and sym=='NKE':label='Marketing expense'
         for kind in ('annual','quarter'):
             obs=[r for r in series if r['metric']==metric and r['period']==kind]
             if not obs:continue

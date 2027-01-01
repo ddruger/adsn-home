@@ -1,0 +1,18 @@
+.deskToggle{padding:6px 9px;min-height:38px;border:1px solid var(--line);border-radius:9px;font-size:.86rem;color:var(--ink);background:var(--paper);font-weight:700}
+.deskBar{margin:8px 0;display:flex}
+.deskBar .deskToggle{color:var(--red)}
+dialog.researchDesk{box-sizing:border-box;position:fixed;inset:0;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:16px;width:min(600px,95vw);max-width:95vw;max-height:88dvh;overflow:auto;overscroll-behavior:contain;margin:auto;padding:0;font-size:16px;line-height:1.45;white-space:normal;font-weight:400;text-align:left;text-transform:none;letter-spacing:normal}
+.researchDesk::backdrop{background:#09172fac}
+.researchDesk .deskHeading{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:var(--paper);border-bottom:1px solid var(--line)}
+.researchDesk .deskBody,.researchDesk form,.researchDesk label,.researchDesk .deskPaper{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.researchDesk .deskBody{padding:18px}
+.researchDesk .deskLinks{display:flex;gap:8px 14px;flex-wrap:wrap}
+.researchDesk a,.researchDesk summary{font-size:15px;cursor:pointer;color:var(--red);text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.researchDesk summary{padding:10px 0}
+.researchDesk form{padding:10px 0}
+.researchDesk small{color:var(--muted);font-size:13px;font-weight:500}
+.researchDesk .deskPaper{width:100%;text-align:left;font-size:16px;line-height:1.35;height:auto;gap:4px;padding:12px;border:1px solid var(--line);border-radius:10px;white-space:normal;color:var(--ink);font-weight:650}
+.researchDesk .deskPaper:hover{border-color:var(--red)}
+.researchDesk input,.researchDesk textarea{box-sizing:border-box;width:100%;font-size:16px;padding:10px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.researchDesk img{width:100%;height:auto;object-fit:contain}
+@media(max-width:420px){.studioTop .brand span{display:none}.studioTop .deskToggle{padding:4px;font-size:13px}}
